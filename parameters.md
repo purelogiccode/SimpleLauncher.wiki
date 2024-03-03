@@ -63,4 +63,5 @@
 
 **Emulator Name:** Hatari<br>
 **Emulator Location:** [Hatari Folder]\hatari.exe<br>
-**Emulator Parameters:** <br><br>
+**Emulator Parameters:** <br>
+
