@@ -232,6 +232,8 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\mame_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
 
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/mame_2010/). Core may require bios files or special configurations to work properly.<br>
+
 ## Mattel Aquarius
 
 **System Folder:** [ROM or ISO Folder]<br>
@@ -256,6 +258,8 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\freeintv_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
 
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/freeintv/). Core may require bios files or special configurations to work properly.<br>
+
 ## Microsoft MSX
 
 **System Folder:** [ROM or ISO Folder]<br>
@@ -268,9 +272,13 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\fmsx_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
 
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/fmsx/). Core may require bios files or special configurations to work properly.<br>
+
 **Emulator Name:** Retroarch bluemsx<br>
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\bluemsx_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
+
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/bluemsx/). Core may require bios files or special configurations to work properly.<br>
 
 ## Microsoft MSX2
 
@@ -284,9 +292,13 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\fmsx_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
 
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/fmsx/). Core may require bios files or special configurations to work properly.<br>
+
 **Emulator Name:** Retroarch bluemsx<br>
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\bluemsx_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
+
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/bluemsx/). Core may require bios files or special configurations to work properly.<br>
 
 ## Microsoft Windows
 
@@ -336,6 +348,8 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\mednafen_pce_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
 
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_pce_fast/). Core may require bios files or special configurations to work properly.<br>
+
 ## NEC PC Engine CD
 
 **System Folder:** [ROM or ISO Folder]<br>
@@ -348,6 +362,8 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\mednafen_pce_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
 
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_pce_fast/). Core may require bios files or special configurations to work properly.<br>
+
 ## NEC PC-FX
 
 **System Folder:** [ROM or ISO Folder]<br>
@@ -359,6 +375,8 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Name:** Retroarch mednafen_pcfx<br>
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\mednafen_pcfx_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
+
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_pc_fx/). Core may require bios files or special configurations to work properly.<br>
 
 ## NEC SuperGrafx
 
