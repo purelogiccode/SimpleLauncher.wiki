@@ -114,6 +114,8 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location:** [Retroarch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\hatari_libretro.dll" -c "[Retroarch Folder]\hatari.cfg" -f<br>
 
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/hatari/). Core may require bios files or special configurations to work properly.<br>
+
 **Emulator Name:** Hatari<br>
 **Emulator Location:** [Hatari Folder]\hatari.exe<br>
 **Emulator Parameters:** <br>
@@ -130,6 +132,8 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location:** [Retroarch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\mednafen_wswan_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
 
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_cygne/). Core may require bios files or special configurations to work properly.<br>
+
 ## Bandai WonderSwan Color
 
 **System Folder:** [ROM or ISO Folder]<br>
@@ -141,6 +145,8 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Name:** Retroarch mednafen_wswan<br>
 **Emulator Location:** [Retroarch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\mednafen_wswan_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
+
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_cygne/). Core may require bios files or special configurations to work properly.<br>
 
 ## Casio PV-1000
 
@@ -165,6 +171,8 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Name:** Retroarch gearcoleco<br>
 **Emulator Location:** [Retroarch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\gearcoleco_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
+
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/gearcoleco/). Core may require bios files or special configurations to work properly.<br>
 
 ## Commodore 64
 
@@ -192,6 +200,8 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location:** [Retroarch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\puae_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
 
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/puae/) or at [GitHub Repository](https://github.com/libretro/libretro-uae). Core may require bios files or special configurations to work properly.<br>
+
 ## Magnavox Odyssey 2
 
 **System Folder:** [ROM or ISO Folder]<br>
@@ -203,6 +213,8 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Name:** Retroarch o2em<br>
 **Emulator Location:** [Retroarch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\o2em_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
+
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/o2em/). Core may require bios files or special configurations to work properly.<br>
 
 ## MAME
 
