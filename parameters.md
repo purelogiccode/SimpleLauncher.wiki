@@ -390,6 +390,8 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\mednafen_supergrafx_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
 
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_sgx/). Core may require bios files or special configurations to work properly.<br>
+
 ## Nintendo 3DS
 
 **System Folder:** [ROM or ISO Folder]<br>
@@ -401,6 +403,8 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Name:** Retroarch citra<br>
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\citra_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
+
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/citra/). Core may require bios files or special configurations to work properly.<br>
 
 **Emulator Name:** Citra<br>
 **Emulator Location:** [Citra Folder]\citra-qt.exe<br>
@@ -418,6 +422,8 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\mupen64plus_next_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
 
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/mupen64plus/). Core may require bios files or special configurations to work properly.<br>
+
 ## Nintendo 64DD
 
 **System Folder:** [ROM or ISO Folder]<br>
@@ -429,6 +435,8 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Name:** Retroarch mupen64plus_next<br>
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\mupen64plus_next_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
+
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/mupen64plus/). Core may require bios files or special configurations to work properly.<br>
 
 ## Nintendo DS
 
@@ -442,9 +450,13 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\melonds_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
 
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/melonds/). Core may require bios files or special configurations to work properly.<br>
+
 **Emulator Name:** Retroarch desmume<br>
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\desmume_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
+
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/desmume/). Core may require bios files or special configurations to work properly.<br>
 
 ## Nintendo Family Computer Disk System
 
