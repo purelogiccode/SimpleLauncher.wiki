@@ -172,6 +172,8 @@
 **Emulator Location:** [Retroarch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\vice_x64_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
 
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/vice/). Core may require bios files or special configurations to work properly.<br>
+
 ## Commodore Amiga CD32
 
 **System Folder:** [ROM or ISO Folder]<br>
