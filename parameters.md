@@ -24,6 +24,8 @@
 **Emulator Location:** [Retroarch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\stella_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
 
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/stella/). Core may require bios files or special configurations to work properly.<br>
+
 ## Atari 5200
 
 **System Folder:** [ROM or ISO Folder]<br>
@@ -47,6 +49,8 @@
 **Emulator Name:** Retroarch prosystem<br>
 **Emulator Location:** [Retroarch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\prosystem_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
+
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/prosystem/). Core may require bios files or special configurations to work properly.<br>
 
 ## Atari 8-Bit
 
@@ -95,6 +99,8 @@
 **Emulator Name:** Retroarch mednafen_lynx<br>
 **Emulator Location:** [Retroarch Folder]\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\mednafen_lynx_libretro.dll" -c "[Retroarch Folder]\Config.cfg" -f<br>
+
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_lynx/). Core may require bios files or special configurations to work properly.<br>
 
 ## Atari ST
 
