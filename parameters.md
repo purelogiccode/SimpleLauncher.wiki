@@ -542,6 +542,8 @@ cd /d "J:\Microsoft Windows\Mega Man 11"
 start game.exe
 ```
 
+Try launching your batch file directly outside of Simple Launcher first. If it works there, it should also work inside Simple Launcher.
+
 ## Microsoft Xbox
 
 **System Folder:** [ROM or ISO Folder]<br>
@@ -1150,6 +1152,8 @@ Bat file example:
 D:\Emulators\ScummVM\scummvm.exe -p "I:\ScummVM\The Curse Of Monkey Island (CD Windows)" --auto-detect --fullscreen
 ```
 
+Try launching your batch file directly outside of Simple Launcher first. If it works there, it should also work inside Simple Launcher.
+
 ## Sega Dreamcast
 
 **System Folder:** [ROM or ISO Folder]<br>
@@ -1401,6 +1405,8 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Parameters:** <br>
 
 Use the [program](https://github.com/drpetersonfernandes/ps3batchlaunchercreator) I wrote to generate the BAT files for you.
+
+Try launching your batch file directly outside of Simple Launcher first. If it works there, it should also work inside Simple Launcher.
 
 ## Sony PSP
 
