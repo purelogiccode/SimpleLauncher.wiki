@@ -27,9 +27,7 @@
 Core documentation can be found at [Libretro website](https://docs.libretro.com/library/stella/). Core may require bios files or special configurations to work properly.<br>
 
 **Emulator Name:** Stella<br>
-
 **Emulator Location:** [Stella Folder]\Stella.exe<br>
-
 **Emulator Parameters:** -fullscreen 1<br>
 
 Command line documentation can be found at [Stella website](https://stella-emu.github.io/docs/index.html#CommandLine).<br>
