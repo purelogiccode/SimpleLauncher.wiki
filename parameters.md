@@ -13,6 +13,27 @@
 **Emulator Location (Example):** C:\emulators\mame\mame.exe<br>
 **Emulator Parameters:** gx4000 -cart
 
+## Arcade (MAME)
+
+**System Folder:** [ROM Folder]<br>
+**System Is MAME?** true<br>
+**Format To Search In System Folder:** zip<br>
+**Extract File Before Launch?** false<br>
+**Format To Launch After Extraction:** <br>
+
+**Emulator Name:** MAME<br>
+**Emulator Location:** [MAME Folder]\mame.exe<br>
+**Emulator Location (Example):** C:\emulators\mame\mame.exe<br>
+**Emulator Parameters:** -rompath "[ROM Folder]"<br>
+**Emulator Parameters (Example):** -rompath "c:\mame\roms"<br>
+
+**Emulator Name:** Retroarch mame<br>
+**Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
+**Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters:** -L "[Retroarch Folder]\cores\mame_libretro.dll" -f<br>
+
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/mame_2010/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+
 ## Atari 2600
 
 **System Folder:** [ROM or ISO Folder]<br>
@@ -63,14 +84,6 @@ Command line documentation can be found at [Stella website](https://stella-emu.g
 
 Core documentation can be found at [Libretro website](https://docs.libretro.com/library/prosystem/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
 
-[//]: # (**Emulator Name:** A7800<br>)
-[//]: # (**Emulator Location:** [A7800 Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-[//]: # (**Emulator Name:** ProSystem<br>)
-[//]: # (**Emulator Location:** [ProSystem Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
 ## Atari 8-Bit
 
 **System Folder:** [ROM or ISO Folder]<br>
@@ -83,14 +96,6 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location:** [Altirra Folder]\Altirra64.exe<br>
 **Emulator Location (Example):** C:\emulators\altirra\Altirra64.exe<br>
 **Emulator Parameters:** /f<br>
-
-[//]: # (**Emulator Name:** Atari800<br>)
-[//]: # (**Emulator Location:** [Atari800 Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-[//]: # (**Emulator Name:** Atari++<br>)
-[//]: # (**Emulator Location:** [Atari++ Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
 
 ## Atari Jaguar
 
@@ -122,30 +127,22 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 
 **System Folder:** [ROM or ISO Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** zip<br>
-**Extract File Before Launch?** false<br>
-**Format To Launch After Extraction:** <br>
+**Format To Search In System Folder:** zip, 7z<br>
+**Extract File Before Launch?** true<br>
+**Format To Launch After Extraction:** lnx, o<br>
 
 **Emulator Name:** Retroarch mednafen_lynx<br>
 **Emulator Location:** [Retroarch Folder]\retroarch.exe<br>
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\mednafen_lynx_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_lynx/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
-
-[//]: # (**Emulator Name:** Felix<br>)
-[//]: # (**Emulator Location:** [Felix Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-[//]: # (**Emulator Name:** OpenEmu<br>)
-[//]: # (**Emulator Location:** [OpenEmu Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
+Core require BIOS file to run. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_lynx/). Please read core documentation.<br>
 
 ## Atari ST
 
 **System Folder:** [ROM or ISO Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** zip<br>
+**Format To Search In System Folder:** zip, msa, st, stx, dim, ipf<br>
 **Extract File Before Launch?** false<br>
 **Format To Launch After Extraction:** <br>
 
@@ -154,20 +151,14 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\hatari_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/hatari/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+Core requires BIOS file to run. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/hatari/). Please read core documentation.<br>
 
 **Emulator Name:** Hatari<br>
 **Emulator Location:** [Hatari Folder]\hatari.exe<br>
 **Emulator Location (Example):** C:\emulators\hatari\hatari.exe<br>
 **Emulator Parameters:** <br>
 
-[//]: # (**Emulator Name:** Steem SSE<br>)
-[//]: # (**Emulator Location:** [Steem SSE Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-[//]: # (**Emulator Name:** ARAnyM<br>)
-[//]: # (**Emulator Location:** [ARAnyM Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
+Emulator requires BIOS file to run. Emulator documentation can be found at [GitHub website](https://github.com/hatari/hatari). Please read emulator documentation.<br> 
 
 ## Bandai WonderSwan
 
@@ -189,10 +180,6 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location (Example):** C:\emulators\emuhawk\EmuHawk.exe<br>
 **Emulator Parameters:** <br>
 
-[//]: # (**Emulator Name:** ares<br>)
-[//]: # (**Emulator Location:** [ares Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
 ## Bandai WonderSwan Color
 
 **System Folder:** [ROM or ISO Folder]<br>
@@ -213,10 +200,6 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location (Example):** C:\emulators\emuhawk\EmuHawk.exe<br>
 **Emulator Parameters:** <br>
 
-[//]: # (**Emulator Name:** ares<br>)
-[//]: # (**Emulator Location:** [ares Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
 ## Casio PV-1000
 
 **System Folder:** [ROM or ISO Folder]<br>
@@ -234,16 +217,16 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 
 **System Folder:** [ROM or ISO Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** zip<br>
-**Extract File Before Launch?** false<br>
-**Format To Launch After Extraction:** <br>
+**Format To Search In System Folder:** zip, 7z<br>
+**Extract File Before Launch?** true<br>
+**Format To Launch After Extraction:** col, cv, bin, rom<br>
 
 **Emulator Name:** Retroarch gearcoleco<br>
 **Emulator Location:** [Retroarch Folder]\retroarch.exe<br>
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\gearcoleco_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/gearcoleco/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+Core requires a BIOS file to run. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/gearcoleco/). Please read core documentation.<br>
 
 ## Commodore 64
 
@@ -260,47 +243,11 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 
 Core documentation can be found at [Libretro website](https://docs.libretro.com/library/vice/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
 
-[//]: # (**Emulator Name:** Denise<br>)
-[//]: # (**Emulator Location:** [Denise Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-[//]: # (**Emulator Name:** Hoxs64<br>)
-[//]: # (**Emulator Location:** [Hoxs64 Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-[//]: # (**Emulator Name:** Z64K<br>)
-[//]: # (**Emulator Location:** [Z64K Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-[//]: # (**Emulator Name:** VirtualC64<br>)
-[//]: # (**Emulator Location:** [VirtualC64 Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-[//]: # (**Emulator Name:** Kernal64<br>)
-[//]: # (**Emulator Location:** [Kernal64 Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-## Commodore 128
-
-[//]: # (**System Folder:** [ROM or ISO Folder]<br>)
-[//]: # (**System Is MAME?** false<br>)
-[//]: # (**Format To Search In System Folder:** zip<br>)
-[//]: # (**Extract File Before Launch?** false<br>)
-[//]: # (**Format To Launch After Extraction:** <br>)
-
-[//]: # (**Emulator Name:** VICE<br>)
-[//]: # (**Emulator Location:** [VICE Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-[//]: # (**Emulator Name:** Z64K<br>)
-[//]: # (**Emulator Location:** [Z64K Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
 ## Commodore Amiga CD32
 
 **System Folder:** [ROM or ISO Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** chd<br>
+**Format To Search In System Folder:** chd, cue, ccd, nrg, mds, iso<br>
 **Extract File Before Launch?** false<br>
 **Format To Launch After Extraction:** <br>
 
@@ -309,23 +256,7 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\puae_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/puae/) or at [GitHub Repository](https://github.com/libretro/libretro-uae). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
-
-[//]: # (**Emulator Name:** WinUAE<br>)
-[//]: # (**Emulator Location:** [WinUAE Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-[//]: # (**Emulator Name:** FS-UAE<br>)
-[//]: # (**Emulator Location:** [FS-UAE Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-[//]: # (**Emulator Name:** Akiko<br>)
-[//]: # (**Emulator Location:** [Akiko Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-[//]: # (**Emulator Name:** Amiga Forever<br>)
-[//]: # (**Emulator Location:** [Amiga Forever Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
+Core requires a BIOS file to run. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/puae/) or at [GitHub Repository](https://github.com/libretro/libretro-uae). Please read core documentation.<br>
 
 ## LaserDisk
 
@@ -345,7 +276,7 @@ You need to create a bat file that can directly launch the game. Try launching y
 
 **System Folder:** [ROM or ISO Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** zip<br>
+**Format To Search In System Folder:** zip, 7z<br>
 **Extract File Before Launch?** true<br>
 **Format To Launch After Extraction:** bin<br>
 
@@ -354,40 +285,7 @@ You need to create a bat file that can directly launch the game. Try launching y
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\o2em_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/o2em/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
-
-[//]: # (**Emulator Name:** MAME<br>)
-[//]: # (**Emulator Location:** [MAME Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-[//]: # (**Emulator Name:** O2EM<br>)
-[//]: # (**Emulator Location:** [O2EM Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-[//]: # (**Emulator Name:** Pantheon<br>)
-[//]: # (**Emulator Location:** [Pantheon Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-## MAME
-
-**System Folder:** [ROM Folder]<br>
-**System Is MAME?** true<br>
-**Format To Search In System Folder:** zip<br>
-**Extract File Before Launch?** false<br>
-**Format To Launch After Extraction:** <br>
-
-**Emulator Name:** MAME<br>
-**Emulator Location:** [MAME Folder]\mame.exe<br>
-**Emulator Location (Example):** C:\emulators\mame\mame.exe<br>
-**Emulator Parameters:** -rompath "[ROM Folder]"<br>
-**Emulator Parameters (Example):** -rompath "c:\mame\roms"<br>
-
-**Emulator Name:** Retroarch mame<br>
-**Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
-**Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters:** -L "[Retroarch Folder]\cores\mame_libretro.dll" -f<br>
-
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/mame_2010/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+Core requires a BIOS file to run. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/o2em/). Please read core documentation.<br>
 
 ## Mattel Aquarius
 
@@ -402,15 +300,11 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location (Example):** C:\emulators\aqualite\AquaLite.exe<br>
 **Emulator Parameters:** <br>
 
-[//]: # (**Emulator Name:** MAME<br>)
-[//]: # (**Emulator Location:** [MAME Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
 ## Mattel Intellivision
 
 **System Folder:** [ROM or ISO Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** zip<br>
+**Format To Search In System Folder:** zip, 7z<br>
 **Extract File Before Launch?** true<br>
 **Format To Launch After Extraction:** int, rom, bin<br>
 
@@ -419,59 +313,61 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\freeintv_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/freeintv/). Core may require bios files or special configurations to work properly. Please read documentation.<br>
-
-[//]: # (**Emulator Name:** MAME<br>)
-[//]: # (**Emulator Location:** [MAME Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-[//]: # (**Emulator Name:** jzIntv<br>)
-[//]: # (**Emulator Location:** [jzIntv Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
+Core requires a BIOS file to run. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/freeintv/). Please read the documentation.<br >
 
 ## Microsoft MSX
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ROM Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** zip<br>
+**Format To Search In System Folder:** zip, 7z<br>
 **Extract File Before Launch?** true<br>
 **Format To Launch After Extraction:** rom, ri, mx1, mx2, col, dsk, cas, sg, sc, m3u<br>
+
+**Emulator Name:** OpenMSX<br>
+**Emulator Location:** [OpenMSX Folder]\openmsx.exe<br>
+**Emulator Location (Example):** C:\emulators\OpenMSX\openmsx.exe<br>
+**Emulator Parameters:** <br>
 
 **Emulator Name:** Retroarch bluemsx<br>
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\bluemsx_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/bluemsx/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+Core requires BIOS or Other Files to run. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/bluemsx/). Please read core documentation.<br>
 
 **Emulator Name:** Retroarch fmsx<br>
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\fmsx_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/fmsx/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+Core requires BIOS or Other Files to run. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/fmsx/). Please read core documentation.<br>
 
 ## Microsoft MSX2
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ROM Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** zip<br>
+**Format To Search In System Folder:** zip, 7z<br>
 **Extract File Before Launch?** true<br>
 **Format To Launch After Extraction:** rom, ri, mx1, mx2, col, dsk, cas, sg, sc, m3u<br>
+
+**Emulator Name:** OpenMSX<br>
+**Emulator Location:** [OpenMSX Folder]\openmsx.exe<br>
+**Emulator Location (Example):** C:\emulators\OpenMSX\openmsx.exe<br>
+**Emulator Parameters:** <br>
 
 **Emulator Name:** Retroarch bluemsx<br>
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\bluemsx_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/bluemsx/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+Core requires BIOS or Other Files to run. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/bluemsx/). Please read core documentation.<br>
 
 **Emulator Name:** Retroarch fmsx<br>
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\fmsx_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/fmsx/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+Core requires BIOS or Other Files to run. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/fmsx/). Please read core documentation.<br>
 
 ## Microsoft Windows
 
@@ -495,11 +391,11 @@ cd /d "J:\Microsoft Windows\Mega Man 11"
 start game.exe
 ```
 
-Try launching your batch file outside Simple Launcher. If it works there, it will work inside Simple Launcher.
+Try launching your batch file outside Simple Launcher. If it works there, it will work inside Simple Launcher.<br>
 
 ## Microsoft Xbox
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ISO Folder]<br>
 **System Is MAME?** false<br>
 **Format To Search In System Folder:** iso<br>
 **Extract File Before Launch?** false<br>
@@ -510,9 +406,12 @@ Try launching your batch file outside Simple Launcher. If it works there, it wil
 **Emulator Location (Example):** C:\emulators\xemu\xemu.exe<br>
 **Emulator Parameters:** -full-screen -dvd_path<br>
 
+This emulator requires BIOS and Special Files to run properly. The list of required files can be found [here](https://xemu.app/docs/required-files/).<br>
+The ISO file needs to be formated in XBOX format, as the original XBOX discs. You can find information about that [here](https://xemu.app/docs/disc-images/).<br>
+
 ## Microsoft Xbox 360
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ISO Folder]<br>
 **System Is MAME?** false<br>
 **Format To Search In System Folder:** iso<br>
 **Extract File Before Launch?** false<br>
@@ -523,9 +422,9 @@ Try launching your batch file outside Simple Launcher. If it works there, it wil
 **Emulator Location (Example):** C:\emulators\xenia\xenia.exe<br>
 **Emulator Parameters:** <br>
 
-## NEC PC Engine / Turbografx-16
+## NEC PC Engine / TurboGrafx-16
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ROM Folder]<br>
 **System Is MAME?** false<br>
 **Format To Search In System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
@@ -538,19 +437,11 @@ Try launching your batch file outside Simple Launcher. If it works there, it wil
 
 Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_pce_fast/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
 
-[//]: # (**Emulator Name:** ares<br>)
-[//]: # (**Emulator Location:** [ares Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-[//]: # (**Emulator Name:** Mesen<br>)
-[//]: # (**Emulator Location:** [Mesen Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
 ## NEC PC Engine CD
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ISO Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** chd<br>
+**Format To Search In System Folder:** chd, pce, cue, ccd, iso, img, bin<br>
 **Extract File Before Launch?** false<br>
 **Format To Launch After Extraction:** <br>
 
@@ -559,22 +450,20 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\mednafen_pce_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_pce_fast/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+This core requires BIOS file to run. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_pce_fast/). Please read core documentation.<br>
 
-**Emulator Name:** BizHawk<br>
-**Emulator Location:** [BizHawk Folder]\EmuHawk.exe<br>
-**Emulator Location (Example):** C:\emulators\bizhawk\EmuHawk.exe<br>
-**Emulator Parameters:** <br>
+**Emulator Name:** ares<br>
+**Emulator Location:** [ares Folder]\ares.exe<br>
+**Emulator Location (Example):** C:\emulators\ares\ares-v138\ares.exe<br>
+**Emulator Parameters:** --system "PC Engine CD"<br>
 
-[//]: # (**Emulator Name:** Mesen<br>)
-[//]: # (**Emulator Location:** [Mesen Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
+Command-line options can be found at [ares GitHub](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
 
 ## NEC PC-FX
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ISO Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** chd<br>
+**Format To Search In System Folder:** chd, cue, ccd, toc<br>
 **Extract File Before Launch?** false<br>
 **Format To Launch After Extraction:** <br>
 
@@ -583,16 +472,16 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\mednafen_pcfx_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_pc_fx/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+This core requires BIOS file. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_pc_fx/). Please read core documentation.<br>
 
 **Emulator Name:** BizHawk<br>
 **Emulator Location:** [BizHawk Folder]\EmuHawk.exe<br>
 **Emulator Location (Example):** C:\emulators\bizhawk\EmuHawk.exe<br>
 **Emulator Parameters:** <br>
 
-## NEC Supergrafx
+## NEC SuperGrafx
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ROM Folder]<br>
 **System Is MAME?** false<br>
 **Format To Search In System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
@@ -604,14 +493,6 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\mednafen_supergrafx_libretro.dll" -f<br>
 
 Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_sgx/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
-
-[//]: # (**Emulator Name:** Mesen<br>)
-[//]: # (**Emulator Location:** [Mesen Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
-
-[//]: # (**Emulator Name:** ares<br>)
-[//]: # (**Emulator Location:** [ares Folder]\.exe<br>)
-[//]: # (**Emulator Parameters:** <br>)
 
 ## Nintendo 3DS
 
@@ -635,41 +516,36 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 
 ## Nintendo 64
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ROM Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** zip<br>
-**Extract File Before Launch?** false<br>
-**Format To Launch After Extraction:** <br>
+**Format To Search In System Folder:** zip, 7z<br>
+**Extract File Before Launch?** true<br>
+**Format To Launch After Extraction:** n64, v64, z64, bin, u1, ndd, gb<br>
 
 **Emulator Name:** Retroarch mupen64plus_next<br>
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\mupen64plus_next_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/mupen64plus/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/mupen64plus/). Please read core documentation.<br>
 
 ## Nintendo 64DD
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ROM Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** zip<br>
-**Extract File Before Launch?** false<br>
-**Format To Launch After Extraction:** <br>
+**Format To Search In System Folder:** zip, 7z<br>
+**Extract File Before Launch?** true<br>
+**Format To Launch After Extraction:** n64, v64, z64, bin, u1, ndd, gb<br>
 
 **Emulator Name:** Retroarch mupen64plus_next<br>
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\mupen64plus_next_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/mupen64plus/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
-
-**Emulator Name:** BizHawk<br>
-**Emulator Location:** [BizHawk Folder]\EmuHawk.exe<br>
-**Emulator Location (Example):** C:\emulators\bizhawk\EmuHawk.exe<br>
-**Emulator Parameters:** <br>
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/mupen64plus/). Please read core documentation.<br>
 
 ## Nintendo DS
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ROM Folder]<br>
 **System Is MAME?** false<br>
 **Format To Search In System Folder:** zip, 7z<br>
 **Extract File Before Launch?** true<br>
@@ -691,36 +567,36 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 
 ## Nintendo Family Computer Disk System
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ROM Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** zip<br>
-**Extract File Before Launch?** false<br>
-**Format To Launch After Extraction:** <br>
+    **Format To Search In System Folder:** zip, 7z<br>
+**Extract File Before Launch?** true<br>
+**Format To Launch After Extraction:** nes, fds, unf, unif<br>
 
 **Emulator Name:** Retroarch mesen<br>
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\mesen_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/mesen/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+This core requires a BIOS file. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/mesen/). Please read core documentation.<br>
 
 **Emulator Name:** Retroarch nestopia<br>
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\nestopia_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/nestopia_ue/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+This core requires a BIOS file. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/nestopia_ue/). Please read core documentation.<br>
 
 **Emulator Name:** Retroarch fceumm<br>
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\fceumm_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/fceumm/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+This core requires a BIOS file. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/fceumm/). Please read core documentation.<br>
 
 ## Nintendo Game Boy
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ROM Folder]<br>
 **System Is MAME?** false<br>
 **Format To Search In System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
@@ -735,7 +611,7 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 
 ## Nintendo Game Boy Advance
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ROM Folder]<br>
 **System Is MAME?** false<br>
 **Format To Search In System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
@@ -750,7 +626,7 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 
 ## Nintendo Game Boy Color
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ROM Folder]<br>
 **System Is MAME?** false<br>
 **Format To Search In System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
@@ -767,9 +643,9 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 
 **System Folder:** [ROM or ISO Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** zip, 7z<br>
-**Extract File Before Launch?** true<br>
-**Format To Launch After Extraction:** elf, iso, gcm, dol, tgc, wbfs, ciso, gcz, wad, rvz<br>
+**Format To Search In System Folder:** rvz<br>
+**Extract File Before Launch?** false<br>
+**Format To Launch After Extraction:** <br>
 
 **Emulator Name:** Dolphin<br>
 **Emulator Location:** [Dolphin Folder]\Dolphin.exe<br>
@@ -781,22 +657,15 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\dolphin_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/dolphin/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+This core requires Special Files to work correctly. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/dolphin/). Please read core documentation.<br>
 
 ## Nintendo NES
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ROM Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** zip, 7z<br>
+**Format To Search In System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Format To Launch After Extraction:** <br>
-
-**Emulator Name:** Retroarch fceumm<br>
-**Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
-**Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters:** -L "[Retroarch Folder]\cores\fceumm_libretro.dll" -f<br>
-
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/fceumm/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
 
 **Emulator Name:** Retroarch mesen<br>
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
@@ -812,6 +681,13 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 
 Core documentation can be found at [Libretro website](https://docs.libretro.com/library/nestopia_ue/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
 
+**Emulator Name:** Retroarch fceumm<br>
+**Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
+**Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters:** -L "[Retroarch Folder]\cores\fceumm_libretro.dll" -f<br>
+
+Core documentation can be found at [Libretro website](https://docs.libretro.com/library/fceumm/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+
 ## Nintendo Satellaview
 
 **System Folder:** [ROM Folder]<br>
@@ -825,11 +701,11 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location (Example):** C:\emulators\ares\ares-v138\ares.exe<br>
 **Emulator Parameters:** --system "Super Famicom"<br>
 
-Command-line options can be found at [ares github](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+Command-line options can be found at [ares GitHub](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
 
 ## Nintendo SNES
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ROM Folder]<br>
 **System Is MAME?** false<br>
 **Format To Search In System Folder:** zip, 7z<br>
 **Extract File Before Launch?** true<br>
@@ -849,7 +725,7 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 
 ## Nintendo SNES MSU1
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ROM Folder]<br>
 **System Is MAME?** false<br>
 **Format To Search In System Folder:** zip, 7z<br>
 **Extract File Before Launch?** true<br>
@@ -894,17 +770,17 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Extract File Before Launch?** false<br>
 **Format To Launch After Extraction:** <br>
 
+**Emulator Name:** Dolphin<br>
+**Emulator Location:** [Dolphin Folder]\Dolphin.exe<br>
+**Emulator Location (Example):** C:\emulators\dolphin\Dolphin.exe<br>
+**Emulator Parameters:** <br>
+
 **Emulator Name:** Retroarch dolphin<br>
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\dolphin_libretro.dll" -f<br>
 
 Core documentation can be found at [Libretro website](https://docs.libretro.com/library/dolphin/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
-
-**Emulator Name:** Dolphin<br>
-**Emulator Location:** [Dolphin Folder]\Dolphin.exe<br>
-**Emulator Location (Example):** C:\emulators\dolphin\Dolphin.exe<br>
-**Emulator Parameters:** <br>
 
 ## Nintendo WiiU
 
@@ -927,23 +803,23 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Extract File Before Launch?** false<br>
 **Format To Launch After Extraction:** <br>
 
-**Emulator Name:** Retroarch dolphin<br>
-**Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
-**Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters:** -L "[Retroarch Folder]\cores\dolphin_libretro.dll" -f<br>
-
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/dolphin/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
-
 **Emulator Name:** Dolphin<br>
 **Emulator Location:** [Dolphin Folder]\Dolphin.exe<br>
 **Emulator Location (Example):** C:\emulators\dolphin\Dolphin.exe<br>
 **Emulator Parameters:** <br>
 
+**Emulator Name:** Retroarch dolphin<br>
+**Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
+**Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters:** -L "[Retroarch Folder]\cores\dolphin_libretro.dll" -f<br>
+
+This core requires Special Files to work correctly. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/dolphin/). Please read core documentation.<br>
+
 ## Panasonic 3DO
 
 **System Folder:** [ROM or ISO Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** chd<br>
+**Format To Search In System Folder:** iso, bin, chd, cue<br>
 **Extract File Before Launch?** false<br>
 **Format To Launch After Extraction:** <br>
 
@@ -952,7 +828,7 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\opera_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/opera/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+This core requires Bios or Other files to run properly. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/opera/). Please read core documentation.<br>
 
 ## Philips CD-i
 
@@ -967,7 +843,7 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\same_cdi_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/same_cdi/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+This core requires Bios or Other files to run properly. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/same_cdi/). Please read core documentation.<br>
 
 ## ScummVM
 
@@ -999,25 +875,25 @@ Try launching your batch file directly outside of Simple Launcher first. If it w
 
 **System Folder:** [ROM or ISO Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** chd<br>
+**Format To Search In System Folder:** chd, gdi, cue, bin, cdi<br>
 **Extract File Before Launch?** false<br>
 **Format To Launch After Extraction:** <br>
-
-**Emulator Name:** Retroarch flycast<br>
-**Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
-**Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters:** -L "[Retroarch Folder]\cores\flycast_libretro.dll" -f<br>
-
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/flycast/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
 
 **Emulator Name:** Redream<br>
 **Emulator Location:** [Redream Folder]\redream.exe<br>
 **Emulator Location (Example):** C:\emulators\redream\redream.exe<br>
 **Emulator Parameters:** <br>
 
+**Emulator Name:** Retroarch flycast<br>
+**Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
+**Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters:** -L "[Retroarch Folder]\cores\flycast_libretro.dll" -f<br>
+
+This core requires Bios or Other files to run properly. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/flycast/). Please read core documentation.<br>
+
 ## Sega Game Gear
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ROM Folder]<br>
 **System Is MAME?** false<br>
 **Format To Search In System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
@@ -1032,7 +908,7 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 
 ## Sega Genesis
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ROM Folder]<br>
 **System Is MAME?** false<br>
 **Format To Search In System Folder:** zip, 7z<br>
 **Extract File Before Launch?** false<br>
@@ -1061,9 +937,9 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 
 ## Sega Genesis 32X
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ROM Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** zip, 7z<br>
+**Format To Search In System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Format To Launch After Extraction:** <br>
 
@@ -1076,9 +952,9 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 
 ## Sega Genesis CD
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ISO Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** chd<br>
+**Format To Search In System Folder:** chd, bin, cue, iso<br>
 **Extract File Before Launch?** false<br>
 **Format To Launch After Extraction:** <br>
 
@@ -1087,14 +963,21 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\picodrive_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/picodrive/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+This core requires Bios or Other files to run properly. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/picodrive/). Please read core documentation.<br>
 
 **Emulator Name:** Retroarch genesis_plus_gx<br>
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\genesis_plus_gx_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/genesis_plus_gx/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+This core requires Bios or Other files to run properly. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/genesis_plus_gx/). Please read core documentation.<br>
+
+**Emulator Name:** ares<br>
+**Emulator Location:** [ares Folder]\ares.exe<br>
+**Emulator Location (Example):** C:\emulators\ares\ares-v138\ares.exe<br>
+**Emulator Parameters:** --system "Mega CD"<br>
+
+Command-line options can be found at [ares GitHub](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
 
 ## Sega Master System
 
@@ -1137,7 +1020,7 @@ Before using Simple Launcher, first try running your batch file directly. If it 
 
 **System Folder:** [ROM or ISO Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** chd<br>
+**Format To Search In System Folder:** chd, cue, toc, m3u, ccd<br>
 **Extract File Before Launch?** false<br>
 **Format To Launch After Extraction:** <br>
 
@@ -1146,7 +1029,7 @@ Before using Simple Launcher, first try running your batch file directly. If it 
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\mednafen_saturn_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_saturn/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+This core requires Bios or Other files to run properly. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_saturn/). Please read core documentation.<br>
 
 ## Sega SC-3000
 
@@ -1161,11 +1044,6 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location (Example):** C:\emulators\bizhawk\EmuHawk.exe<br>
 **Emulator Parameters:** <br>
 
-**Emulator Name:** MasterGear<br>
-**Emulator Location:** [MasterGear Folder]\MG.exe<br>
-**Emulator Location (Example):** C:\emulators\mastergear\MG.exe<br>
-**Emulator Parameters:** <br>
-
 ## Sega SG-1000
 
 **System Folder:** [ROM or ISO Folder]<br>
@@ -1177,11 +1055,6 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Name:** BizHawk<br>
 **Emulator Location:** [BizHawk Folder]\EmuHawk.exe<br>
 **Emulator Location (Example):** C:\emulators\bizhawk\EmuHawk.exe<br>
-**Emulator Parameters:** <br>
-
-**Emulator Name:** MasterGear<br>
-**Emulator Location:** [MasterGear Folder]\MG.exe<br>
-**Emulator Location (Example):** C:\emulators\mastergear\MG.exe<br>
 **Emulator Parameters:** <br>
 
 ## Sinclair ZX Spectrum
@@ -1201,9 +1074,9 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 
 ## SNK Neo Geo CD
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ISO Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** chd<br>
+**Format To Search In System Folder:** chd, cue<br>
 **Extract File Before Launch?** false<br>
 **Format To Launch After Extraction:** <br>
 
@@ -1212,11 +1085,11 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\neocd_libretro.dll" -f<br>
 
-Core documentation can be found at GitHub [here](https://github.com/libretro/neocd_libretro) and [here](https://github.com/libretro/libretro-core-info/blob/master/neocd_libretro.info). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
+This core requires BIOS or Other files to run properly. Core documentation can be found at GitHub [here](https://github.com/libretro/neocd_libretro) and [here](https://github.com/libretro/libretro-core-info/blob/master/neocd_libretro.info). Please read core documentation.<br>
 
 ## SNK Neo Geo Pocket
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ROM Folder]<br>
 **System Is MAME?** false<br>
 **Format To Search In System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
@@ -1246,36 +1119,40 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 
 ## Sony Playstation 1
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ISO Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** chd<br>
+**Format To Search In System Folder:** chd, cue, bin, img, mds, mdf, pbp<br>
 **Extract File Before Launch?** false<br>
 **Format To Launch After Extraction:** <br>
-
-**Emulator Name:** Retroarch mednafen_psx<br>
-**Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
-**Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters:** -L "[Retroarch Folder]\cores\mednafen_psx_libretro.dll" -f<br>
-
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_psx/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
 
 **Emulator Name:** DuckStation<br>
 **Emulator Location:** [DuckStation Folder]\duckstation-qt-x64-ReleaseLTCG.exe<br>
 **Emulator Location (Example):** C:\emulators\duckstation\duckstation-qt-x64-ReleaseLTCG.exe<br>
 **Emulator Parameters:** -fullscreen<br>
 
+This emulator requires a BIOS file to run. Core documentation can be found at [GitHub](https://github.com/stenzek/duckstation). Please read core documentation.<br>
+
+**Emulator Name:** Retroarch mednafen_psx<br>
+**Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
+**Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters:** -L "[Retroarch Folder]\cores\mednafen_psx_libretro.dll" -f<br>
+
+This emulator requires a BIOS file to run. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/beetle_psx/). Please read core documentation.<br>
+
 ## Sony Playstation 2
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ISO Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** chd<br>
+**Format To Search In System Folder:** chd, bin, iso, mdf, cso, zso, gz<br>
 **Extract File Before Launch?** false<br>
 **Format To Launch After Extraction:** <br>
 
 **Emulator Name:** PCSX2<br>
-**Emulator Location:** [PCSX2 Folder]\pcsx2-qtx64-avx2.exe<br>
-**Emulator Location (Example):** C:\emulators\pcsx2\pcsx2-qtx64-avx2.exe<br>
-**Emulator Parameters:** <br>
+**Emulator Location:** [PCSX2 Folder]\pcsx2-qt.exe<br>
+**Emulator Location (Example):** C:\emulators\pcsx2\pcsx2-qt.exe<br>
+**Emulator Parameters:** -fullscreen<br>
+
+This emulator requires a BIOS file to run. Documentation can be found at [Emulator website](https://pcsx2.net/docs/). Please read the documentation.<br >
 
 ## Sony Playstation 3
 
@@ -1289,26 +1166,25 @@ Core documentation can be found at [Libretro website](https://docs.libretro.com/
 **Emulator Location:** <br>
 **Emulator Parameters:** <br>
 
-Use the [program](https://github.com/drpetersonfernandes/ps3batchlaunchercreator) I wrote to generate the BAT files for you.
-
-Try launching your batch file outside Simple Launcher first. If it works there, it should also work inside Simple Launcher.
+Use the [program](https://github.com/drpetersonfernandes/ps3batchlaunchercreator) I wrote to generate the BAT files for you.<br>
+Try launching your batch file outside Simple Launcher first. If it works there, it should also work inside Simple Launcher.<br>
 
 ## Sony PSP
 
-**System Folder:** [ROM or ISO Folder]<br>
+**System Folder:** [ISO Folder]<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** cso, chd<br>
+**Format To Search In System Folder:** cso, chd, iso, pbp, elf, prx<br>
 **Extract File Before Launch?** false<br>
 **Format To Launch After Extraction:** <br>
+
+**Emulator Name:** PPSSPP<br>
+**Emulator Location:** [PPSSPP Folder]\PPSSPPWindows64.exe<br>
+**Emulator Location (Example):** C:\emulators\ppsspp\PPSSPPWindows64.exe<br>
+**Emulator Parameters:** --fullscreen<br>
 
 **Emulator Name:** Retroarch ppsspp<br>
 **Emulator Location:** [RetroArch Folder]\retroarch.exe<br>
 **Emulator Location (Example):** C:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters:** -L "[Retroarch Folder]\cores\ppsspp_libretro.dll" -f<br>
 
-Core documentation can be found at [Libretro website](https://docs.libretro.com/library/ppsspp/). Core may require bios files or special configurations to work properly. Please read core documentation.<br>
-
-**Emulator Name:** PPSSPP<br>
-**Emulator Location:** [PPSSPP Folder]\PPSSPPWindows64.exe<br>
-**Emulator Location (Example):** C:\emulators\ppsspp\PPSSPPWindows64.exe<br>
-**Emulator Parameters:** --fullscreen<br>
+This core requires Special Files to work properly. Core documentation can be found at [Libretro website](https://docs.libretro.com/library/ppsspp/). Please read core documentation.<br>
