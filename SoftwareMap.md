@@ -1,4 +1,4 @@
-Here is a class diagram that represents a high-level "software map" of your `SimpleLauncher` application.
+Here is a class diagram that represents a high-level "software map" of the `SimpleLauncher` application.
 
 ![SoftwareMap](https://github.com/drpetersonfernandes/SimpleLauncher/blob/master/PlantUML.png)
 
