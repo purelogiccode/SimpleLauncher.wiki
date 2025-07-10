@@ -150,7 +150,7 @@ Here's a breakdown of the `system.xml` structure and fields:
 | **FileFormatsToLaunch** | Required if `ExtractFileBeforeLaunch` is `true`. A comma-separated list of extensions to look for *inside* the extracted archive. The first one found will be launched. | `smc, sfc` |
 | **EmulatorName** | A unique name for this emulator configuration (e.g., "RetroArch Snes9x", "ZSNES"). | `RetroArch Snes9x` |
 | **EmulatorLocation** | The path to the emulator's executable file. | `.\emulators\RetroArch\retroarch.exe` |
-| **EmulatorParameters** | The command-line arguments to pass to the emulator. Use `%ROM%` as a placeholder for the game file path. | `-L "cores\snes9x_libretro.dll" "%ROM%"` |
+| **EmulatorParameters** | The command-line arguments to pass to the emulator. | `-L "cores\snes9x_libretro.dll"` |
 | **ReceiveANotification...** | `true` or `false`. If `true`, Simple Launcher will show a message if the emulator exits with an error code. | `true` |
 
 ### Path Placeholders
