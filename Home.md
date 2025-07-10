@@ -162,7 +162,7 @@ To make your configuration portable, you can use special placeholders in path fi
 **Example Usage in `system.xml`:**
 ```xml
 <EmulatorLocation>%BASEFOLDER%\emulators\RetroArch\retroarch.exe</EmulatorLocation>
-<EmulatorParameters>-L "%EMULATORFOLDER%\cores\snes9x_libretro.dll" -f "%ROM%"</EmulatorParameters>
+<EmulatorParameters>-L "%EMULATORFOLDER%\cores\snes9x_libretro.dll" -f</EmulatorParameters>
 ```
 
 ## 5. Main Window and UI
