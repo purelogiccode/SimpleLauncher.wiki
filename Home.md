@@ -253,7 +253,7 @@ Simple Launcher's most powerful feature is its ability to handle different file 
 - The update process uses a separate `Updater.exe` application to ensure a smooth transition.
 
 ## 7. Bundled Tools
-Simple Launcher includes a suite of command-line tools accessible from the **Tools** menu to help you manage your game library.
+Simple Launcher includes a suite of tools accessible from the **Tools** menu to help you manage your game library.
 
 | Tool | Description |
 | :--- | :--- |
