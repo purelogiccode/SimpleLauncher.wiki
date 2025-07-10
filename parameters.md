@@ -714,8 +714,18 @@ If you prefer to use BAT files, use the tool available in the 'Simple Launcher' 
 This emulator requires BIOS and system files to work properly.<br>
 The list of required files can be found on [Xemu Website](https://xemu.app/docs/required-files/).<br>
 
-The ISO file needs to be formated in XBOX format, as the original XBOX discs.
-You can find information about that on [Xemu Website](https://xemu.app/docs/disc-images/).
+The ISO file needs to be formated in XISO format, as the original XBOX discs.
+You can find a tool in the 'Simple Launcher' tools menu that can convert ISO to XISO format.
+
+**Emulator Name:** Cxbx-Reloaded<br>
+**Emulator Path (Example):** c:\emulators\Cxbx-Reloaded\cxbx.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+For this emulator to work in 'Simple Launcher' you need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany).<br>
+'Simple Launcher' has logic to mount XISO files into a virtual drive on Window and then load the file default.exe.<br>
+
+The ISO file needs to be formated in XISO format, as the original XBOX discs.
 You can find a tool in the 'Simple Launcher' tools menu that can convert ISO to XISO format.
 
 ## Microsoft Xbox 360
@@ -738,6 +748,9 @@ You can find a tool in the 'Simple Launcher' tools menu that can convert ISO to 
 **Emulator Parameters:** <br>
 **Fullscreen Parameter:** <br>
 
+I recommend that you convert the original Redump ISO file to an optimized XISO file, which is smaller.
+You can find a tool in the 'Simple Launcher' tools menu that can optimize original Xbox ISO files.
+
 ## Microsoft Xbox 360 XBLA
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
@@ -746,6 +759,10 @@ You can find a tool in the 'Simple Launcher' tools menu that can convert ISO to 
 **%BASEFOLDER%** - Represents the Simple Launcher folder<br>
 **%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
 **%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+
+There are multiple ways to use this emulator. You can use [Game Folders] or ZIP files.<br>
+
+**Option 1 - Use [Game Folders]**
 
 **System Folder (Example):** c:\Microsoft Xbox 360 XBLA<br>
 **System Is MAME?** false<br>
@@ -758,7 +775,24 @@ You can find a tool in the 'Simple Launcher' tools menu that can convert ISO to 
 **Emulator Parameters:** <br>
 **Fullscreen Parameter:** <br>
 
-You can find a tool in the 'Simple Launcher' tools menu that can generate BAT files for you.
+Use the tool 'Create Batch Files For Xbox360 XBLA Games' in the 'Simple Launcher' tools menu.
+This tool will generate BAT files for you.
+
+**Option 2 - Use ZIP files (Recommended)**
+
+**System Folder (Example):** c:\Microsoft Xbox 360 XBLA<br>
+**System Is MAME?** false<br>
+**Format To Search In System Folder:** zip<br>
+**Extract File Before Launch?** false<br>
+**Format To Launch After Extraction:** <br>
+
+**Emulator Name:** Xenia<br>
+**Emulator Path (Example):** c:\emulators\Xenia\xenia_canary.exe<br>
+**Emulator Parameters:** <br>
+**Fullscreen Parameter:** <br>
+
+You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany).<br>
+'Simple Launcher' will mount the ZIP file into a virtual drive, then load the game inside '000D0000' folder.<br>
 
 ## NEC PC Engine / TurboGrafx 16
 
@@ -1018,9 +1052,9 @@ This emulator requires a BIOS file to work properly.
 
 **System Folder (Example):** c:\Nintendo DS<br>
 **System Is MAME?** false<br>
-**Format To Search In System Folder:** zip, 7z<br>
+**Format To Search In System Folder:** zip<br>
 **Extract File Before Launch?** true<br>
-**Format To Launch After Extraction:** nds, bin<br>
+**Format To Launch After Extraction:** nds<br>
 
 **Emulator Name:** Retroarch melonds<br>
 **Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
@@ -1035,6 +1069,20 @@ Core documentation can be found on [Libretro Website](https://docs.libretro.com/
 **Fullscreen Parameter:** -f<br>
 
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/desmume/).
+
+**Emulator Name:** melonDS<br>
+**Emulator Path (Example):** c:\emulators\melonDS\melonDS.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+Emulator repository available on [GitHub](https://github.com/melonDS-emu/melonDS).
+
+**Emulator Name:** DeSmuME<br>
+**Emulator Path (Example):** c:\emulators\DeSmuME\DeSmuME.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+Emulator repository available on [GitHub](https://github.com/TASEmulators/desmume).
 
 ## Nintendo Family Computer Disk System
 
@@ -1547,6 +1595,10 @@ Core may require BIOS files or system files to work properly.
 **%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
 **%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
 
+There are multiple ways to use this program. You can use [Game Folders] or ZIP files.<br>
+
+**Option 1 - Use [Game Folders]**
+
 **System Folder (Example):** c:\ScummVM<br>
 **System Is MAME?** false<br>
 **Format To Search In System Folder:** bat<br>
@@ -1558,9 +1610,25 @@ Core may require BIOS files or system files to work properly.
 **Emulator Parameters:** <br>
 **Fullscreen Parameter:** <br>
 
-Command line parameters can be found on [ScummVM Website](https://scumm-thedocs.readthedocs.io/en/latest/advanced/command_line.html#command-line-interface).<br>
+Use the tool available in the 'Simple Launcher' tools menu to generate BAT files for you.
 
-Use the tool available in the 'Simple Launcher' menu to generate BAT files for you.
+**Option 2 - Use ZIP files**
+
+**System Folder (Example):** c:\ScummVM<br>
+**System Is MAME?** false<br>
+**Format To Search In System Folder:** zip<br>
+**Extract File Before Launch?** false<br>
+**Format To Launch After Extraction:** <br>
+
+**Emulator Name:** ScummVM<br>
+**Emulator Path:** c:\Emulators\ScummVM\scummvm.exe<br>
+**Emulator Parameters:** --auto-detect --fullscreen<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany).<br>
+'Simple Launcher' will mount the ZIP file into a virtual drive, then load the game using the program.<br>
+
+Command line parameters can be found on [ScummVM Website](https://scumm-thedocs.readthedocs.io/en/latest/advanced/command_line.html#command-line-interface).<br>
 
 ## Sega Dreamcast
 
@@ -2020,6 +2088,26 @@ Core may require BIOS files or system files to work properly.
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:**
 
+## SNK Neo Geo
+
+**Double-check file and folder paths when entering them in Simple Launcher.**<br>
+
+**If you want to use relative paths, use the following placeholders:**<br>
+**%BASEFOLDER%** - Represents the Simple Launcher folder<br>
+**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
+**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+
+**System Folder (Example):** c:\SNK Neo Geo<br>
+**System Is MAME?** true<br>
+**Format To Search In System Folder:** zip<br>
+**Extract File Before Launch?** false<br>
+**Format To Launch After Extraction:** <br>
+
+**Emulator Name:** MAME<br>
+**Emulator Path (Example):** C:\emulators\mame\mame.exe<br>
+**Emulator Parameters (Example):** -rompath "c:\emulators\mame\roms;c:\emulators\mame\bios"<br>
+**Fullscreen Parameter:** -window<br>
+
 ## SNK Neo Geo CD
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
@@ -2066,6 +2154,14 @@ Core may require BIOS files or system files to work properly.
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_neopop/).<br>
 Core may require BIOS files or system files to work properly.
 
+**Emulator Name:** Retroarch race<br>
+**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example):** -L "c:\emulators\retroarch\cores\race_libretro.dll" -f<br>
+**Fullscreen Parameter:** -f<br>
+
+Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/race/).<br>
+Core may require BIOS files or system files to work properly.
+
 **Emulator Name:** Mednafen<br>
 **Emulator Path (Example):** c:\emulators\mednafen\mednafen.exe<br>
 **Emulator Parameters (Example):** <br>
@@ -2102,6 +2198,14 @@ This emulator requires a BIOS file to work properly.
 **Fullscreen Parameter:** -f<br>
 
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_neopop/).<br>
+Core may require BIOS files or system files to work properly.
+
+**Emulator Name:** Retroarch race<br>
+**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example):** -L "c:\emulators\retroarch\cores\race_libretro.dll" -f<br>
+**Fullscreen Parameter:** -f<br>
+
+Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/race/).<br>
 Core may require BIOS files or system files to work properly.
 
 **Emulator Name:** Mednafen<br>
@@ -2188,7 +2292,11 @@ Core may require BIOS files or system files to work properly.
 **If you want to use relative paths, use the following placeholders:**<br>
 **%BASEFOLDER%** - Represents the Simple Launcher folder<br>
 **%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)<br>
+
+There are multiple ways to use this emulator. You can use [Game Folders], ZIP files or ISO files.<br>
+
+**Option 1 - Use [Game Folders]**
 
 **System Folder (Example):** c:\Sony PlayStation 3<br>
 **System Is MAME?** false<br>
@@ -2201,7 +2309,39 @@ Core may require BIOS files or system files to work properly.
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-Use the tool available in the 'Simple Launcher' menu to generate BAT files for you.
+Use the tool available in the 'Simple Launcher' Tools menu to generate BAT files for you.<br>
+
+**Option 2 - Use ZIP files**
+
+**System Folder (Example):** c:\Sony PlayStation 3<br>
+**System Is MAME?** false<br>
+**Format To Search In System Folder:** zip<br>
+**Extract File Before Launch?** false<br>
+**Format To Launch After Extraction:** <br>
+
+**Emulator Name:** RPCS3<br>
+**Emulator Path (Example):** C:\Emulators\RPCS3\rpcs3.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany).<br>
+'Simple Launcher' will mount the ZIP file into a virtual drive, then load the game using the emulator.<br>
+
+**Option 3 — Use decrypted ISO files**
+
+**System Folder (Example):** c:\Sony PlayStation 3<br>
+**System Is MAME?** false<br>
+**Format To Search In System Folder:** iso<br>
+**Extract File Before Launch?** false<br>
+**Format To Launch After Extraction:** <br>
+
+**Emulator Name:** RPCS3<br>
+**Emulator Path (Example):** C:\Emulators\RPCS3\rpcs3.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany).<br>
+'Simple Launcher' will mount the ISO file into a virtual drive, then load the game using the emulator.
 
 ## Sony PlayStation 4
 
