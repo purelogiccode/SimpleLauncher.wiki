@@ -1,6 +1,6 @@
 Here is a class diagram that represents a high-level "software map" of your `SimpleLauncher` application.
 
-![SoftwareMap](https://github.com/drpetersonfernandes/SimpleLauncher/PlantUML.png)
+![SoftwareMap](https://github.com/drpetersonfernandes/SimpleLauncher/blob/master/PlantUML.png)
 
 ### How to Interpret the Diagram (Software Map)
 
