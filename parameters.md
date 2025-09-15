@@ -44,7 +44,7 @@ Core may require BIOS files or system files to work properly.
 **Emulator Parameters (Example):** -rompath "c:\emulators\mame\roms;c:\emulators\mame\bios;c:\Amstrad CPC GX4000" gx4000 -cart<br>
 **Fullscreen Parameter:** -window<br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
 
 ## Arcade
 
@@ -109,6 +109,15 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 Command line documentation can be found on [Stella Website](https://stella-emu.github.io/docs/index.html#CommandLine).
 
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "Atari 2600"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+This emulator requires a BIOS file to work properly.
+
 ## Atari 5200
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
@@ -122,14 +131,14 @@ Command line documentation can be found on [Stella Website](https://stella-emu.g
 **System Is MAME?** false<br>
 **Format To Search In System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
-**Format To Launch After Extraction:** <br>
+**Format To Launch After Extraction:** ATR, ATX, ATZ, DCM, XFD, PRO, ARC, BAS, ROM, BIN, A52, CAS, SAP<br>
 
 **Emulator Name:** Altirra<br>
 **Emulator Path (Example):** c:\emulators\altirra\Altirra64.exe<br>
 **Emulator Parameters (Example):** /f<br>
 **Fullscreen Parameter:** /f<br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.<br>
 
 **Emulator Name:** Retroarch a5200<br>
 **Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
@@ -177,14 +186,14 @@ Core may require BIOS files or system files to work properly.
 **System Is MAME?** false<br>
 **Format To Search In System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
-**Format To Launch After Extraction:** <br>
+**Format To Launch After Extraction:** ATR, ATX, ATZ, DCM, XFD, PRO, ARC, BAS, ROM, BIN, A52, CAS, SAP<br>
 
 **Emulator Name:** Altirra<br>
 **Emulator Path (Example):** c:\emulators\altirra\Altirra64.exe<br>
 **Emulator Parameters:** /f<br>
 **Fullscreen Parameter:** /f<br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.
 
 ## Atari Jaguar
 
@@ -206,7 +215,7 @@ This emulator is available for Windows-x64 and Windows-arm64<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.
 
 ## Atari Jaguar CD
 
@@ -228,7 +237,7 @@ This emulator is available for Windows-x64 and Windows-arm64<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.
 
 ## Atari Lynx
 
@@ -326,6 +335,15 @@ This emulator is available for Windows-x64.<br>
 This emulator is available for Windows-x64.<br>
 Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
 
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "WonderSwan"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+This emulator requires a BIOS file to work properly.
+
 ## Bandai WonderSwan Color
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
@@ -365,6 +383,15 @@ This emulator is available for Windows-x64.<br>
 This emulator is available for Windows-x64.<br>
 Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
 
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "WonderSwan Color"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+This emulator requires a BIOS file to work properly.
+
 ## Casio PV-1000
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
@@ -385,7 +412,7 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 **Emulator Parameters (Example):** -rompath "c:\emulators\mame\roms;c:\emulators\mame\bios\;c:\Casio PV-1000" pv1000 -cart<br>
 **Fullscreen Parameter:** -window<br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
 
 ## Colecovision
 
@@ -411,6 +438,15 @@ This emulator is available for Windows-x64.<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/gearcoleco/).<br>
 Core may require BIOS files or system files to work properly.
 
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "ColecoVision"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+This emulator requires a BIOS file to work properly.
+
 ## Commodore 64
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
@@ -435,19 +471,19 @@ This emulator is available for Windows-x64.<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/vice/).<br>
 Core may require BIOS files or system files to work properly.
 
+**Emulator Name:** MAME<br>
+**Emulator Path (Example):** c:\emulators\MAME\mame.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.
+
 **Emulator Name:** Vice<br>
 **Emulator Path (Example):** <br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-
-**Emulator Name:** MAME<br>
-**Emulator Path (Example):** c:\emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example):** <br>
-**Fullscreen Parameter:** <br>
-
-This emulator is available for Windows-x64.<br>
 
 ## Commodore 128
 
@@ -473,19 +509,19 @@ This emulator is available for Windows-x64.<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/vice/).<br>
 Core may require BIOS files or system files to work properly.
 
+**Emulator Name:** MAME<br>
+**Emulator Path (Example):** c:\emulators\MAME\mame.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.
+
 **Emulator Name:** Vice<br>
 **Emulator Path (Example):** <br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-
-**Emulator Name:** MAME<br>
-**Emulator Path (Example):** c:\emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example):** <br>
-**Fullscreen Parameter:** <br>
-
-This emulator is available for Windows-x64.<br>
 
 ## Commodore Amiga
 
@@ -613,7 +649,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 'Simple Launcher' has a special logic to launch Mattel Aquarius games; that is required by MAME.<br>
 For the logic to work, you need to add the word 'Aquarius' into the System Name.<br>
-The logic will only send the filename of the file (without the filepath and without the file extension) to the launching call.<br>
+The logic will only send the filename of the file (without the filepath and without the file extension) to the launching call.
 
 ## Mattel Intellivision
 
@@ -668,13 +704,6 @@ This emulator is available for Windows-x64.<br>
 
 This emulator is available for Windows-x64.<br>
 
-**Emulator Name:** DOSBox-X<br>
-**Emulator Path (Example):** c:\emulators\DOSBox-X\dosbox-x.exe<br>
-**Emulator Parameters (Example):** <br>
-**Fullscreen Parameter:** <br>
-
-This emulator is available for Windows-x64 and Windows-arm64.<br>
-
 **Emulator Name:** Retroarch dosbox_pure<br>
 **Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters (Example):** -L "c:\emulators\retroarch\cores\dosbox_pure_libretro.dll" -f<br>
@@ -690,6 +719,13 @@ Core documentation can be found on [Libretro Website](https://docs.libretro.com/
 
 This emulator is available for Windows-x64.<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/dosbox/).
+
+**Emulator Name:** DOSBox-X<br>
+**Emulator Path (Example):** c:\emulators\DOSBox-X\dosbox-x.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
 
 ## Microsoft MSX
 
@@ -737,7 +773,16 @@ Core may require BIOS files or system files to work properly.
 **Emulator Parameters:** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "MSX"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+This emulator requires a BIOS file to work properly.
 
 ## Microsoft MSX2
 
@@ -785,7 +830,16 @@ Core may require BIOS files or system files to work properly.
 **Emulator Parameters:** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "MSX2"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+This emulator requires a BIOS file to work properly.
 
 ## Microsoft Windows
 
@@ -830,7 +884,7 @@ If you prefer to use BAT files, use the tool available in the 'Simple Launcher' 
 **Emulator Parameters (Example):** -full-screen -dvd_path<br>
 **Fullscreen Parameter:** -full-screen<br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.<br>
 This emulator requires BIOS and system files to work properly.<br>
 The list of required files can be found on [Xemu Website](https://xemu.app/docs/required-files/).<br>
 
@@ -951,6 +1005,15 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
 
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "PC Engine"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+This emulator requires a BIOS file to work properly.
+
 ## NEC PC Engine CD
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
@@ -976,11 +1039,11 @@ Core documentation can be found on [Libretro Website](https://docs.libretro.com/
 Core may require BIOS files or system files to work properly.
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v141\ares.exe<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "PC Engine CD"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
 This emulator requires a BIOS file to work properly.
 
@@ -1039,6 +1102,15 @@ Core may require BIOS files or system files to work properly.
 
 This emulator is available for Windows-x64.<br>
 Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "SuperGrafx"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+This emulator requires a BIOS file to work properly.
 
 ## Nintendo 3DS
 
@@ -1099,7 +1171,7 @@ Core may require BIOS or system files to work properly.
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
-Documentation can be found on [GitHub](https://github.com/jonian/libretro-panda3ds) or [GitLab](https://git.libretro.com/libretro/Panda3DS).<br>
+Documentation can be found on [GitHub](https://github.com/jonian/libretro-panda3ds) or [GitLab](https://git.libretro.com/libretro/Panda3DS).
 
 ## Nintendo 64
 
@@ -1117,11 +1189,11 @@ Documentation can be found on [GitHub](https://github.com/jonian/libretro-panda3
 **Format To Launch After Extraction:** n64, v64, z64, bin, u1, ndd, gb<br>
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** c:\emulators\ares\ares-v141\ares.exe<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Nintendo 64"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.<br>
 
 **Emulator Name:** Simple64<br>
 **Emulator Path (Example):** c:\emulators\Simple64\simple64-gui.exe<br>
@@ -1171,7 +1243,7 @@ This emulator is available for Windows-x64.<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
 
 ## Nintendo 64DD
 
@@ -1197,11 +1269,11 @@ This emulator is available for Windows-x64.<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/mupen64plus/).
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** c:\emulators\ares\ares-v141\ares.exe<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Nintendo 64DD"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.<br>
 This emulator requires a BIOS file to work properly.
 
 ## Nintendo DS
@@ -1292,6 +1364,14 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 This emulator requires a BIOS file to run this system.
 
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "Famicom Disk System"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+This emulator requires a BIOS file to work properly.
+
 ## Nintendo Game Boy
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
@@ -1348,7 +1428,15 @@ Core may require BIOS files or system files to work properly.
 **Emulator Parameters (Example):** --file-path<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "Game Boy"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+This emulator requires a BIOS file to work properly.
 
 ## Nintendo Game Boy Advance
 
@@ -1388,7 +1476,15 @@ This emulator requires a BIOS file to work properly.
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "Game Boy Advance"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+This emulator requires a BIOS file to work properly.
 
 ## Nintendo Game Boy Color
 
@@ -1446,7 +1542,15 @@ Core may require BIOS files or system files to work properly.
 **Emulator Parameters (Example):** --file-path<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "Game Boy Color"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+This emulator requires a BIOS file to work properly.
 
 ## Nintendo GameCube
 
@@ -1468,7 +1572,7 @@ This emulator is available for Windows-x64.<br>
 **Emulator Parameters:** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.<br>
 
 **Emulator Name:** Retroarch dolphin<br>
 **Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
@@ -1530,7 +1634,15 @@ This emulator is available for Windows-x64.<br>
 **Emulator Parameters (Example):** --fullscreen<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "Famicom"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+This emulator requires a BIOS file to work properly.
 
 ## Nintendo Satellaview
 
@@ -1548,11 +1660,11 @@ This emulator is available for Windows-x64.<br>
 **Format To Launch After Extraction:** <br>
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v141\ares.exe<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Super Famicom"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
 
 ## Nintendo SNES
@@ -1600,7 +1712,15 @@ This emulator is available for Windows-x64.<br>
 **Emulator Parameters (Example):** --file-path<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "Super Famicom"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
 
 ## Nintendo SNES MSU1
 
@@ -1631,7 +1751,15 @@ Core may require BIOS files or system files to work properly.
 **Emulator Parameters (Example):** -fullscreen<br>
 **Fullscreen Parameter:** -fullscreen<br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "Super Famicom"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
 
 ## Nintendo Switch
 
@@ -1695,7 +1823,7 @@ This emulator is available for Windows-x64.<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
 
 ## Nintendo Wii
 
@@ -1717,7 +1845,7 @@ This emulator is available for Windows-x64.<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.<br>
 
 **Emulator Name:** Retroarch dolphin<br>
 **Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
@@ -1748,7 +1876,7 @@ Core may require BIOS files or system files to work properly.
 **Emulator Parameters (Example):** -f -g<br>
 **Fullscreen Parameter:** -f<br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
 
 ## Nintendo WiiWare
 
@@ -1770,7 +1898,7 @@ This emulator is available for Windows-x64.<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.<br>
 
 **Emulator Name:** Retroarch dolphin<br>
 **Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
@@ -1873,7 +2001,7 @@ You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) to 
 'Simple Launcher' will mount the ZIP file into a virtual drive, then load the game using a custom logic.<br>
 For the logic to work you need to add the word 'ScummVM' or 'Scumm-VM' or 'Scumm' into the 'System Name'
 
-Command line parameters can be found on [ScummVM Website](https://scumm-thedocs.readthedocs.io/en/latest/advanced/command_line.html#command-line-interface).<br>
+Command line parameters can be found on [ScummVM Website](https://scumm-thedocs.readthedocs.io/en/latest/advanced/command_line.html#command-line-interface).
 
 ## Sega Dreamcast
 
@@ -1911,7 +2039,7 @@ Core may require BIOS files or system files to work properly.
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64 and Windows-arm64.
+This emulator is available for Windows-x64.
 
 ## Sega Game Gear
 
@@ -1959,13 +2087,6 @@ This emulator is available for Windows-x64.<br>
 
 This emulator is available for Windows-x64.<br>
 
-**Emulator Name:** GearSystem<br>
-**Emulator Path (Example):** c:\emulators\GearSystem\Gearsystem.exe<br>
-**Emulator Parameters (Example):** <br>
-**Fullscreen Parameter:** <br>
-
-This emulator is available for Windows-x64 and Windows-arm64<br>
-
 **Emulator Name:** Emulicious<br>
 **Emulator Path (Example):** c:\emulators\Emulicious\Emulicious.exe<br>
 **Emulator Parameters (Example):** <br>
@@ -1973,12 +2094,19 @@ This emulator is available for Windows-x64 and Windows-arm64<br>
 
 This emulator is available for Windows-x64.<br>
 
+**Emulator Name:** GearSystem<br>
+**Emulator Path (Example):** c:\emulators\GearSystem\Gearsystem.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** c:\emulators\ares\ares-v141\ares.exe<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Game Gear"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.<br>
 The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
 
 ## Sega Genesis
@@ -2035,7 +2163,15 @@ This emulator is available for Windows-x64.<br>
 **Emulator Parameters (Example):** --file-path<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "Mega Drive"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
 
 ## Sega Genesis 32X
 
@@ -2073,7 +2209,15 @@ This emulator is available for Windows-x64.<br>
 **Emulator Parameters (Example):** --file-path<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "Mega 32X"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
 
 ## Sega Genesis CD
 
@@ -2108,20 +2252,20 @@ This emulator is available for Windows-x64.<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/genesis_plus_gx/).<br>
 Core may require BIOS files or system files to work properly.
 
-**Emulator Name:** Ares<br>
-**Emulator Path (Example):** c:\emulators\ares\ares-v141\ares.exe<br>
-**Emulator Parameters (Example):** --fullscreen --system "Mega CD"<br>
-**Fullscreen Parameter:** --fullscreen<br>
-
-This emulator is available for Windows-x64 and Windows-arm64<br>
-The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
-
 **Emulator Name:** JGenesis<br>
 **Emulator Path (Example):** c:\emulators\JGenesis\jgenesis-cli.exe<br>
 **Emulator Parameters (Example):** --file-path<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "Mega CD"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
 
 ## Sega Master System
 
@@ -2146,14 +2290,6 @@ This emulator is available for Windows-x64.<br>
 This emulator is available for Windows-x64.<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/genesis_plus_gx/).<br>
 Core may require BIOS files or system files to work properly.
-
-**Emulator Name:** Ares<br>
-**Emulator Path (Example):** c:\emulators\ares\ares-v141\ares.exe<br>
-**Emulator Parameters (Example):** --fullscreen --system "Master System"<br>
-**Fullscreen Parameter:** --fullscreen<br>
-
-This emulator is available for Windows-x64 and Windows-arm64<br>
-The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
 
 **Emulator Name:** MasterGear<br>
 **Emulator Path (Example):** c:\emulators\mastergear\MG.exe<br>
@@ -2182,7 +2318,15 @@ This emulator is available for Windows-x64.<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "Master System"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
 
 ## Sega Model 3
 
@@ -2316,7 +2460,15 @@ The list of command-line arguments available for this emulator can be found on [
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "SC-3000"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
 
 ## Sega SG-1000
 
@@ -2360,7 +2512,15 @@ This emulator is available for Windows-x64.<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "SG-1000"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
 
 ## Sharp x68000
 
@@ -2422,7 +2582,15 @@ Core may require BIOS files or system files to work properly.
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:**
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "ZX Spectrum"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
 
 ## SNK Neo Geo
 
@@ -2444,7 +2612,15 @@ This emulator is available for Windows-x64.<br>
 **Emulator Parameters (Example):** -rompath "c:\emulators\mame\roms;c:\emulators\mame\bios"<br>
 **Fullscreen Parameter:** -window<br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "Neo Geo AES"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
 
 ## SNK Neo Geo CD
 
@@ -2512,11 +2688,11 @@ This emulator is available for Windows-x64.<br>
 Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v141\ares.exe<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Neo Geo Pocket"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
 This emulator requires a BIOS file to work properly.
 
@@ -2562,11 +2738,11 @@ This emulator is available for Windows-x64.<br>
 Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v141\ares.exe<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Neo Geo Pocket Color"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
 This emulator requires a BIOS file to work properly.
 
@@ -2590,7 +2766,7 @@ This emulator requires a BIOS file to work properly.
 **Emulator Parameters (Example):** -fullscreen<br>
 **Fullscreen Parameter:** -fullscreen<br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.<br>
 Emulator documentation can be found on [DuckStation Repository](https://github.com/stenzek/duckstation).<br>
 Emulator may need BIOS or system files to work properly.
 
@@ -2611,6 +2787,15 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 Core documentation can be found on [GitHub](https://github.com/libretro/swanstation).<br>
 Core may require BIOS files or system files to work properly.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "PlayStation"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+This emulator requires a BIOS file to work properly.
 
 ## Sony PlayStation 2
 
@@ -2725,7 +2910,7 @@ For the logic to work, you need to add the word 'RPCS3' into the 'Emulator Name'
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
 
 ## Sony PlayStation Vita
 
@@ -2747,7 +2932,7 @@ This emulator is available for Windows-x64.<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.<br>
+This emulator is available for Windows-x64.
 
 ## Sony PSP
 
@@ -2769,7 +2954,7 @@ This emulator is available for Windows-x64.<br>
 **Emulator Parameters (Example):** --fullscreen<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64 and Windows-arm64<br>
+This emulator is available for Windows-x64 and Windows-arm64.<br>
 
 **Emulator Name:** Retroarch ppsspp<br>
 **Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
