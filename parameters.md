@@ -27,7 +27,7 @@
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/caprice32/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -122,7 +122,7 @@ You can find an updated set of MAME ROMs on the [PleasureDome](https://pleasured
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/mame_2010/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -161,7 +161,7 @@ You need to use a ROM set compatible with Raine. You can find an updated set of 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/stella/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -182,7 +182,7 @@ Command line documentation can be found on [Stella Website](https://stella-emu.g
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 .
 
@@ -233,7 +233,7 @@ This emulator is available for Windows-x64 and Windows-arm64.<br>
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/atari800/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -275,7 +275,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/prosystem/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -339,7 +339,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/atari800/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 ## Atari Jaguar
 
@@ -465,7 +465,7 @@ This emulator requires a BIOS file to run.
 **Fullscreen Parameter:** -video.fs 1<br>
 
 This emulator is available for Windows-x64.<br>
-May require BIOS file to work properly.<br>
+May require BIOS file to work.<br>
 Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
 
 ## Atari ST
@@ -480,7 +480,7 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 **System Folder (Example):** c:\Atari ST<br>
 **Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
-**Extract File Before Launch?** false<br>
+**Extract File Before Launch?** true or false (depending on the emulator you are using)<br>
 **Extension to Launch After Extraction:** msa, st, stx, dim, ipf<br>
 **Group Files by Folder:** false<br>
 
@@ -507,7 +507,7 @@ Core requires tos.img BIOS file to work.
 
 This emulator is available for Windows-x64.<br>
 You can find a list of command-line args on the [Hatari Website](https://www.hatari-emu.org/doc/manual.html#Command_line_options_and_arguments).<br>
-Emulator may require BIOS or system files to work properly.
+Emulator may require BIOS or system files to work.
 
 .
 
@@ -574,7 +574,7 @@ This emulator is available for Windows-x64.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_cygne/).<br>
-Core may require BIOS or system files to work properly.
+Core may require BIOS or system files to work.
 
 .
 
@@ -606,7 +606,7 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 .
 
@@ -648,7 +648,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_cygne/).<br>
-Core may require BIOS or system files to work properly.
+Core may require BIOS or system files to work.
 
 .
 
@@ -680,7 +680,7 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 .
 
@@ -762,7 +762,7 @@ Core requires colecovision.rom BIOS file to work.
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 .
 
@@ -804,7 +804,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/vice/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -895,7 +895,7 @@ You can find the list of command-line args on the [Vice Website](https://vice-em
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/vice/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 ## Commodore Amiga
 
@@ -924,7 +924,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/puae/) or [GitHub Repository](https://github.com/libretro/libretro-uae).<br>
-Core requires BIOS files or system files to work.
+Core requires BIOS files to work.
 
 .
 
@@ -1006,7 +1006,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/puae/) or [GitHub Repository](https://github.com/libretro/libretro-uae).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -1273,7 +1273,7 @@ You can find a list of parameters for this emulator on [OpenMSX Website](https:/
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/bluemsx/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -1286,7 +1286,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/fmsx/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -1306,7 +1306,7 @@ This emulator is available for Windows-x64.
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 .
 
@@ -1361,7 +1361,7 @@ You can find a list of parameters for this emulator on [OpenMSX Website](https:/
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/bluemsx/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -1374,7 +1374,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/fmsx/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -1394,7 +1394,7 @@ This emulator is available for Windows-x64.
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 .
 
@@ -1446,7 +1446,7 @@ If you prefer to use BAT files, use the tool available in the 'Simple Launcher' 
 
 **System Folder (Example):** c:\Microsoft Xbox<br>
 **Is the system MAME-based?** false<br>
-**Extension to Search in the System Folder:** iso<br>
+**Extension to Search in the System Folder:** iso, chd<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
 **Group Files by Folder:** false<br>
@@ -1459,7 +1459,7 @@ If you prefer to use BAT files, use the tool available in the 'Simple Launcher' 
 **Fullscreen Parameter:** -full-screen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-This emulator requires BIOS and system files to work properly.<br>
+This emulator requires BIOS and system files to work.<br>
 The list of required files can be found on [Xemu Website](https://xemu.app/docs/required-files/).<br>
 
 The ISO file needs to be formated in XISO format, as the original XBOX discs.<br>
@@ -1491,7 +1491,7 @@ You can find a tool in the 'Simple Launcher' tools menu that can convert ISO to 
 
 **System Folder (Example):** c:\Microsoft Xbox 360<br>
 **Is the system MAME-based?** false<br>
-**Extension to Search in the System Folder:** iso<br>
+**Extension to Search in the System Folder:** iso, chd<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
 **Group Files by Folder:** false<br>
@@ -1584,7 +1584,7 @@ For the logic to work you need to add the word 'xbla' or 'xbox live' or 'live ar
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_pce_fast/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -1605,7 +1605,7 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 .
 
@@ -1659,7 +1659,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_pce_fast/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -1670,7 +1670,7 @@ Core may require BIOS files or system files to work properly.
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 .
 
@@ -1694,7 +1694,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 
 This emulator is available for Windows-x64.<br>
 'Simple Launcher' will automatically convert CHD files to CUE/BIN files before launching this emulator, since this emulator does not support CHD files.<br>
-May require BIOS files to work properly.<br>
+May require BIOS files to work.<br>
 Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
 
 ## NEC PC-FX
@@ -1724,7 +1724,7 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_pc_fx/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -1748,7 +1748,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 
 This emulator is available for Windows-x64.<br>
 'Simple Launcher' will automatically convert CHD files to CUE/BIN files before launching this emulator, since this emulator does not support CHD files.<br>
-May require BIOS files to work properly.<br>
+May require BIOS files to work.<br>
 Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
 
 ## NEC SuperGrafx
@@ -1778,7 +1778,7 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_sgx/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -1799,7 +1799,7 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 ## Nintendo 3DS
 
@@ -1865,7 +1865,7 @@ Documentation can be found on [GitHub](https://github.com/wheremyfoodat/Panda3DS
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/citra/). <br>
-Core may require BIOS or system files to work properly.
+Core may require BIOS or system files to work.
 
 .
 
@@ -2023,7 +2023,7 @@ Core documentation can be found on [Libretro Website](https://docs.libretro.com/
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 .
 
@@ -2132,7 +2132,7 @@ Emulator repository available on [GitHub](https://github.com/Hydr8gon/NooDS).
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 .
 
@@ -2145,7 +2145,7 @@ This emulator requires a BIOS file to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/mesen/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -2158,7 +2158,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/nestopia_ue/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -2204,7 +2204,7 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 .
 
@@ -2217,7 +2217,7 @@ This emulator requires a BIOS file to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/sameboy/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -2230,7 +2230,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/gambatte/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -2243,7 +2243,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/tgb_dual/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -2256,7 +2256,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/gearboy/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -2337,7 +2337,7 @@ This emulator is available for Windows-x64.<br>
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/mgba/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -2348,7 +2348,7 @@ Core may require BIOS files or system files to work properly.
 
 This emulator is available for Windows-x64.<br>
 Emulator documentation can be found on [GitHub](https://github.com/hades-emu/hades).<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 .
 
@@ -2367,7 +2367,7 @@ This emulator is available for Windows-x64 and Windows-arm64.
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 .
 
@@ -2419,7 +2419,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/sameboy/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -2432,7 +2432,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/gambatte/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -2445,7 +2445,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/tgb_dual/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -2458,7 +2458,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/gearboy/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -2477,7 +2477,7 @@ This emulator is available for Windows-x64.
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 .
 
@@ -2559,7 +2559,7 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/dolphin/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 ## Nintendo NES
 
@@ -2637,7 +2637,7 @@ This emulator is available for Windows-x64.
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 .
 
@@ -2714,7 +2714,7 @@ Command-line options can be found on [ares Repository](https://github.com/ares-e
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/snes9x/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -2727,7 +2727,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_bsnes/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -2816,7 +2816,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/snes9x/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -2956,7 +2956,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_vb/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -3005,7 +3005,7 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/dolphin/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 ## Nintendo WiiU
 
@@ -3069,7 +3069,7 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/dolphin/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 ## Panasonic 3DO
 
@@ -3110,7 +3110,7 @@ This emulator can load CUE/BIN or ISO natively.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/opera/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 ## Philips CD-i
 
@@ -3139,7 +3139,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/same_cdi/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 ## ScummVM
 
@@ -3228,7 +3228,7 @@ This emulator is available for Windows-x64.<br>
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/flycast/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -3280,7 +3280,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/genesis_plus_gx/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -3399,7 +3399,7 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/picodrive/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -3412,7 +3412,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/genesis_plus_gx/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -3425,7 +3425,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/blastem/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -3514,7 +3514,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/picodrive/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -3584,7 +3584,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/picodrive/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -3597,7 +3597,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/genesis_plus_gx/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -3616,7 +3616,8 @@ This emulator is available for Windows-x64.
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
+The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+It may require a BIOS file to work.
 
 .
 
@@ -3658,7 +3659,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/genesis_plus_gx/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -3854,7 +3855,7 @@ This program requires a BIOS file to work.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_saturn/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -3867,7 +3868,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/kronos/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -3880,7 +3881,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/yabasanshiro/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -3893,7 +3894,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/yabause/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -3904,7 +3905,7 @@ Core may require BIOS files or system files to work properly.
 
 This emulator is available for Windows-x64.<br>
 'Simple Launcher' will automatically convert CHD files to CUE/BIN files before launching this emulator, since this emulator does not support CHD files.<br>
-May require a BIOS file to work properly.<br>
+May require a BIOS file to work.<br>
 Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
 
 .
@@ -4112,7 +4113,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [libretro Website](https://docs.libretro.com/library/px68k/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -4154,7 +4155,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/fuse/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -4219,6 +4220,19 @@ You can find an updated set of MAME ROMs on the [PleasureDome](https://pleasured
 
 .
 
+**Emulator Name:** Retroarch geolith<br>
+**Emulator Path (Example):** C:\Emulators\Retroarch\Retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\Retroarch\Cores\geolith_libretro.dll" -f<br>
+**Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\geolith_libretro.dll" -f<br>
+**Fullscreen Parameter:** -f<br>
+
+This emulator is available for Windows-x64.<br>
+Core documentation can be found on [docs.libretro.com](https://docs.libretro.com/library/geolith/).<br>
+Core require BIOS files (aes.zip and neogeo.zip) to work.<br>
+This core can not run MAME ROM sets. It uses ROM files with the extension .NEO. You can find more info about that on the [wiki.terraonion.com](https://wiki.terraonion.com/index.php/Neobuilder_Guide).
+
+.
+
 **Emulator Name:** Ares<br>
 **Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Neo Geo AES"<br>
@@ -4264,7 +4278,7 @@ You need to use a ROM set compatible with Raine. You can find an updated set of 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [NeoCD Repository](https://github.com/libretro/neocd_libretro).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -4317,7 +4331,7 @@ If you try to load a CHD file 'Simple Launcher' will automatic convert it to CUE
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_neopop/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -4330,7 +4344,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/race/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -4351,7 +4365,7 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 .
 
@@ -4393,7 +4407,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_neopop/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -4406,7 +4420,7 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/race/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -4427,7 +4441,7 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 .
 
@@ -4468,7 +4482,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Emulator documentation can be found on [DuckStation Repository](https://github.com/stenzek/duckstation).<br>
-Emulator may need BIOS or system files to work properly.
+Emulator may need BIOS or system files to work.
 
 .
 
@@ -4481,7 +4495,7 @@ Emulator may need BIOS or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_psx/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -4492,7 +4506,7 @@ Core may require BIOS files or system files to work properly.
 
 This emulator is available for Windows-x64.<br>
 'Simple Launcher' will automatically convert CHD files to CUE/BIN files before launching this emulator, since this emulator does not support CHD files.<br>
-May require BIOS files to work properly.<br>
+May require BIOS files to work.<br>
 Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
 
 .
@@ -4506,7 +4520,7 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [GitHub](https://github.com/libretro/swanstation).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 .
 
@@ -4517,7 +4531,7 @@ Core may require BIOS files or system files to work properly.
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work properly.
+This emulator requires a BIOS file to work.
 
 .
 
@@ -4566,7 +4580,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Documentation can be found on [PCSX2 Website](https://pcsx2.net/docs/).<br>
-This emulator may require BIOS or system files to work properly.
+This emulator may require BIOS or system files to work.
 
 .
 
@@ -4579,7 +4593,7 @@ This emulator may require BIOS or system files to work properly.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/pcsx2/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 ## Sony PlayStation 3
 
@@ -4596,7 +4610,24 @@ Core may require BIOS files or system files to work properly.
 This emulator is available for Windows-x64.<br>
 There are multiple ways to use this emulator. You can use [Game Folders], ZIP files or ISO files.<br>
 
-**Option 1 — Use decrypted ISO files (Recommended)**
+**Option 1 — Use CHD files (Recommended)**
+
+**System Folder (Example):** c:\Sony PlayStation 3<br>
+**Is the system MAME-based?** false<br>
+**Extension to Search in the System Folder:** chd<br>
+**Extract File Before Launch?** false<br>
+**Extension to Launch After Extraction:** <br>
+**Group Files by Folder:** false<br>
+
+**Emulator Name:** RPCS3<br>
+**Emulator Path (Example):** C:\Emulators\RPCS3\rpcs3.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) to mount files on Windows.<br>
+'Simple Launcher' will mount the ZIP file into a virtual drive, then load the game using a custom logic.<br>
+
+**Option 2 — Use decrypted ISO files**
 
 **System Folder (Example):** c:\Sony PlayStation 3<br>
 **Is the system MAME-based?** false<br>
@@ -4610,7 +4641,7 @@ There are multiple ways to use this emulator. You can use [Game Folders], ZIP fi
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-**Option 2 - Use [Game Folders]**
+**Option 3 - Use [Game Folders]**
 
 **System Folder (Example):** c:\Sony PlayStation 3<br>
 **Is the system MAME-based?** false<br>
@@ -4626,7 +4657,7 @@ There are multiple ways to use this emulator. You can use [Game Folders], ZIP fi
 
 Use the tool available in the 'Simple Launcher' Tools menu to generate BAT files for you.<br>
 
-**Option 3 - Use ZIP files**
+**Option 4 - Use ZIP files**
 
 **System Folder (Example):** c:\Sony PlayStation 3<br>
 **Is the system MAME-based?** false<br>
@@ -4730,7 +4761,7 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/ppsspp/).<br>
-Core may require BIOS files or system files to work properly.
+Core may require BIOS files or system files to work.
 
 ## Super ACan / Super-ACan / Super A'Can / Super-A'Can
 
