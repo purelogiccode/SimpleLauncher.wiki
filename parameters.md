@@ -5,12 +5,12 @@
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Amstrad CPC<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -58,12 +58,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Amstrad CPC GX4000<br>
-**Is the system MAME-based?** true<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -87,12 +87,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\emulators\mame\roms<br>
-**Is the system MAME-based?** true<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -139,12 +139,12 @@ You need to use a ROM set compatible with Raine. You can find an updated set of 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Atari 2600<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -202,12 +202,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Atari 5200<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** ATR, ATX, ATZ, DCM, XFD, PRO, ARC, BAS, ROM, BIN, A52, CAS, SAP<br>
@@ -253,12 +253,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Atari 7800<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -295,12 +295,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Atari 8-Bits<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** ATR, ATX, ATZ, DCM, XFD, PRO, ARC, BAS, ROM, BIN, A52, CAS, SAP<br>
@@ -346,12 +346,12 @@ Core may require BIOS files or system files to work.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Atari Jaguar<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** j64, jag, rom, abs, cof, bin, prg<br>
@@ -384,12 +384,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Atari Jaguar CD<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** zip, 7z<br>
 **Extract File Before Launch?** true<br>
 **Extension to Launch After Extraction:** cue, cdi<br>
@@ -409,12 +409,12 @@ This emulator is available for Windows-x64 and Windows-arm64.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Atari Lynx<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** lnx, o<br>
@@ -473,12 +473,12 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Atari ST<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** true or false (depending on the emulator you are using)<br>
 **Extension to Launch After Extraction:** msa, st, stx, dim, ipf<br>
@@ -527,12 +527,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** C:\Atomiswave<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** chd, iso, zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -552,12 +552,12 @@ This emulator is available for Windows-x64.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Bandai WonderSwan<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -626,12 +626,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Bandai WonderSwan Color<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -700,12 +700,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Casio PV-1000<br>
-**Is the system MAME-based?** true<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -729,12 +729,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Colecovision<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip, 7z<br>
 **Extract File Before Launch?** true<br>
 **Extension to Launch After Extraction:** col, cv, bin, rom<br>
@@ -782,12 +782,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Commodore 64<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** arc, d64, d71, d81, g64, lnx, nbz, nib, prg, sda, sfx, t64, tap, 80, bin, crt<br>
@@ -847,12 +847,12 @@ You can find the list of command-line args on the [Vice Website](https://vice-em
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Commodore 128<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** arc, d64, d71, d81, g64, lnx, nbz, nib, prg, sda, sfx, t64, tap, 80, bin, crt<br>
@@ -902,12 +902,12 @@ Core may require BIOS files or system files to work.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Commodore Amiga<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** true<br>
 **Extension to Launch After Extraction:** adf, adz, dms, fdi, ipf, raw, hdf, hdz, directory, lha, slave, info, cur, ccd, chd, nrg, mds, iso, uae, m3u<br>
@@ -984,12 +984,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Commodore Amiga CD32<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** chd, cue, ccd, nrg, mds, iso<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -1021,17 +1021,43 @@ This emulator is available for Windows-x64 and Windows-arm64.<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
 You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List CHDs. I am not affiliated with PleasureDome in any way.
 
+## FM Towns / FM-Towns
+
+**Double-check file and folder paths when entering them in Simple Launcher.**<br>
+
+**If you want to use relative paths, use the following placeholders:**<br>
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
+
+**System Folder (Example):** C:\FM Towns<br>
+**Extension to Search in the System Folder:** chd, cue<br>
+**Extract File Before Launch?** false<br>
+**Extension to Launch After Extraction:** <br>
+**Group Files by Folder:** false<br>
+
+.
+
+**Emulator Name:** Tsugaru<br>
+**Emulator Path (Example):** C:\Emulators\FM Towns\Tsugaru_CUI.exe<br>
+**Emulator Parameters:** "%EMULATORFOLDER%\roms" -CD "%ROM%" -FULLSCREEN<br>
+**Fullscreen Parameter:** -FULLSCREEN<br>
+
+This emulator is available for Windows-x64.<br>
+This emulator require BIOs and system files to work. These files need to be inside the roms folder.
+
 ## LaserDisk
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\LaserDisk<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** bat<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -1062,12 +1088,12 @@ You need to create BAT files to launch the games.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Magnavox Odyssey 2<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** zip, 7z<br>
 **Extract File Before Launch?** true<br>
 **Extension to Launch After Extraction:** bin<br>
@@ -1100,12 +1126,12 @@ This emulator is available for Windows-x64.<br>
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Mattel Aquarius<br>
-**Is the system MAME-based?** true<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -1129,12 +1155,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Mattel Intellivision<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip, 7z<br>
 **Extract File Before Launch?** true<br>
 **Extension to Launch After Extraction:** int, rom, bin<br>
@@ -1171,12 +1197,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Microsoft DOS<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** zip, 7z, rar<br>
 **Extract File Before Launch?** true<br>
 **Extension to Launch After Extraction:** bat<br>
@@ -1238,12 +1264,12 @@ This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Microsoft MSX<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** true<br>
 **Extension to Launch After Extraction:** rom, ri, mx1, mx2, col, dsk, cas, sg, sc, m3u<br>
@@ -1326,12 +1352,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder:** [ROM Folder]<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip, 7z<br>
 **Extract File Before Launch?** true<br>
 **Extension to Launch After Extraction:** rom, ri, mx1, mx2, col, dsk, cas, sg, sc, m3u<br>
@@ -1414,12 +1440,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** C:\Windows Games<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** lnk, bat, url, exe<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -1440,134 +1466,187 @@ If you prefer to use BAT files, use the tool available in the 'Simple Launcher' 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
-
-**System Folder (Example):** c:\Microsoft Xbox<br>
-**Is the system MAME-based?** false<br>
-**Extension to Search in the System Folder:** iso, chd<br>
-**Extract File Before Launch?** false<br>
-**Extension to Launch After Extraction:** <br>
-**Group Files by Folder:** false<br>
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 .
 
 **Emulator Name:** Xemu<br>
-**Emulator Path (Example):** c:\emulators\xemu\xemu.exe<br>
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+This emulator requires BIOS and system files to work. The list of required files can be found on [Xemu Website](https://xemu.app/docs/required-files/).<br>
+There are multiple ways to launch this emulator.
+
+**Option 1 — Use CHD files (Recommended)**
+
+**System Folder (Example):** c:\Xbox<br>
+**Extension to Search in the System Folder:** chd<br>
+**Extract File Before Launch?** false<br>
+**Extension to Launch After Extraction:** <br>
+**Group Files by Folder:** false<br>
+
+**Emulator Path (Example):** C:\Emulators\Xemu\xemu.exe<br>
 **Emulator Parameters (Example):** -full-screen -dvd_path<br>
 **Fullscreen Parameter:** -full-screen<br>
 
-This emulator is available for Windows-x64 and Windows-arm64.<br>
-This emulator requires BIOS and system files to work.<br>
-The list of required files can be found on [Xemu Website](https://xemu.app/docs/required-files/).<br>
+You can find a tool in the 'Simple Launcher' tools menu that can batch convert ISOs to CHD format.<br>
+'Simple Launcher' will mount the CHD file into a virtual drive, then load the game using a custom logic. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
 
-The ISO file needs to be formated in XISO format, as the original XBOX discs.<br>
-You can find a tool in the 'Simple Launcher' tools menu that can convert ISO to XISO format.
+**Option 2 — Use ISO (XISO) files**
+
+**System Folder (Example):** c:\Xbox<br>
+**Extension to Search in the System Folder:** iso, xiso<br>
+**Extract File Before Launch?** false<br>
+**Extension to Launch After Extraction:** <br>
+**Group Files by Folder:** false<br>
+
+**Emulator Path (Example):** C:\Emulators\Xemu\xemu.exe<br>
+**Emulator Parameters (Example):** -full-screen -dvd_path<br>
+**Fullscreen Parameter:** -full-screen<br>
+
+You can find a tool in the 'Simple Launcher' tools menu that can batch convert ISOs to XISO format. This will reduce the ISO filesize and optimize the Redump ISO for emulation.<br>
 
 .
 
 **Emulator Name:** Cxbx-Reloaded<br>
-**Emulator Path (Example):** c:\emulators\Cxbx-Reloaded\cxbx.exe<br>
+This emulator is available for Windows-x64.<br>
+There are multiple ways to launch this emulator.
+
+**Option 1 — Use CHD files (Recommended)**
+
+**System Folder (Example):** c:\Xbox<br>
+**Extension to Search in the System Folder:** chd<br>
+**Extract File Before Launch?** false<br>
+**Extension to Launch After Extraction:** <br>
+**Group Files by Folder:** false<br>
+
+**Emulator Name:** Cxbx-Reloaded<br>
+**Emulator Path (Example):** C:\Emulators\Cxbx-Reloaded\cxbx.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.<br>
-For this emulator to work in 'Simple Launcher', you need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany).<br>
-'Simple Launcher' has logic to mount XISO files into a virtual drive on Window and then load the file default.exe.<br>
-For the logic to work; the 'Emulator Name' needs to have the word 'Cxbx' in it.<br>
+'Simple Launcher' has logic to mount the CHD file into a virtual drive and then load the file default.xbe. For this logic to work you need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany).<br>
+You can find a tool in the 'Simple Launcher' tools menu that can batch convert ISO to CHD format.
 
-The ISO file needs to be formated in XISO format, as the original XBOX discs.<br>
-You can find a tool in the 'Simple Launcher' tools menu that can convert ISO to XISO format.
+**Option 2 — Use ISO (XISO) files**
+
+**System Folder (Example):** c:\Xbox<br>
+**Extension to Search in the System Folder:** iso, xiso<br>
+**Extract File Before Launch?** false<br>
+**Extension to Launch After Extraction:** <br>
+**Group Files by Folder:** false<br>
+
+**Emulator Name:** Cxbx-Reloaded<br>
+**Emulator Path (Example):** C:\Emulators\Cxbx-Reloaded\cxbx.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+'Simple Launcher' has logic to mount the ISO (XISO) file into a virtual drive and then load the file default.xbe. For this logic to work you need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany).<br>
+You can find a tool in the 'Simple Launcher' tools menu that can batch convert original Redump ISOs to XISO format. This will reduce the ISO filesize and optimize the Redump ISO for emulation.<br>
 
 ## Microsoft Xbox 360
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
-
-**System Folder (Example):** c:\Microsoft Xbox 360<br>
-**Is the system MAME-based?** false<br>
-**Extension to Search in the System Folder:** iso, chd<br>
-**Extract File Before Launch?** false<br>
-**Extension to Launch After Extraction:** <br>
-**Group Files by Folder:** false<br>
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 .
 
 **Emulator Name:** Xenia<br>
+This emulator is available for Windows-x64.<br>
+There are multiple ways to launch this emulator.
+
+**Option 1 — Use CHD files (Recommended)**
+
+**System Folder (Example):** c:\Xbox 360<br>
+**Extension to Search in the System Folder:** chd<br>
+**Extract File Before Launch?** false<br>
+**Extension to Launch After Extraction:** <br>
+**Group Files by Folder:** false<br>
+
 **Emulator Path (Example):** C:\Emulators\Xenia\xenia.exe<br>
-**Emulator Parameters:** <br>
+**Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.<br>
-I recommend that you convert the original Redump ISO file to an optimized XISO file, which is smaller.<br>
-You can find a tool in the 'Simple Launcher' tools menu that can optimize original Xbox ISO files.
+You can find a tool in the 'Simple Launcher' tools menu that can batch convert ISOs to CHD format.<br>
+'Simple Launcher' will mount the CHD file into a virtual drive, then load the game using a custom logic. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
+
+**Option 2 — Use ISO (XISO) files**
+
+**System Folder (Example):** c:\Xbox 360<br>
+**Extension to Search in the System Folder:** iso, xiso<br>
+**Extract File Before Launch?** false<br>
+**Extension to Launch After Extraction:** <br>
+**Group Files by Folder:** false<br>
+
+**Emulator Path (Example):** C:\Emulators\Xenia\xenia.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+You can find a tool in the 'Simple Launcher' tools menu that can batch convert original Redump ISOs to XISO format. This will reduce the ISO filesize and optimize the ISO for emulation.<br>
 
 ## Microsoft Xbox 360 XBLA
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 .
 
 **Emulator Name:** Xenia<br>
 This emulator is available for Windows-x64.<br>
-There are multiple ways to use this emulator. You can use [Game Folders] or ZIP files.<br>
+There are multiple ways to launch this emulator.
 
-**Option 1 - Use [Game Folders]**
-
-**System Folder (Example):** c:\Microsoft Xbox 360 XBLA<br>
-**Is the system MAME-based?** false<br>
-**Extension to Search in the System Folder:** bat<br>
-**Extract File Before Launch?** false<br>
-**Extension to Launch After Extraction:** <br>
-**Group Files by Folder:** false<br>
-
-**Emulator Name:** Xenia<br>
-**Emulator Path (Example):** <br>
-**Emulator Parameters:** <br>
-**Fullscreen Parameter:** <br>
-
-Use the tool 'Create Batch Files For Xbox360 XBLA Games' in the 'Simple Launcher' tools menu.
-This tool will generate BAT files for you.
-
-**Option 2 - Use ZIP files (Recommended)**
+**Option 1 - Use ZIP files (Recommended)**
 
 **System Folder (Example):** c:\Microsoft Xbox 360 XBLA<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
 **Group Files by Folder:** false<br>
 
 **Emulator Name:** Xenia<br>
-**Emulator Path (Example):** c:\emulators\Xenia\xenia_canary.exe<br>
+**Emulator Path (Example):** C:\Emulators\Xenia\xenia.exe<br>
 **Emulator Parameters:** <br>
 **Fullscreen Parameter:** <br>
 
-You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) to mount files on Windows.<br>
-'Simple Launcher' will mount the ZIP file into a virtual drive, then load the game inside a nested '000D0000' folder.<br>
-For the logic to work you need to add the word 'xbla' or 'xbox live' or 'live arcade' into the 'System Name'.
+'Simple Launcher' will mount the ZIP file into a virtual drive, then load the game inside a nested '000D0000' folder. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
+
+**Option 2 - Use [Game Folders]**
+
+**System Folder (Example):** c:\Microsoft Xbox 360 XBLA<br>
+**Extension to Search in the System Folder:** bat<br>
+**Extract File Before Launch?** false<br>
+**Extension to Launch After Extraction:** <br>
+**Group Files by Folder:** false<br>
+
+**Emulator Name:** Xenia<br>
+**Emulator Path (Example):** C:\Emulators\Xenia\xenia.exe<br>
+**Emulator Parameters:** <br>
+**Fullscreen Parameter:** <br>
+
+'Simple Launcher' has a tool in the Tools menu that can [Create Batch Files For Xbox360 XBLA Games]. Use this tool to automatic create BAT files for you.<br>
 
 ## NEC PC Engine / TurboGrafx 16
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\NEC PC Engine<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -1637,16 +1716,70 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder:** c:\NEC PC Engine CD<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** chd, pce, cue, ccd, iso, img, bin<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
 **Group Files by Folder:** true (if you are using the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) set of files for MAME Software List CHDs and using the MAME emulator)<br>
+
+.
+
+**Emulator Name:** Mednafen<br>
+**Emulator Path (Example):** C:\Emulators\Mednafen\mednafen.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** -video.fs 1<br>
+
+This emulator is available for Windows-x64.<br>
+'Simple Launcher' will automatically convert CHD files to CUE/BIN files before launching this emulator, since this emulator does not support CHD files.<br>
+May require BIOS files to work.<br>
+Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
+
+.
+
+**Emulator Name:** Geargrafx<br>
+**Emulator Path (Example):** D:\Emulators\Geargrafx\Geargrafx.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+You may need a BIOS file to run this system on this emulator.<br>
+
+.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "PC Engine CD"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+This emulator requires a BIOS file to work.
+
+.
+
+**Emulator Name:** Mesen<br>
+**Emulator Path (Example):** C:\Emulators\Mesen\Mesen.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+This emulator requires a BIOS file to work.
+
+.
+
+**Emulator Name:** BizHawk<br>
+**Emulator Path (Example):** D:\Emulators\BizHawk\EmuHawk.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+You need a BIOS file to run this system on this emulator. Please check on the [BizHawk Website](https://tasvideos.org/Bizhawk).<br>
+It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 
 .
 
@@ -1663,17 +1796,6 @@ Core may require BIOS files or system files to work.
 
 .
 
-**Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
-**Emulator Parameters (Example):** --fullscreen --system "PC Engine CD"<br>
-**Fullscreen Parameter:** --fullscreen<br>
-
-This emulator is available for Windows-x64 and Windows-arm64.<br>
-Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work.
-
-.
-
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
 **Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\NEC PC Engine CD" pcecd<br>
@@ -1685,6 +1807,22 @@ This emulator is available for Windows-x64 and Windows-arm64.<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
 You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List CHDs. I am not affiliated with PleasureDome in any way.
 
+## NEC PC-FX
+
+**Double-check file and folder paths when entering them in Simple Launcher.**<br>
+
+**If you want to use relative paths, use the following placeholders:**<br>
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
+
+**System Folder (Example):** c:\NEC PC-FX<br>
+**Extension to Search in the System Folder:** chd, cue, ccd, toc<br>
+**Extract File Before Launch?** false<br>
+**Extension to Launch After Extraction:** <br>
+**Group Files by Folder:** true (if you are using the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) set of files for MAME Software List CHDs and using the MAME emulator)<br>
+
 .
 
 **Emulator Name:** Mednafen<br>
@@ -1693,25 +1831,19 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Fullscreen Parameter:** -video.fs 1<br>
 
 This emulator is available for Windows-x64.<br>
-'Simple Launcher' will automatically convert CHD files to CUE/BIN files before launching this emulator, since this emulator does not support CHD files.<br>
-May require BIOS files to work.<br>
+May require a BIOS file to work.<br>
 Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
 
-## NEC PC-FX
+.
 
-**Double-check file and folder paths when entering them in Simple Launcher.**<br>
+**Emulator Name:** BizHawk<br>
+**Emulator Path (Example):** D:\Emulators\BizHawk\EmuHawk.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
 
-**If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
-
-**System Folder (Example):** c:\NEC PC-FX<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
-**Extension to Search in the System Folder:** chd, cue, ccd, toc<br>
-**Extract File Before Launch?** false<br>
-**Extension to Launch After Extraction:** <br>
-**Group Files by Folder:** true (if you are using the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) set of files for MAME Software List CHDs and using the MAME emulator)<br>
+This emulator is available for Windows-x64.<br>
+You need a BIOS file to run this system on this emulator. Please check on the [BizHawk Website](https://tasvideos.org/Bizhawk).<br>
+It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 
 .
 
@@ -1739,29 +1871,17 @@ This emulator is available for Windows-x64 and Windows-arm64.<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
 You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List CHDs. I am not affiliated with PleasureDome in any way.
 
-.
-
-**Emulator Name:** Mednafen<br>
-**Emulator Path (Example):** C:\Emulators\Mednafen\mednafen.exe<br>
-**Emulator Parameters (Example):** <br>
-**Fullscreen Parameter:** -video.fs 1<br>
-
-This emulator is available for Windows-x64.<br>
-'Simple Launcher' will automatically convert CHD files to CUE/BIN files before launching this emulator, since this emulator does not support CHD files.<br>
-May require BIOS files to work.<br>
-Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
-
 ## NEC SuperGrafx
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\NEC SuperGrafx<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -1806,12 +1926,12 @@ This emulator requires a BIOS file to work.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Nintendo 3DS<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** 3ds, cci, 3dsx, elf, axf, cxi, app<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -1884,12 +2004,12 @@ Documentation can be found on [GitHub](https://github.com/jonian/libretro-panda3
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Nintendo 64<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** n64, v64, z64, bin, u1, ndd, gb<br>
@@ -1992,12 +2112,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Nintendo 64DD<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip, 7z<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** n64, v64, z64, bin, u1, ndd, gb<br>
@@ -2043,12 +2163,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Nintendo DS<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** true<br>
 **Extension to Launch After Extraction:** nds<br>
@@ -2113,12 +2233,12 @@ Emulator repository available on [GitHub](https://github.com/Hydr8gon/NooDS).
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Nintendo Family Computer Disk System<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** nes, fds, unf, unif, qd<br>
@@ -2198,12 +2318,12 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Nintendo Game Boy<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -2328,12 +2448,12 @@ This emulator is available for Windows-x64.<br>
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Nintendo Game Boy Advance<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -2410,12 +2530,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Nintendo Game Boy Color<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -2540,12 +2660,12 @@ This emulator is available for Windows-x64.<br>
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Nintendo GameCube<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** rvz<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -2579,12 +2699,12 @@ Core may require BIOS files or system files to work.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Nintendo NES<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -2692,12 +2812,12 @@ This emulator is available for Windows-x64.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Nintendo Satellaview<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -2718,12 +2838,12 @@ Command-line options can be found on [ares Repository](https://github.com/ares-e
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Nintendo SNES<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** smc, sfc, swc, fig, bs, st<br>
@@ -2820,12 +2940,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder:** c:\Nintendo SNES MSU1<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** true<br>
 **Extension to Launch After Extraction:** smc, sfc, swc, fig, bs, st<br>
@@ -2868,12 +2988,12 @@ Command-line options can be found on [ares Repository](https://github.com/ares-e
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Nintendo Switch<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** nsp, xci, nca, nro, nso<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -2947,12 +3067,12 @@ This emulator is available for Windows-x64.<br>
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Nintendo Virtual Boy<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -2999,12 +3119,12 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Nintendo Wii<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** rvz, elf, iso, gcm, dol, tgc, wbfs, ciso, gcz, wad<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -3038,12 +3158,12 @@ Core may require BIOS files or system files to work.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Nintendo WiiU<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** wua<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -3063,12 +3183,12 @@ This emulator is available for Windows-x64.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Nintendo WiiWare<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** wad<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -3102,13 +3222,13 @@ Core may require BIOS files or system files to work.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Panasonic 3DO<br>
-**Is the system MAME-based?** false<br>
-**Extension to Search in the System Folder:** iso, bin, chd, cue<br>
+**Extension to Search in the System Folder:** chd, cue, iso, bin<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
 **Group Files by Folder:** false<br>
@@ -3121,9 +3241,18 @@ Core may require BIOS files or system files to work.
 **Fullscreen Parameter:** --StartFullScreen<br>
 
 This emulator is available for Windows-x64.<br>
-This emulator require a BIOS file to work.
-This emulator can load CUE/BIN or ISO natively.
-'Simple Launcher' has build in logic to convert CHD files to CUE/BIN, in case user use CHD files.
+This emulator requires a BIOS file to work.
+
+.
+
+**Emulator Name:** BizHawk<br>
+**Emulator Path (Example):** D:\Emulators\BizHawk\EmuHawk.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+You may need a BIOS file to run this system on this emulator. Please check on the [BizHawk Website](https://tasvideos.org/Bizhawk).<br>
+It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 
 .
 
@@ -3143,16 +3272,26 @@ Core may require BIOS files or system files to work.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Philips CD-i<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** chd, iso<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
 **Group Files by Folder:** true (if you are using the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) set of files for MAME Software List CHDs and using the MAME emulator)<br>
+
+.
+
+**Emulator Name:** CDiEmu<br>
+**Emulator Path (Example):** C:\Emulators\CDiEmu\wcdiemu-v053b9.exe<br>
+**Emulator Parameters (Example using absolute paths):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+Emulator may require BIOS or system files to work.
 
 .
 
@@ -3172,9 +3311,10 @@ Core may require BIOS files or system files to work.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 .
 
@@ -3185,7 +3325,6 @@ There are multiple ways to use this program. You can use [Game Folders] or ZIP f
 **Option 1 - Use [Game Folders]**
 
 **System Folder (Example):** c:\ScummVM<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** bat<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -3201,7 +3340,6 @@ Use the tool available in the 'Simple Launcher' tools menu to generate BAT files
 **Option 2 - Use ZIP files**
 
 **System Folder (Example):** c:\ScummVM<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -3223,22 +3361,41 @@ Command line parameters can be found on [ScummVM Website](https://scumm-thedocs.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Sega Dreamcast<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
-**Extension to Search in the System Folder:** chd, gdi, cue, bin, cdi<br>
+**Extension to Search in the System Folder:** chd, gdi, cdi, cue, bin<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
 **Group Files by Folder:** true (if you are using the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) set of files for MAME Software List CHDs and using the MAME emulator)<br>
 
 .
 
+**Emulator Name:** Flycast<br>
+**Emulator Path (Example):** c:\emulators\Flycast\flycast.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.
+It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
+
+.
+
 **Emulator Name:** Redream<br>
 **Emulator Path (Example):** c:\emulators\redream\redream.exe<br>
 **Emulator Parameters:** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+
+.
+
+**Emulator Name:** Demul<br>
+**Emulator Path (Example):** C:\Emulators\Demul\demul.exe<br>
+**Emulator Parameters:** -run=dc -image="%ROM%"<br>
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
@@ -3258,16 +3415,6 @@ Core may require BIOS files or system files to work.
 
 .
 
-**Emulator Name:** Flycast<br>
-**Emulator Path (Example):** c:\emulators\Flycast\flycast.exe<br>
-**Emulator Parameters (Example):** <br>
-**Fullscreen Parameter:** <br>
-
-This emulator is available for Windows-x64.
-It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
-
-.
-
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
 **Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\Sega Dreamcast" dc<br>
@@ -3284,12 +3431,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Sega Game Gear<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -3403,12 +3550,12 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Sega Genesis<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -3518,12 +3665,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Sega Genesis 32X<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -3583,21 +3730,61 @@ This emulator is available for Windows-x64 and Windows-arm64.<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
 You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.
 
-## Sega Genesis CD / Mega Drive CD / Sega CD
+## Sega Genesis CD / Mega Drive CD / Sega CD / Mega CD
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Sega Genesis CD<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
-**Extension to Search in the System Folder:** chd, bin, cue, iso<br>
+**Extension to Search in the System Folder:** chd, cue, iso, bin<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
 **Group Files by Folder:** true (if you are using the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) set of files for MAME Software List CHDs and using the MAME emulator)<br>
+
+.
+ 
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "Mega CD"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+It requires a BIOS file to work.
+
+.
+
+**Emulator Name:** JGenesis<br>
+**Emulator Path (Example):** c:\emulators\JGenesis\jgenesis-cli.exe<br>
+**Emulator Parameters (Example):** --file-path<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64.
+
+.
+
+**Emulator Name:** Gens<br>
+**Emulator Path (Example):** C:\Emulators\Gens\gens.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+It requires a BIOS file to work.
+
+.
+
+**Emulator Name:** Blastem<br>
+**Emulator Path (Example):** C:\Emulators\Blastem\blastem.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+It requires a BIOS file to work.
 
 .
 
@@ -3627,26 +3814,6 @@ Core may require BIOS files or system files to work.
 
 .
 
-**Emulator Name:** JGenesis<br>
-**Emulator Path (Example):** c:\emulators\JGenesis\jgenesis-cli.exe<br>
-**Emulator Parameters (Example):** --file-path<br>
-**Fullscreen Parameter:** --fullscreen<br>
-
-This emulator is available for Windows-x64.
-
-.
-
-**Emulator Name:** Ares<br>
-**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
-**Emulator Parameters (Example):** --fullscreen --system "Mega CD"<br>
-**Fullscreen Parameter:** --fullscreen<br>
-
-This emulator is available for Windows-x64 and Windows-arm64.<br>
-The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-It may require a BIOS file to work.
-
-.
-
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
 **Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\Sega Genesis CD" megacd<br>
@@ -3663,12 +3830,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Sega Master System<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -3773,12 +3940,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** C:\Sega Naomi<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** chd, iso, zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -3798,12 +3965,12 @@ This emulator is available for Windows-x64.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** C:\Sega Naomi2<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** chd, iso, zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -3823,12 +3990,12 @@ This emulator is available for Windows-x64.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Sega Model 3<br>
-**Is the system MAME-based?** true<br>
 **Extension to Search in the System Folder:** bat<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -3849,16 +4016,27 @@ You can find a tool in the 'Simple Launcher' tools menu that can generate BAT fi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Sega Saturn<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
-**Extension to Search in the System Folder:** ccd, chd, cue, iso, mds<br>
+**Extension to Search in the System Folder:** chd, cue, iso, ccd, mds, bin<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
 **Group Files by Folder:** true (if you are using the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) set of files for MAME Software List CHDs and using the MAME emulator)<br>
+
+.
+
+**Emulator Name:** Mednafen<br>
+**Emulator Path (Example):** C:\Emulators\Mednafen\mednafen.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** -video.fs 1<br>
+
+This emulator is available for Windows-x64.<br>
+May require a BIOS file to work.<br>
+Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
 
 .
 
@@ -3869,6 +4047,52 @@ You can find a tool in the 'Simple Launcher' tools menu that can generate BAT fi
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 This program requires a BIOS file to work.
+
+.
+
+**Emulator Name:** SSF<br>
+**Emulator Path (Example):** c:\emulators\SSF\SSF64.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+Emulator documentation can be found on [Emulation General Wiki](https://emulation.gametechwiki.com/index.php/SSF).
+
+.
+
+**Emulator Name:** Kronos<br>
+**Emulator Path (Example):** C:\Emulators\Kronos\kronos.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.
+
+.
+
+**Emulator Name:** BizHawk<br>
+**Emulator Path (Example):** C:\Emulators\BizHawk\EmuHawk.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.
+
+.
+
+**Emulator Name:** Yaba Sanshiro<br>
+**Emulator Path (Example):** C:\Emulators\Yaba Sanshiro\yabasanshiro.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.
+
+.
+
+**Emulator Name:** Yabause<br>
+**Emulator Path (Example):** C:\Emulators\Yabause\yabause.exe<br>
+**Emulator Parameters (Example):** -f -a -i<br>
+**Fullscreen Parameter:** -f<br>
+
+This emulator is available for Windows-x64.
 
 .
 
@@ -3924,28 +4148,6 @@ Core may require BIOS files or system files to work.
 
 .
 
-**Emulator Name:** Mednafen<br>
-**Emulator Path (Example):** C:\Emulators\Mednafen\mednafen.exe<br>
-**Emulator Parameters (Example):** <br>
-**Fullscreen Parameter:** -video.fs 1<br>
-
-This emulator is available for Windows-x64.<br>
-'Simple Launcher' will automatically convert CHD files to CUE/BIN files before launching this emulator, since this emulator does not support CHD files.<br>
-May require a BIOS file to work.<br>
-Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
-
-.
-
-**Emulator Name:** SSF<br>
-**Emulator Path (Example):** c:\emulators\SSF\SSF64.exe<br>
-**Emulator Parameters (Example):** <br>
-**Fullscreen Parameter:** <br>
-
-This emulator is available for Windows-x64.<br>
-Emulator documentation can be found on [Emulation General Wiki](https://emulation.gametechwiki.com/index.php/SSF).
-
-.
-
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
 **Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\Sega Saturn" saturn -cdrom<br>
@@ -3970,12 +4172,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Sega SC-3000<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** sms, gg, sg, sc, sf, dsk, cht<br>
@@ -4039,12 +4241,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Sega SG-1000<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** true<br>
 **Extension to Launch After Extraction:** sms, gg, sg, sc, sf, dsk, cht<br>
@@ -4117,12 +4319,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Sharp x68000<br>
-**Is the system MAME-based?** true<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -4159,12 +4361,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Sinclair ZX Spectrum<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** true<br>
 **Extension to Launch After Extraction:** tzx, tap, z80, rzx, scl, trd, ipf<br>
@@ -4220,12 +4422,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\SNK Neo Geo<br>
-**Is the system MAME-based?** true<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -4277,21 +4479,57 @@ The list of command-line arguments available for this emulator can be found on [
 This emulator is available for Windows-x64.<br>
 You need to use a ROM set compatible with Raine. You can find an updated set of Raine ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/nonmame/raine/index.html) website. I am not affiliated with PleasureDome in any way.
 
-## SNK Neo Geo CD
+## SNK Neo Geo CD / NeoGeo CD
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\SNK Neo Geo CD<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** chd, cue<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
 **Group Files by Folder:** true (if you are using the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) set of files for MAME Software List CHDs and using the MAME emulator)<br>
+
+.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** C:\Emulators\Ares\ares.exe<br>
+**Emulator Parameters:** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+
+.
+
+**Emulator Name:** Raine<br>
+**Emulator Path (Example):** C:\Emulators\Raine\raine.exe<br>
+**Emulator Parameters:** <br>
+**Fullscreen Parameter:** -fs 1<br>
+
+This emulator is available for Windows-x64.<br>
+
+.
+
+**Emulator Name:** FinalBurn Neo<br>
+**Emulator Path (Example):** C:\Emulators\FinalBurn Neo\fbneo64.exe<br>
+**Emulator Parameters:** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+
+.
+
+**Emulator Name:** FinalBurn Alpha<br>
+**Emulator Path (Example):** C:\Emulators\FinalBurn Alpha\fba64.exe<br>
+**Emulator Parameters:** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
 
 .
 
@@ -4319,28 +4557,17 @@ This emulator is available for Windows-x64 and Windows-arm64.<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
 You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List CHDs. I am not affiliated with PleasureDome in any way.
 
-.
-
-**Emulator Name:** Raine<br>
-**Emulator Path (Example):** C:\Emulators\Raine\raine.exe<br>
-**Emulator Parameters:** <br>
-**Fullscreen Parameter:** -fs 1<br>
-
-This emulator is available for Windows-x64.<br>
-Raine can load CUE/BIN or ISO files.<br>
-If you try to load a CHD file 'Simple Launcher' will automatic convert it to CUE/BIN before launching. 
-
 ## SNK Neo Geo Pocket
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\SNK Neo Geo Pocket<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -4411,12 +4638,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\SNK Neo Geo Pocket Color<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -4487,12 +4714,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Sony PlayStation 1<br>
-**Is the system MAME-based?** false (may be true if you are using a MAME compatible ROM set)<br>
 **Extension to Search in the System Folder:** chd, cue, bin, img, mds, mdf, pbp<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -4512,6 +4739,60 @@ Emulator may need BIOS or system files to work.
 
 .
 
+**Emulator Name:** Mednafen<br>
+**Emulator Path (Example):** C:\Emulators\Mednafen\mednafen.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** -video.fs 1<br>
+
+This emulator is available for Windows-x64.<br>
+'Simple Launcher' will automatically convert CHD files to CUE/BIN files before launching this emulator, since this emulator does not support CHD files.<br>
+May require BIOS files to work.<br>
+Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
+
+.
+
+**Emulator Name:** BizHawk<br>
+**Emulator Path (Example):** D:\Emulators\BizHawk\EmuHawk.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+You may need a BIOS file to run this system on this emulator. Please check on the [BizHawk Website](https://tasvideos.org/Bizhawk).<br>
+It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
+
+.
+
+**Emulator Name:** Ares<br>
+**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Parameters (Example):** --fullscreen --system "PlayStation"<br>
+**Fullscreen Parameter:** --fullscreen<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+This emulator requires a BIOS file to work.
+
+.
+
+**Emulator Name:** PCSX-Redux<br>
+**Emulator Path (Example):** C:\Emulators\PCSX-Redux\pcsx-redux.exe<br>
+**Emulator Parameters (Example):** -run -iso<br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+This emulator may requires a BIOS file to work.
+
+.
+
+**Emulator Name:** ePSXe<br>
+**Emulator Path (Example):** C:\Emulators\ePSXe\ePSXe.exe<br>
+**Emulator Parameters (Example):** -loadiso<br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+This emulator may requires a BIOS file to work.
+
+.
+
 **Emulator Name:** Retroarch mednafen_psx<br>
 **Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\mednafen_psx_libretro.dll" -f<br>
@@ -4525,18 +4806,6 @@ Core may require BIOS files or system files to work.
 
 .
 
-**Emulator Name:** Mednafen<br>
-**Emulator Path (Example):** C:\Emulators\Mednafen\mednafen.exe<br>
-**Emulator Parameters (Example):** <br>
-**Fullscreen Parameter:** -video.fs 1<br>
-
-This emulator is available for Windows-x64.<br>
-'Simple Launcher' will automatically convert CHD files to CUE/BIN files before launching this emulator, since this emulator does not support CHD files.<br>
-May require BIOS files to work.<br>
-Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
-
-.
-
 **Emulator Name:** Retroarch swanstation<br>
 **Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\swanstation_libretro.dll" -f<br>
@@ -4547,17 +4816,6 @@ This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [GitHub](https://github.com/libretro/swanstation).<br>
 Core may require BIOS files or system files to work.
-
-.
-
-**Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
-**Emulator Parameters (Example):** --fullscreen --system "PlayStation"<br>
-**Fullscreen Parameter:** --fullscreen<br>
-
-This emulator is available for Windows-x64 and Windows-arm64.<br>
-Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work.
 
 .
 
@@ -4585,12 +4843,12 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Sony PlayStation 2<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** chd, bin, iso, mdf, cso, zso, gz<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -4610,6 +4868,16 @@ This emulator may require BIOS or system files to work.
 
 .
 
+**Emulator Name:** Play<br>
+**Emulator Path (Example):** C:\Emulators\Play\Play.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+This emulator may require a BIOS file to work.
+
+.
+
 **Emulator Name:** Retroarch pcsx2<br>
 **Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\pcsx2_libretro.dll" -f<br>
@@ -4626,20 +4894,20 @@ Core may require BIOS files or system files to work.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)<br>
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path<br>
 
 .
 
 **Emulator Name:** RPCS3<br>
 This emulator is available for Windows-x64.<br>
-There are multiple ways to use this emulator. You can use [Game Folders], ZIP files or ISO files.<br>
+There are multiple ways to use this emulator.<br>
 
 **Option 1 — Use CHD files (Recommended)**
 
 **System Folder (Example):** c:\Sony PlayStation 3<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** chd<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -4651,12 +4919,12 @@ There are multiple ways to use this emulator. You can use [Game Folders], ZIP fi
 **Fullscreen Parameter:** <br>
 
 You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) to mount files on Windows.<br>
-'Simple Launcher' will mount the ZIP file into a virtual drive, then load the game using a custom logic.<br>
+Before converting your games from ISO to CHD ensure the ISO is decrypted.<br>
+'Simple Launcher' will mount the CHD file into a virtual drive, then load the game using a custom logic.<br>
 
 **Option 2 — Use decrypted ISO files**
 
 **System Folder (Example):** c:\Sony PlayStation 3<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** iso<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -4670,7 +4938,6 @@ You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) to 
 **Option 3 - Use [Game Folders]**
 
 **System Folder (Example):** c:\Sony PlayStation 3<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** bat<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -4686,7 +4953,6 @@ Use the tool available in the 'Simple Launcher' Tools menu to generate BAT files
 **Option 4 - Use ZIP files**
 
 **System Folder (Example):** c:\Sony PlayStation 3<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -4697,21 +4963,19 @@ Use the tool available in the 'Simple Launcher' Tools menu to generate BAT files
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) to mount files on Windows.<br>
-'Simple Launcher' will mount the ZIP file into a virtual drive, then load the game using a custom logic.<br>
-For the logic to work, you need to add the word 'RPCS3' into the 'Emulator Name'.
+'Simple Launcher' will mount the ZIP file into a virtual drive, then load the game using a custom logic. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br><br>
 
 ## Sony PlayStation 4
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Sony PlayStation 4<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** bin, elf, oelf<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -4731,12 +4995,12 @@ This emulator is available for Windows-x64.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Sony PlayStation Vita<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** iso<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -4756,12 +5020,12 @@ This emulator is available for Windows-x64.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Sony PSP<br>
-**Is the system MAME-based?** false<br>
 **Extension to Search in the System Folder:** cso, chd, iso, pbp, elf, prx<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -4794,12 +5058,12 @@ Core may require BIOS files or system files to work.
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
 **If you want to use relative paths, use the following placeholders:**<br>
-**%BASEFOLDER%** - Represents the 'Simple Launcher' folder<br>
-**%SYSTEMFOLDER%** - Represents the System Folder (where the ROMs or ISOs are)<br>
-**%EMULATORFOLDER%** - Represents the Emulator Folder (where the emulator .exe is)
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path
 
 **System Folder (Example):** c:\Super ACan<br>
-**Is the system MAME-based?** true<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
