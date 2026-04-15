@@ -8,7 +8,7 @@
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Amstrad CPC<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -27,8 +27,8 @@
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/caprice32/).<br>
+Core may require BIOS files or system files to work.<br>
 You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
-Core may require BIOS files or system files to work.
 
 .
 
@@ -64,7 +64,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Amstrad CPC GX4000<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -94,7 +94,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\emulators\mame\roms<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -149,7 +149,7 @@ You can download this emulator on the [Official Website](https://raine.1emulatio
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Atari 2600<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -216,7 +216,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Atari 5200<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -270,7 +270,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Atari 7800<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -314,7 +314,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Atari 8-Bits<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -368,7 +368,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Atari Jaguar<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -408,7 +408,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Atari Jaguar CD<br>
 **Extension to Search in the System Folder:** zip, 7z, cue, cdi<br>
@@ -434,7 +434,7 @@ You can download this emulator on the [Official Website](https://richwhitehouse.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Atari Lynx<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -502,7 +502,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Atari ST<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -559,7 +559,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** C:\Atomiswave<br>
 **Extension to Search in the System Folder:** chd, iso, zip<br>
@@ -585,7 +585,7 @@ You can download this emulator on the [Official Website](https://github.com/flyi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Bandai WonderSwan<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -664,7 +664,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Bandai WonderSwan Color<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -743,7 +743,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Casio PV-1000<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -773,7 +773,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Colecovision<br>
 **Extension to Search in the System Folder:** zip, 7z<br>
@@ -829,7 +829,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Commodore 64<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -898,7 +898,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Commodore 128<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -956,7 +956,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Commodore Amiga<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -1042,7 +1042,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Commodore Amiga CD32<br>
 **Extension to Search in the System Folder:** chd, cue, ccd, nrg, mds, iso<br>
@@ -1086,7 +1086,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** C:\FM Towns<br>
 **Extension to Search in the System Folder:** chd, cue<br>
@@ -1114,7 +1114,7 @@ You can download this emulator on the [Official Website](https://github.com/capt
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\LaserDisk<br>
 **Extension to Search in the System Folder:** bat<br>
@@ -1152,7 +1152,7 @@ You can download this emulator on the [Official Website](https://github.com/Dirt
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Magnavox Odyssey 2<br>
 **Extension to Search in the System Folder:** zip, 7z<br>
@@ -1192,7 +1192,7 @@ You can download this emulator on the [Official Website](https://o2em.sourceforg
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Mattel Aquarius<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -1222,7 +1222,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Mattel Intellivision<br>
 **Extension to Search in the System Folder:** zip, 7z<br>
@@ -1266,7 +1266,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Microsoft DOS<br>
 **Extension to Search in the System Folder:** zip, 7z, rar<br>
@@ -1338,7 +1338,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Microsoft MSX<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -1433,7 +1433,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder:** [ROM Folder]<br>
 **Extension to Search in the System Folder:** zip, 7z<br>
@@ -1452,7 +1452,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
-You can find a list of parameters for this emulator on [OpenMSX Website](https://openmsx.org/manual/commands.html).
+You can find a list of parameters for this emulator on [OpenMSX Website](https://openmsx.org/manual/commands.html).<br>
+You can download this emulator on the [Official Website](https://openmsx.org/).<br>
 
 .
 
@@ -1461,7 +1462,8 @@ You can find a list of parameters for this emulator on [OpenMSX Website](https:/
 **Emulator Parameters:** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](http://cngsoft.no-ip.org/cpcec.htm).<br>
 
 .
 
@@ -1472,7 +1474,8 @@ This emulator is available for Windows-x64.
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work.
+This emulator requires a BIOS file to work.<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/).<br>
 
 .
 
@@ -1485,7 +1488,8 @@ This emulator requires a BIOS file to work.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/bluemsx/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -1498,7 +1502,8 @@ Core may require BIOS files or system files to work.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/fmsx/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -1511,7 +1516,8 @@ Core may require BIOS files or system files to work.
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
-You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.
+You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
 ## Microsoft Windows
 
@@ -1521,7 +1527,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** C:\Windows Games<br>
 **Extension to Search in the System Folder:** lnk, bat, url, exe<br>
@@ -1537,7 +1543,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 
 LNK files are shortcut files.
 You can create a shortcut by right-clicking on the Game.exe and selecting 'Create Shortcut'.<br>
-If you prefer to use BAT files, use the tool available in the 'Simple Launcher' menu to generate BAT files for you.
+If you prefer to use BAT files, use the tool available in the 'Simple Launcher' menu to generate BAT files for you.<br>
 
 ## Microsoft Xbox
 
@@ -1547,7 +1553,7 @@ If you prefer to use BAT files, use the tool available in the 'Simple Launcher' 
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 .
 
@@ -1570,6 +1576,7 @@ There are multiple ways to launch this emulator.
 
 You can find a tool in the 'Simple Launcher' tools menu that can batch convert ISOs to CHD format.<br>
 'Simple Launcher' will mount the CHD file into a virtual drive, then load the game using a custom logic. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
+You can download this emulator on the [Official Website](https://xemu.app/docs/download/).<br>
 
 **Option 2 — Use ISO (XISO) files**
 
@@ -1584,6 +1591,7 @@ You can find a tool in the 'Simple Launcher' tools menu that can batch convert I
 **Fullscreen Parameter:** -full-screen<br>
 
 You can find a tool in the 'Simple Launcher' tools menu that can batch convert ISOs to XISO format. This will reduce the ISO filesize and optimize the Redump ISO for emulation.<br>
+You can download this emulator on the [Official Website](https://xemu.app/docs/download/).<br>
 
 .
 
@@ -1605,7 +1613,8 @@ There are multiple ways to launch this emulator.
 **Fullscreen Parameter:** <br>
 
 'Simple Launcher' has logic to mount the CHD file into a virtual drive and then load the file default.xbe. For this logic to work you need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany).<br>
-You can find a tool in the 'Simple Launcher' tools menu that can batch convert ISO to CHD format.
+You can find a tool in the 'Simple Launcher' tools menu that can batch convert ISO to CHD format.<br>
+You can download this emulator on the [Official Website](https://cxbx-reloaded.co.uk/download).<br>
 
 **Option 2 — Use ISO (XISO) files**
 
@@ -1622,6 +1631,7 @@ You can find a tool in the 'Simple Launcher' tools menu that can batch convert I
 
 'Simple Launcher' has logic to mount the ISO (XISO) file into a virtual drive and then load the file default.xbe. For this logic to work you need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany).<br>
 You can find a tool in the 'Simple Launcher' tools menu that can batch convert original Redump ISOs to XISO format. This will reduce the ISO filesize and optimize the Redump ISO for emulation.<br>
+You can download this emulator on the [Official Website](https://cxbx-reloaded.co.uk/download).<br>
 
 ## Microsoft Xbox 360
 
@@ -1631,7 +1641,7 @@ You can find a tool in the 'Simple Launcher' tools menu that can batch convert o
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 .
 
@@ -1653,6 +1663,7 @@ There are multiple ways to launch this emulator.
 
 'Simple Launcher' will mount the CHD file into a virtual drive, then load the game using a custom logic. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
 You can find a tool in the 'Simple Launcher' tools menu that can batch convert ISOs to CHD format.<br>
+You can download this emulator on the [Official Website](https://github.com/xenia-project/release-builds-windows/releases).<br>
 
 **Option 2 — Use ISO (XISO) files**
 
@@ -1667,6 +1678,7 @@ You can find a tool in the 'Simple Launcher' tools menu that can batch convert I
 **Fullscreen Parameter:** <br>
 
 You can find a tool in the 'Simple Launcher' tools menu that can batch convert original Redump ISOs to XISO format. This will reduce the ISO filesize and optimize the ISO for emulation.<br>
+You can download this emulator on the [Official Website](https://github.com/xenia-project/release-builds-windows/releases).<br>
 
 ## Microsoft Xbox 360 XBLA
 
@@ -1676,7 +1688,7 @@ You can find a tool in the 'Simple Launcher' tools menu that can batch convert o
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 .
 
@@ -1698,6 +1710,7 @@ There are multiple ways to launch this emulator.
 **Fullscreen Parameter:** <br>
 
 'Simple Launcher' will mount the ZIP file into a virtual drive, then load the game inside a nested '000D0000' folder. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
+You can download this emulator on the [Official Website](https://github.com/xenia-project/release-builds-windows/releases).<br>
 
 **Option 2 - Use [Game Folders]**
 
@@ -1713,6 +1726,7 @@ There are multiple ways to launch this emulator.
 **Fullscreen Parameter:** <br>
 
 'Simple Launcher' has a tool in the Tools menu that can create [Batch Files For Xbox360 XBLA Games]. Use this tool to automatic create BAT files for you.<br>
+You can download this emulator on the [Official Website](https://github.com/xenia-project/release-builds-windows/releases).<br>
 
 ## NEC PC Engine / TurboGrafx 16
 
@@ -1722,7 +1736,7 @@ There are multiple ways to launch this emulator.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\NEC PC Engine<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -1738,7 +1752,8 @@ There are multiple ways to launch this emulator.
 **Fullscreen Parameter:** -video.fs 1<br>
 
 This emulator is available for Windows-x64.<br>
-Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
+Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).<br>
+You can download this emulator on the [Official Website](https://mednafen.github.io/releases/).<br>
 
 .
 
@@ -1749,7 +1764,8 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work.
+This emulator requires a BIOS file to work.<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/).<br>
 
 .
 
@@ -1759,7 +1775,8 @@ This emulator requires a BIOS file to work.
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64 only.<br>
-'Simple Launcher' will automatically extract compressed files to PCE extension, since this emulator does not support compressed files natively.
+'Simple Launcher' will automatically extract compressed files to PCE extension, since this emulator does not support compressed files natively.<br>
+You can download this emulator on the [Official Website](https://www.ouma.jp/ootake/index.html).<br>
 
 .
 
@@ -1772,7 +1789,8 @@ This emulator is available for Windows-x64 only.<br>
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_pce_fast/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -1787,7 +1805,8 @@ Core may require BIOS files or system files to work.
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
-You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.
+You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
 ## NEC PC Engine CD / TurboGrafx CD
 
@@ -1797,7 +1816,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder:** c:\NEC PC Engine CD<br>
 **Extension to Search in the System Folder:** chd, cue, ccd, iso, img, bin<br>
@@ -1815,7 +1834,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 If you use a CHD file 'Simple Launcher' will automatically mount the CHD file before launching the emulator. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
 Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).<br>
-May require BIOS files to work.<br>
+May require a BIOS files to work.<br>
+You can download this emulator on the [Official Website](https://mednafen.github.io/releases/).<br>
 
 .
 
@@ -1826,6 +1846,7 @@ May require BIOS files to work.<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 You may need a BIOS file to run this system on this emulator.<br>
+You can download this emulator on the [Official Website](https://github.com/drhelius/Geargrafx).<br>
 
 .
 
@@ -1836,7 +1857,8 @@ You may need a BIOS file to run this system on this emulator.<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work.
+This emulator requires a BIOS file to work.<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/download).<br>
 
 .
 
@@ -1847,7 +1869,8 @@ This emulator requires a BIOS file to work.
 
 This emulator is available for Windows-x64.<br>
 If you use a CHD file 'Simple Launcher' will mount it in a virtual drive. For this logic to work you need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany).<br>
-This emulator requires a BIOS file to work.
+This emulator requires a BIOS file to work.<br>
+You can download this emulator on the [Official Website](https://github.com/SourMesen/Mesen2).<br>
 
 .
 
@@ -1859,6 +1882,7 @@ This emulator requires a BIOS file to work.
 This emulator is available for Windows-x64.<br>
 You need a BIOS file to run this system on this emulator. Please check documentation on the [BizHawk Website](https://tasvideos.org/Bizhawk).<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
+You can download this emulator on the [Official Website](https://tasvideos.org/Bizhawk).<br>
 
 .
 
@@ -1871,7 +1895,8 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_pce_fast/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -1885,6 +1910,7 @@ This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
 You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List CHDs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
 ## NEC PC-FX / PC-FX / PCFX
 
@@ -1894,7 +1920,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\NEC PC-FX<br>
 **Extension to Search in the System Folder:** chd, cue, ccd, toc<br>
@@ -1912,7 +1938,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 This emulator is available for Windows-x64.<br>
 May require a BIOS file to work.<br>
 If you use a CHD file 'Simple Launcher' will automatically mount the CHD file before launching the emulator. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
-Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
+Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).<br>
+You can download this emulator on the [Official Website](https://mednafen.github.io/releases/).<br>
 
 .
 
@@ -1924,6 +1951,7 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 This emulator is available for Windows-x64.<br>
 You need a BIOS file to run this system on this emulator. Please check documentation on the [BizHawk Website](https://tasvideos.org/Bizhawk).<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
+You can download this emulator on the [Official Website](https://tasvideos.org/Bizhawk).<br>
 
 .
 
@@ -1936,7 +1964,8 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_pc_fx/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -1949,7 +1978,8 @@ Core may require BIOS files or system files to work.
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
-You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List CHDs. I am not affiliated with PleasureDome in any way.
+You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List CHDs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
 ## NEC SuperGrafx / SuperGrafx
 
@@ -1959,7 +1989,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\NEC SuperGrafx<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -1975,7 +2005,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Fullscreen Parameter:** -video.fs 1<br>
 
 This emulator is available for Windows-x64.<br>
-Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
+Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).<br>
+You can download this emulator on the [Official Website](https://mednafen.github.io/releases/).<br>
 
 .
 
@@ -1986,7 +2017,8 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work.
+This emulator requires a BIOS file to work.<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/download).<br>
 
 .
 
@@ -1999,7 +2031,8 @@ This emulator requires a BIOS file to work.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_sgx/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 ## Nintendo 3DS
 
@@ -2009,7 +2042,7 @@ Core may require BIOS files or system files to work.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Nintendo 3DS<br>
 **Extension to Search in the System Folder:** 3ds, cci, 3dsx, elf, axf, cxi, app<br>
@@ -2025,6 +2058,7 @@ Core may require BIOS files or system files to work.
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://azahar-emu.org/pages/download/).<br>
 
 .
 
@@ -2034,6 +2068,7 @@ This emulator is available for Windows-x64.<br>
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://github.com/Borked3DS/Borked3DS).<br>
 
 .
 
@@ -2043,6 +2078,7 @@ This emulator is available for Windows-x64.<br>
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://citra-emulator.com/download/).<br>
 
 .
 
@@ -2052,7 +2088,8 @@ This emulator is available for Windows-x64.<br>
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
-Documentation can be found on [GitHub](https://github.com/wheremyfoodat/Panda3DS).
+Documentation can be found on [GitHub](https://github.com/wheremyfoodat/Panda3DS).<br>
+You can download this emulator on the [Official Website](https://panda3ds.com/download.html).<br>
 
 .
 
@@ -2064,8 +2101,9 @@ Documentation can be found on [GitHub](https://github.com/wheremyfoodat/Panda3DS
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
-Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/citra/). <br>
-Core may require BIOS or system files to work.
+Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/citra/).<br>
+Core may require BIOS or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2077,7 +2115,8 @@ Core may require BIOS or system files to work.
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
-Documentation can be found on [GitHub](https://github.com/jonian/libretro-panda3ds) or [GitLab](https://git.libretro.com/libretro/Panda3DS).
+Documentation can be found on [GitHub](https://github.com/jonian/libretro-panda3ds) or [GitLab](https://git.libretro.com/libretro/Panda3DS).<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 ## Nintendo 64
 
@@ -2087,7 +2126,7 @@ Documentation can be found on [GitHub](https://github.com/jonian/libretro-panda3
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Nintendo 64<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -2103,6 +2142,7 @@ Documentation can be found on [GitHub](https://github.com/jonian/libretro-panda3
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/download).<br>
 
 .
 
@@ -2112,6 +2152,7 @@ This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://github.com/simple64/simple64).<br>
 
 .
 
@@ -2123,6 +2164,7 @@ This emulator is available for Windows-x64.<br>
 This emulator is available for Windows-x64.<br>
 You may need a BIOS file to run this system on this emulator. Please check on the [BizHawk Website](https://tasvideos.org/Bizhawk).<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
+You can download this emulator on the [Official Website](https://tasvideos.org/Bizhawk).<br>
 
 .
 
@@ -2132,6 +2174,7 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://github.com/rosalie241/RMG).<br>
 
 .
 
@@ -2140,7 +2183,8 @@ This emulator is available for Windows-x64.<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://github.com/gopher64/gopher64).<br>
 
 .
 
@@ -2150,6 +2194,7 @@ This emulator is available for Windows-x64.
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://www.pj64-emu.com/public-releases).<br>
 
 .
 
@@ -2161,7 +2206,8 @@ This emulator is available for Windows-x64.<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
-Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/mupen64plus/).
+Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/mupen64plus/).<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2173,6 +2219,7 @@ Core documentation can be found on [Libretro Website](https://docs.libretro.com/
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2185,7 +2232,8 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
-You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.
+You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
 ## Nintendo 64DD
 
@@ -2195,7 +2243,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Nintendo 64DD<br>
 **Extension to Search in the System Folder:** zip, 7z<br>
@@ -2211,7 +2259,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-This emulator requires a BIOS file to work.
+This emulator requires a BIOS file to work.<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/download).<br>
 
 .
 
@@ -2223,7 +2272,8 @@ This emulator requires a BIOS file to work.
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
-Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/mupen64plus/).
+Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/mupen64plus/).<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2236,7 +2286,8 @@ Core documentation can be found on [Libretro Website](https://docs.libretro.com/
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
-You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.
+You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
 ## Nintendo DS
 
@@ -2246,7 +2297,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Nintendo DS<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -2262,7 +2313,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-Emulator repository available on [GitHub](https://github.com/melonDS-emu/melonDS).
+Emulator repository available on [GitHub](https://github.com/melonDS-emu/melonDS).<br>
+You can download this emulator on the [Official Website](https://melonds.kuribo64.net/downloads.php).<br>
 
 .
 
@@ -2272,7 +2324,8 @@ Emulator repository available on [GitHub](https://github.com/melonDS-emu/melonDS
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
-Emulator repository available on [GitHub](https://github.com/TASEmulators/desmume).
+Emulator repository available on [GitHub](https://github.com/TASEmulators/desmume).<br>
+You can download this emulator on the [Official Website](https://github.com/TASEmulators/desmume).<br>
 
 .
 
@@ -2282,7 +2335,8 @@ Emulator repository available on [GitHub](https://github.com/TASEmulators/desmum
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
-Emulator repository available on [GitHub](https://github.com/Hydr8gon/NooDS).
+Emulator repository available on [GitHub](https://github.com/Hydr8gon/NooDS).<br>
+You can download this emulator on the [Official Website](https://github.com/hydr8gon/noods).<br>
 
 .
 
@@ -2294,7 +2348,8 @@ Emulator repository available on [GitHub](https://github.com/Hydr8gon/NooDS).
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
-Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/melonds/).
+Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/melonds/).<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2306,7 +2361,8 @@ Core documentation can be found on [Libretro Website](https://docs.libretro.com/
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
-Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/desmume/).
+Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/desmume/).<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 ## Nintendo Family Computer Disk System / Famicom Disk System
 
@@ -2316,7 +2372,7 @@ Core documentation can be found on [Libretro Website](https://docs.libretro.com/
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Nintendo Family Computer Disk System<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -2332,7 +2388,8 @@ Core documentation can be found on [Libretro Website](https://docs.libretro.com/
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-This emulator requires a BIOS file to work.
+This emulator requires a BIOS file to work.<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/download).<br>
 
 .
 
@@ -2342,7 +2399,8 @@ This emulator requires a BIOS file to work.
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64.<br>
-This emulator requires a BIOS file to run this system.
+This emulator requires a BIOS file to run this system.<br>
+You can download this emulator on the [Official Website](https://github.com/SourMesen/Mesen2).<br>
 
 .
 
@@ -2352,7 +2410,8 @@ This emulator requires a BIOS file to run this system.
 **Fullscreen Parameter:** -video.fs 1<br>
 
 This emulator is available for Windows-x64.<br>
-Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
+Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).<br>
+You can download this emulator on the [Official Website](https://mednafen.github.io/releases/).<br>
 
 .
 
@@ -2365,7 +2424,8 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/mesen/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2378,7 +2438,8 @@ Core may require BIOS files or system files to work.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/nestopia_ue/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2391,7 +2452,8 @@ Core may require BIOS files or system files to work.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core may require a BIOS file to work.<br>
-Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/fceumm/).
+Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/fceumm/).<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 ## Nintendo Game Boy
 
@@ -2401,7 +2463,7 @@ Core documentation can be found on [Libretro Website](https://docs.libretro.com/
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Nintendo Game Boy<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -2417,7 +2479,8 @@ Core documentation can be found on [Libretro Website](https://docs.libretro.com/
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-This emulator requires a BIOS file to work.
+This emulator requires a BIOS file to work.<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/download).<br>
 
 .
 
@@ -2426,7 +2489,8 @@ This emulator requires a BIOS file to work.
 **Emulator Parameters (Example):** --file-path<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://github.com/jsgroth/jgenesis).<br>
 
 .
 
@@ -2436,7 +2500,7 @@ This emulator is available for Windows-x64.
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-Emulator repository available on [GitHub](https://github.com/drhelius/Gearboy).
+You can download this emulator on the [Official Website](https://github.com/drhelius/Gearboy).<br>
 
 .
 
@@ -2446,7 +2510,8 @@ Emulator repository available on [GitHub](https://github.com/drhelius/Gearboy).
 **Fullscreen Parameter:** -video.fs 1<br>
 
 This emulator is available for Windows-x64.<br>
-Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
+Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).<br>
+You can download this emulator on the [Official Website](https://mednafen.github.io/releases/).<br>
 
 .
 
@@ -2456,7 +2521,8 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64.<br>
-'Simple Launcher' will always extract compressed games when you use this emulator, since it does not support compressed files.
+'Simple Launcher' will always extract compressed games when you use this emulator, since it does not support compressed files.<br>
+You can download this emulator on the [Official Website](https://sameboy.github.io/).<br>
 
 .
 
@@ -2469,7 +2535,8 @@ This emulator is available for Windows-x64.<br>
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/sameboy/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2482,7 +2549,8 @@ Core may require BIOS files or system files to work.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/gambatte/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2495,7 +2563,8 @@ Core may require BIOS files or system files to work.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/tgb_dual/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2508,7 +2577,8 @@ Core may require BIOS files or system files to work.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/gearboy/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2521,7 +2591,8 @@ Core may require BIOS files or system files to work.
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
-You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.
+You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
 ## Nintendo Game Boy Advance
 
@@ -2531,7 +2602,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Nintendo Game Boy Advance<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -2547,7 +2618,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-This emulator requires a BIOS file to work.
+This emulator requires a BIOS file to work.<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/download).<br>
 
 .
 
@@ -2555,6 +2627,10 @@ This emulator requires a BIOS file to work.
 **Emulator Path (Example):** C:\Emulators\Mednafen\mednafen.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** -video.fs 1<br>
+
+This emulator is available for Windows-x64.<br>
+Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).<br>
+You can download this emulator on the [Official Website](https://mednafen.github.io/releases/).<br>
 
 .
 
@@ -2565,7 +2641,8 @@ This emulator requires a BIOS file to work.
 
 This emulator is available for Windows-x64.<br>
 Emulator documentation can be found on [GitHub](https://github.com/hades-emu/hades).<br>
-This emulator requires a BIOS file to work.
+This emulator requires a BIOS file to work.<br>
+You can download this emulator on the [Official Website](https://github.com/hades-emu/hades).<br>
 
 .
 
@@ -2575,6 +2652,7 @@ This emulator requires a BIOS file to work.
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64 and Windows-arm64.
+You can download this emulator on the [Official Website](https://github.com/visualboyadvance-m/visualboyadvance-m).<br>
 
 .
 
@@ -2587,10 +2665,8 @@ This emulator is available for Windows-x64 and Windows-arm64.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/mgba/).<br>
-Core may require BIOS files or system files to work.
-
-This emulator is available for Windows-x64.<br>
-Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2603,7 +2679,8 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
-You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.
+You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
 ## Nintendo Game Boy Color
 
@@ -2613,7 +2690,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Nintendo Game Boy Color<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -2629,7 +2706,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-This emulator requires a BIOS file to work.
+This emulator requires a BIOS file to work.<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/download).<br>
 
 .
 
@@ -2639,7 +2717,8 @@ This emulator requires a BIOS file to work.
 **Fullscreen Parameter:** -video.fs 1<br>
 
 This emulator is available for Windows-x64.<br>
-Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
+Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).<br>
+You can download this emulator on the [Official Website](https://mednafen.github.io/releases/).<br>
 
 .
 
@@ -2648,7 +2727,8 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 **Emulator Parameters (Example):** --file-path<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://github.com/jsgroth/jgenesis).<br>
 
 .
 
@@ -2658,7 +2738,8 @@ This emulator is available for Windows-x64.
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-Emulator repository available on [GitHub](https://github.com/drhelius/Gearboy).
+Emulator repository available on [GitHub](https://github.com/drhelius/Gearboy).<br>
+You can download this emulator on the [Official Website](https://github.com/drhelius/gearboy).<br>
 
 .
 
@@ -2668,7 +2749,8 @@ Emulator repository available on [GitHub](https://github.com/drhelius/Gearboy).
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64.<br>
-'Simple Launcher' will always extract compressed games when you use this emulator, since it does not support compressed files.
+'Simple Launcher' will always extract compressed games when you use this emulator, since it does not support compressed files.<br>
+You can download this emulator on the [Official Website](https://github.com/LIJI32/SameBoy).<br>
 
 .
 
@@ -2681,7 +2763,8 @@ This emulator is available for Windows-x64.<br>
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/sameboy/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2694,7 +2777,8 @@ Core may require BIOS files or system files to work.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/gambatte/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2707,7 +2791,8 @@ Core may require BIOS files or system files to work.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/tgb_dual/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2720,7 +2805,8 @@ Core may require BIOS files or system files to work.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/gearboy/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2733,7 +2819,8 @@ Core may require BIOS files or system files to work.
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
-You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.
+You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
 ## Nintendo GameCube
 
@@ -2743,7 +2830,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Nintendo GameCube<br>
 **Extension to Search in the System Folder:** rvz<br>
@@ -2760,6 +2847,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
+You can download this emulator on the [Official Website](https://dolphin-emu.org/).<br>
 
 .
 
@@ -2772,7 +2860,8 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/dolphin/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 ## Nintendo NES / Famicom
 
@@ -2782,7 +2871,7 @@ Core may require BIOS files or system files to work.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Nintendo NES<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -2798,7 +2887,8 @@ Core may require BIOS files or system files to work.
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-This emulator requires a BIOS file to work.
+This emulator requires a BIOS file to work.<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/download).<br>
 
 .
 
@@ -2807,7 +2897,8 @@ This emulator requires a BIOS file to work.
 **Emulator Parameters (Example):** --fullscreen yes<br>
 **Fullscreen Parameter:** --fullscreen yes<br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://github.com/punesemu/punes).<br>
 
 .
 
@@ -2817,7 +2908,8 @@ This emulator is available for Windows-x64.
 **Fullscreen Parameter:** -video.fs 1<br>
 
 This emulator is available for Windows-x64.<br>
-Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
+Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).<br>
+You can download this emulator on the [Official Website](https://mednafen.github.io/releases/).<br>
 
 .
 
@@ -2827,6 +2919,7 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://github.com/jsgroth/jgenesis).<br>
 
 .
 
@@ -2835,7 +2928,8 @@ This emulator is available for Windows-x64.<br>
 **Emulator Parameters (Example):** --fullscreen<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://github.com/SourMesen/Mesen2).<br>
 
 .
 
@@ -2847,7 +2941,8 @@ This emulator is available for Windows-x64.
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
-Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/mesen/).
+Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/mesen/).<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2859,7 +2954,8 @@ Core documentation can be found on [Libretro Website](https://docs.libretro.com/
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
-Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/nestopia_ue/).
+Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/nestopia_ue/).<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2872,7 +2968,8 @@ Core documentation can be found on [Libretro Website](https://docs.libretro.com/
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core may require a BIOS file to work.<br>
-Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/fceumm/).
+Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/fceumm/).<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -2885,7 +2982,8 @@ Core documentation can be found on [Libretro Website](https://docs.libretro.com/
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
-You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.
+You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
 ## Nintendo Satellaview
 
@@ -2895,7 +2993,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Nintendo Satellaview<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -2911,7 +3009,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
+Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/download).<br>
 
 ## Nintendo SNES / Super Nintendo / Super Famicom
 
@@ -2921,7 +3020,7 @@ Command-line options can be found on [ares Repository](https://github.com/ares-e
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Nintendo SNES<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -2937,6 +3036,7 @@ Command-line options can be found on [ares Repository](https://github.com/ares-e
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://github.com/bsnes-emu/bsnes).<br>
 
 .
 
@@ -2946,6 +3046,7 @@ This emulator is available for Windows-x64.<br>
 **Fullscreen Parameter:** -fullscreen<br>
 
 This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://github.com/snes9xgit/snes9x).<br>
 
 .
 
@@ -2954,7 +3055,8 @@ This emulator is available for Windows-x64.<br>
 **Emulator Parameters (Example):** --file-path<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://github.com/jsgroth/jgenesis).<br>
 
 .
 
@@ -2964,7 +3066,8 @@ This emulator is available for Windows-x64.
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
+Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/download).<br>
 
 .
 
@@ -2974,7 +3077,8 @@ Command-line options can be found on [ares Repository](https://github.com/ares-e
 **Fullscreen Parameter:** -video.fs 1<br>
 
 This emulator is available for Windows-x64.<br>
-Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
+Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).<br>
+You can download this emulator on the [Official Website](https://mednafen.github.io/releases/).<br>
 
 .
 
@@ -2987,7 +3091,8 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/snes9x/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -3000,7 +3105,8 @@ Core may require BIOS files or system files to work.
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_bsnes/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
@@ -3013,7 +3119,8 @@ Core may require BIOS files or system files to work.
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
-You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.
+You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
 ## Nintendo SNES MSU1
 
@@ -3023,7 +3130,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder:** c:\Nintendo SNES MSU1<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -3038,7 +3145,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Emulator Parameters (Example):** -fullscreen<br>
 **Fullscreen Parameter:** -fullscreen<br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://github.com/snes9xgit/snes9x).<br>
 
 .
 
@@ -3048,7 +3156,8 @@ This emulator is available for Windows-x64.
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
+Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/download).<br>
 
 .
 
@@ -3061,7 +3170,8 @@ Command-line options can be found on [ares Repository](https://github.com/ares-e
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/snes9x/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 ## Nintendo Switch
 
@@ -3071,7 +3181,7 @@ Core may require BIOS files or system files to work.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Nintendo Switch<br>
 **Extension to Search in the System Folder:** nsp, xci, nca, nro, nso<br>
@@ -3087,6 +3197,7 @@ Core may require BIOS files or system files to work.
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://eden-emu.dev/download).<br>
 
 .
 
@@ -3150,7 +3261,7 @@ This emulator is available for Windows-x64.<br>
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Nintendo Virtual Boy<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -3202,7 +3313,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Nintendo Wii<br>
 **Extension to Search in the System Folder:** rvz, elf, iso, gcm, dol, tgc, wbfs, ciso, gcz, wad<br>
@@ -3241,7 +3352,7 @@ Core may require BIOS files or system files to work.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Nintendo WiiU<br>
 **Extension to Search in the System Folder:** wua<br>
@@ -3266,7 +3377,7 @@ This emulator is available for Windows-x64.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Nintendo WiiWare<br>
 **Extension to Search in the System Folder:** wad<br>
@@ -3305,7 +3416,7 @@ Core may require BIOS files or system files to work.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Panasonic 3DO<br>
 **Extension to Search in the System Folder:** chd, cue, iso, bin<br>
@@ -3356,7 +3467,7 @@ Core may require BIOS files or system files to work.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Philips CD-i<br>
 **Extension to Search in the System Folder:** chd, iso, cue, bin<br>
@@ -3396,7 +3507,7 @@ Core may require BIOS files or system files to work.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 .
 
@@ -3444,7 +3555,7 @@ Command line parameters can be found on [ScummVM Website](https://scumm-thedocs.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Sega Dreamcast<br>
 **Extension to Search in the System Folder:** chd, gdi, cdi, cue, bin<br>
@@ -3514,7 +3625,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Sega Game Gear<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -3633,7 +3744,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Sega Genesis<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -3748,7 +3859,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Sega Genesis 32X<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -3818,7 +3929,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Sega Genesis CD<br>
 **Extension to Search in the System Folder:** chd, cue, iso, bin<br>
@@ -3915,7 +4026,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Sega Master System<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -4025,7 +4136,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** C:\Sega Naomi<br>
 **Extension to Search in the System Folder:** chd, iso, zip<br>
@@ -4050,7 +4161,7 @@ This emulator is available for Windows-x64.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** C:\Sega Naomi2<br>
 **Extension to Search in the System Folder:** chd, iso, zip<br>
@@ -4075,7 +4186,7 @@ This emulator is available for Windows-x64.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Sega Model 3<br>
 **Extension to Search in the System Folder:** bat<br>
@@ -4101,7 +4212,7 @@ You can find a tool in the 'Simple Launcher' tools menu that can generate BAT fi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Sega Saturn<br>
 **Extension to Search in the System Folder:** chd, cue, iso, ccd, mds, bin<br>
@@ -4260,7 +4371,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Sega SC-3000<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -4329,7 +4440,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Sega SG-1000<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -4407,7 +4518,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Sharp x68000<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -4449,7 +4560,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Sinclair ZX Spectrum<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -4510,7 +4621,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\SNK Neo Geo<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -4572,7 +4683,7 @@ This core can not run MAME ROM sets. It uses ROM files with the extension .NEO. 
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\SNK Neo Geo CD<br>
 **Extension to Search in the System Folder:** chd, cue<br>
@@ -4653,7 +4764,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\SNK Neo Geo Pocket<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -4729,7 +4840,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\SNK Neo Geo Pocket Color<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -4805,7 +4916,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Sony PlayStation 1<br>
 **Extension to Search in the System Folder:** chd, cue, bin, img, mds, mdf, pbp<br>
@@ -4834,7 +4945,7 @@ Emulator may need BIOS or system files to work.
 
 This emulator is available for Windows-x64.<br>
 If you use a CHD file 'Simple Launcher' will automatically mount the CHD file before launching the emulator. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
-May require BIOS files to work.<br>
+May require a BIOS files to work.<br>
 Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
 
 .
@@ -4927,7 +5038,7 @@ This emulator is available for Windows-x64 and Windows-arm64.<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
 You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List CHDs. I am not affiliated with PleasureDome in any way.
 
-## Sony PlayStation 2
+## Sony PlayStation 2 / PSX2 / PSX 2
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
@@ -4935,7 +5046,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Sony PlayStation 2<br>
 **Extension to Search in the System Folder:** chd, bin, iso, mdf, cso, zso, gz<br>
@@ -4978,7 +5089,7 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/pcsx2/).<br>
 Core may require BIOS files or system files to work.
 
-## Sony PlayStation 3
+## Sony PlayStation 3 / PSX 3 / PSX3
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
@@ -4986,7 +5097,7 @@ Core may require BIOS files or system files to work.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the ROM path<br><br>
 
 .
 
@@ -5053,7 +5164,7 @@ Use the tool available in the 'Simple Launcher' Tools menu to generate BAT files
 
 'Simple Launcher' will mount the ZIP file into a virtual drive, then load the game using a custom logic. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br><br>
 
-## Sony PlayStation 4
+## Sony PlayStation 4 / PSX4 / PSX 4
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
@@ -5061,7 +5172,7 @@ Use the tool available in the 'Simple Launcher' Tools menu to generate BAT files
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Sony PlayStation 4<br>
 **Extension to Search in the System Folder:** bin, elf, oelf<br>
@@ -5086,7 +5197,7 @@ This emulator is available for Windows-x64.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Sony PlayStation Vita<br>
 **Extension to Search in the System Folder:** iso<br>
@@ -5103,7 +5214,7 @@ This emulator is available for Windows-x64.
 
 This emulator is available for Windows-x64.
 
-## Sony PSP
+## Sony PSP / PlayStation Portable
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
@@ -5111,7 +5222,7 @@ This emulator is available for Windows-x64.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Sony PSP<br>
 **Extension to Search in the System Folder:** cso, chd, iso, pbp, elf, prx<br>
@@ -5149,7 +5260,7 @@ Core may require BIOS files or system files to work.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path
+**%ROM%** - Represents the ROM path<br>
 
 **System Folder (Example):** c:\Super ACan<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -5168,3 +5279,28 @@ This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
 You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.
+
+## Zeebo
+
+**Double-check file and folder paths when entering them in Simple Launcher.**<br>
+
+**If you want to use relative paths, use the following placeholders:**<br>
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the ROM path<br>
+
+**System Folder (Example):** C:\Zeebo<br>
+**Extension to Search in the System Folder:** zip<br>
+**Extract File Before Launch?** false<br>
+**Extension to Launch After Extraction:** <br>
+**Group Files by Folder:** false
+
+.
+
+**Emulator Name:** Infuse<br>
+**Emulator Path (Example):** C:\Emulators\Infuse\Infuse.exe<br>
+**Emulator Parameters (Example using relative paths):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
