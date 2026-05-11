@@ -9,6 +9,7 @@
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Amstrad CPC<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -20,7 +21,7 @@
 
 **Emulator Name:** Retroarch caprice32<br>
 **Emulator Path (Example):** C:\Emulators\Retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\cap32_libretro.dll" -f<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\cap32_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\cap32_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -65,6 +66,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Amstrad CPC GX4000<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -81,8 +83,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-**Attention**
-To use this emulator you need the use a MAME compatible set of ROMs, with the right filenames.<br>
+**Attention**<br>
+To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
 You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List Roms. I am not affiliated with PleasureDome in any way.<br>
 You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
@@ -95,8 +97,9 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
-**System Folder (Example):** c:\emulators\mame\roms<br>
+**System Folder (Example):** C:\Emulators\mame\roms<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -105,22 +108,22 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** MAME<br>
-**Emulator Path (Example):** C:\emulators\mame\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "c:\emulators\mame\roms;c:\emulators\mame\bios"<br>
+**Emulator Path (Example):** C:\Emulators\mame\mame.exe<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\mame\roms;C:\Emulators\mame\bios"<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Arcade;%SYSTEMFOLDER%"<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
-To use this emulator you need the use a MAME compatible set of ROMs, with the right filenames.<br>
+To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
 You can find an updated set of MAME ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. I am not affiliated with PleasureDome in any way.<br>
 You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
 .
 
 **Emulator Name:** Retroarch mame<br>
-**Emulator Path (Example):** C:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "C:\emulators\retroarch\cores\mame_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mame_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mame_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -150,6 +153,7 @@ You can download this emulator on the [Official Website](https://raine.1emulatio
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Atari 2600<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -160,7 +164,7 @@ You can download this emulator on the [Official Website](https://raine.1emulatio
 .
 
 **Emulator Name:** Stella<br>
-**Emulator Path (Example):** C:\emulators\stella\Stella.exe<br>
+**Emulator Path (Example):** C:\Emulators\stella\Stella.exe<br>
 **Emulator Parameters (Example):** -fullscreen 1<br>
 **Fullscreen Parameter:** -fullscreen 1<br>
 
@@ -171,7 +175,7 @@ You can download this emulator on the [Official Website](https://stella-emu.gith
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Atari 2600"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -183,15 +187,15 @@ You can download this emulator on the [Official Website](https://ares-emu.net/do
 .
 
 **Emulator Name:** Retroarch stella<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\stella_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\stella_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\stella_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/stella/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
 You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
@@ -217,6 +221,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Atari 5200<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -227,7 +232,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** Altirra<br>
-**Emulator Path (Example):** c:\emulators\altirra\Altirra64.exe<br>
+**Emulator Path (Example):** C:\Emulators\altirra\Altirra64.exe<br>
 **Emulator Parameters (Example):** /f<br>
 **Fullscreen Parameter:** /f<br>
 
@@ -237,8 +242,8 @@ You can download this emulator on the [Official Website](https://www.virtualdub.
 .
 
 **Emulator Name:** Retroarch a5200<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\a5200_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\a5200_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\a5200_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -271,6 +276,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Atari 7800<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -281,8 +287,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** Retroarch prosystem<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\prosystem_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\prosystem_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\prosystem_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -315,6 +321,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Atari 8-Bits<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -325,7 +332,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** Altirra<br>
-**Emulator Path (Example):** c:\emulators\altirra\Altirra64.exe<br>
+**Emulator Path (Example):** C:\Emulators\altirra\Altirra64.exe<br>
 **Emulator Parameters:** /f<br>
 **Fullscreen Parameter:** /f<br>
 
@@ -349,8 +356,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** Retroarch atari800_libretro<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\atari800_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\atari800_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\atari800_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -369,6 +376,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Atari Jaguar<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -379,7 +387,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** BigPEmu<br>
-**Emulator Path (Example):** c:\emulators\bigpemu\BigPEmu.exe<br>
+**Emulator Path (Example):** C:\Emulators\bigpemu\BigPEmu.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -409,6 +417,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Atari Jaguar CD<br>
 **Extension to Search in the System Folder:** zip, 7z, cue, cdi<br>
@@ -435,6 +444,7 @@ You can download this emulator on the [Official Website](https://richwhitehouse.
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Atari Lynx<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -469,8 +479,8 @@ You can download this emulator on the [Official Website](https://github.com/drhe
 .
 
 **Emulator Name:** Retroarch mednafen_lynx<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\mednafen_lynx_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mednafen_lynx_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mednafen_lynx_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -484,7 +494,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\Atari Lynx" lynx<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Atari Lynx" lynx<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Atari Lynx;%SYSTEMFOLDER%" lynx<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
@@ -503,6 +513,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Atari ST<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -513,7 +524,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** Hatari<br>
-**Emulator Path (Example):** C:\emulators\hatari\hatari.exe<br>
+**Emulator Path (Example):** C:\Emulators\hatari\hatari.exe<br>
 **Emulator Parameters:** <br>
 **Fullscreen Parameter:** -f or --fullscreen<br>
 **Windowed Parameter:** -w or --window<br>
@@ -526,8 +537,8 @@ You can download this emulator on the [Official Website](https://www.hatari-emu.
 .
 
 **Emulator Name:** Retroarch hatari<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\hatari_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\hatari_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\hatari_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -541,7 +552,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\Atari ST" st<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Atari ST" st<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Atari ST;%SYSTEMFOLDER%" st<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
@@ -560,6 +571,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** C:\Atomiswave<br>
 **Extension to Search in the System Folder:** chd, iso, zip<br>
@@ -586,6 +598,7 @@ You can download this emulator on the [Official Website](https://github.com/flyi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Bandai WonderSwan<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -607,7 +620,7 @@ You can download this emulator on the [Official Website](https://mednafen.github
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "WonderSwan"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -631,8 +644,8 @@ You can download this emulator on the [Official Website](https://tasvideos.org/B
 .
 
 **Emulator Name:** Retroarch mednafen_wswan<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\mednafen_wswan_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mednafen_wswan_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mednafen_wswan_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -665,6 +678,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Bandai WonderSwan Color<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -675,7 +689,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** Mednafen<br>
-**Emulator Path (Example):** c:\emulators\mednafen\mednafen.exe<br>
+**Emulator Path (Example):** C:\Emulators\mednafen\mednafen.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -686,7 +700,7 @@ You can download this emulator on the [Official Website](https://mednafen.github
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "WonderSwan Color"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -710,8 +724,8 @@ You can download this emulator on the [Official Website](https://tasvideos.org/B
 .
 
 **Emulator Name:** Retroarch mednafen_wswan<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\mednafen_wswan_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mednafen_wswan_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mednafen_wswan_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -744,6 +758,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Casio PV-1000<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -774,6 +789,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Colecovision<br>
 **Extension to Search in the System Folder:** zip, 7z<br>
@@ -783,8 +799,19 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 
 .
 
+**Emulator Name:** Gearcoleco<br>
+**Emulator Path (Example):** C:\Emulators\Gearcoleco\Gearcoleco.exe<br>
+**Emulator Parameters (Example):** -f<br>
+**Fullscreen Parameter:** -f<br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+This emulator requires a BIOS file to work.<br>
+You can download this emulator on the [GitHub Repository](https://github.com/drhelius/Gearcoleco).<br>
+
+.
+
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "ColecoVision"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -796,8 +823,8 @@ You can download this emulator on the [Official Website](https://ares-emu.net/do
 .
 
 **Emulator Name:** Retroarch gearcoleco<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\gearcoleco_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\gearcoleco_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\gearcoleco_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -811,7 +838,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\Colecovision" coleco<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Colecovision" coleco<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Colecovision;%SYSTEMFOLDER%" coleco<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
@@ -830,17 +857,18 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Commodore 64<br>
 **Extension to Search in the System Folder:** zip<br>
-**Extract File Before Launch?** false<br>
+**Extract File Before Launch?** true or false (depending on the emulator you are using)<br>
 **Extension to Launch After Extraction:** arc, d64, d71, d81, g64, lnx, nbz, nib, prg, sda, sfx, t64, tap, 80, bin, crt<br>
 **Group Files by Folder:** false<br>
 
 .
 
 **Emulator Name:** CCS64<br>
-**Emulator Path (Example):** c:\emulators\CCS64\CCS64.exe<br>
+**Emulator Path (Example):** C:\Emulators\CCS64\CCS64.exe<br>
 **Emulator Parameters (Example):**<br>
 **Fullscreen Parameter:** <br>
 
@@ -864,7 +892,7 @@ You can download this emulator on the [Official Website](https://vice-emu.source
 
 **Emulator Name:** Retroarch vice_x64<br>
 **Emulator Path (Example):** C:\Emulators\Retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\vice_x64_libretro.dll" -f<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\vice_x64_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\vice_x64_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -899,6 +927,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Commodore 128<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -937,8 +966,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** Retroarch vice_x128<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\vice_x128_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\vice_x128_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\vice_x128_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -957,6 +986,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Commodore Amiga<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -973,7 +1003,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **Emulator Parameters (Example using relative paths):** /config "%EMULATORFOLDER%\Config.uae" /nogui /harddrive<br>
 **Emulator Parameters (Example using relative paths):** /config "%EMULATORFOLDER%\Config.uae" /nogui /cdrom<br>
 **Fullscreen Parameter:** /fullscreen<br>
-**Fullscreen Parameter:** /windowed<br>
+**Windowed Parameter:** /windowed<br>
 
 This emulator is available for Windows-x64.<br>
 You can download this emulator on the [Official Website](https://www.winuae.net/download/).<br>
@@ -991,8 +1021,8 @@ You can download this emulator on the [Official Website](https://github.com/pets
 .
 
 **Emulator Name:** Retroarch puae<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\puae_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\puae_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\puae_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -1017,7 +1047,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Commodore Amiga;%SYSTEMFOLDER%" a1000<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Commodore Amiga;%SYSTEMFOLDER%" a600<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Commodore Amiga;%SYSTEMFOLDER%" a500<br>
-**Fullscreen Parameter:** -window (will load in windowed mode)<br><br>
+**Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
 a3000: Amiga 3000<br>
 a2000: Amiga 2000<br>
@@ -1043,6 +1073,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Commodore Amiga CD32<br>
 **Extension to Search in the System Folder:** chd, cue, ccd, nrg, mds, iso<br>
@@ -1053,8 +1084,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** Retroarch puae<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\puae_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\puae_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\puae_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -1087,6 +1118,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** C:\FM Towns<br>
 **Extension to Search in the System Folder:** chd, cue<br>
@@ -1103,7 +1135,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 
 This emulator is available for Windows-x64.<br>
 If you use a CHD file 'Simple Launcher' will mount it in a virtual drive. For this logic to work you need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany).<br>
-This emulator require BIOs and system files to work. These files need to be inside the roms folder.<br>
+This emulator requires BIOS and system files to work. These files need to be inside the roms folder.<br>
 You can download this emulator on the [Official Website](https://github.com/captainys/TOWNSEMU/releases).<br>
 
 ## LaserDisk
@@ -1115,6 +1147,7 @@ You can download this emulator on the [Official Website](https://github.com/capt
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\LaserDisk<br>
 **Extension to Search in the System Folder:** bat<br>
@@ -1153,6 +1186,7 @@ You can download this emulator on the [Official Website](https://github.com/Dirt
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Magnavox Odyssey 2<br>
 **Extension to Search in the System Folder:** zip, 7z<br>
@@ -1163,15 +1197,15 @@ You can download this emulator on the [Official Website](https://github.com/Dirt
 .
 
 **Emulator Name:** Retroarch o2em<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\o2em_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\o2em_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\o2em_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/o2em/).<br>
-Core require BIOS files to work.<br>
+Core requires BIOS files to work.<br>
 You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
@@ -1193,6 +1227,7 @@ You can download this emulator on the [Official Website](https://o2em.sourceforg
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Mattel Aquarius<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -1204,7 +1239,7 @@ You can download this emulator on the [Official Website](https://o2em.sourceforg
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\Mattel Aquarius" aquarius<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Mattel Aquarius" aquarius<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Mattel Aquarius;%SYSTEMFOLDER%" aquarius<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
@@ -1223,6 +1258,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Mattel Intellivision<br>
 **Extension to Search in the System Folder:** zip, 7z<br>
@@ -1233,8 +1269,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** Retroarch freeintv<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\freeintv_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\freeintv_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\freeintv_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -1248,7 +1284,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\Intellivision" intv<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Intellivision" intv<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Intellivision;%SYSTEMFOLDER%" intv<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
@@ -1267,6 +1303,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Microsoft DOS<br>
 **Extension to Search in the System Folder:** zip, 7z, rar<br>
@@ -1277,7 +1314,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** DOSBox<br>
-**Emulator Path (Example):** c:\emulators\DOSBox\DOSBox.exe<br>
+**Emulator Path (Example):** C:\Emulators\DOSBox\DOSBox.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -1287,7 +1324,7 @@ You can download this emulator on the [Official Website](https://www.dosbox.com/
 .
 
 **Emulator Name:** DOSBox Staging<br>
-**Emulator Path (Example):** c:\emulators\DOSBox Staging\dosbox.exe<br>
+**Emulator Path (Example):** C:\Emulators\DOSBox Staging\dosbox.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -1297,8 +1334,8 @@ You can download this emulator on the [Official Website](https://www.dosbox-stag
 .
 
 **Emulator Name:** Retroarch dosbox_pure<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\dosbox_pure_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\dosbox_pure_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\dosbox_pure_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -1310,7 +1347,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** DOSBox-X<br>
-**Emulator Path (Example):** c:\emulators\DOSBox-X\dosbox-x.exe<br>
+**Emulator Path (Example):** C:\Emulators\DOSBox-X\dosbox-x.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -1320,8 +1357,8 @@ You can download this emulator on the [Official Website](https://dosbox-x.com/).
 .
 
 **Emulator Name:** Retroarch dosbox<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\dosbox_core_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\dosbox_core_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\dosbox_core_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -1339,6 +1376,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Microsoft MSX<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -1349,7 +1387,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** OpenMSX<br>
-**Emulator Path (Example):** c:\emulators\openmsx\openmsx.exe<br>
+**Emulator Path (Example):** C:\Emulators\openmsx\openmsx.exe<br>
 **Emulator Parameters:** -cart<br>
 **Emulator Parameters:** -diska<br>
 **Emulator Parameters:** -diskb<br>
@@ -1363,7 +1401,7 @@ You can download this emulator on the [Official Website](https://openmsx.org/).<
 .
 
 **Emulator Name:** MSXEC<br>
-**Emulator Path (Example):** c:\emulators\msxex\MSXEC.exe<br>
+**Emulator Path (Example):** C:\Emulators\msxex\MSXEC.exe<br>
 **Emulator Parameters:** <br>
 **Fullscreen Parameter:** <br>
 
@@ -1373,7 +1411,7 @@ You can download this emulator on the [Official Website](http://cngsoft.no-ip.or
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "MSX"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -1385,8 +1423,8 @@ You can download this emulator on the [Official Website](https://ares-emu.net/do
 .
 
 **Emulator Name:** Retroarch bluemsx<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\bluemsx_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\bluemsx_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\bluemsx_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -1399,8 +1437,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Retroarch fmsx<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\fmsx_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\fmsx_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\fmsx_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -1434,8 +1472,9 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
-**System Folder:** [ROM Folder]<br>
+**System Folder (Example):** C:\Microsoft MSX2<br>
 **Extension to Search in the System Folder:** zip, 7z<br>
 **Extract File Before Launch?** true<br>
 **Extension to Launch After Extraction:** rom, ri, mx1, mx2, col, dsk, cas, sg, sc, m3u<br>
@@ -1444,7 +1483,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** OpenMSX<br>
-**Emulator Path (Example):** c:\emulators\openmsx\openmsx.exe<br>
+**Emulator Path (Example):** C:\Emulators\openmsx\openmsx.exe<br>
 **Emulator Parameters:** -cart<br>
 **Emulator Parameters:** -diska<br>
 **Emulator Parameters:** -diskb<br>
@@ -1458,7 +1497,7 @@ You can download this emulator on the [Official Website](https://openmsx.org/).<
 .
 
 **Emulator Name:** MSXEC<br>
-**Emulator Path (Example):** c:\emulators\msxex\MSXEC.exe<br>
+**Emulator Path (Example):** C:\Emulators\msxex\MSXEC.exe<br>
 **Emulator Parameters:** <br>
 **Fullscreen Parameter:** <br>
 
@@ -1468,7 +1507,7 @@ You can download this emulator on the [Official Website](http://cngsoft.no-ip.or
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "MSX2"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -1480,8 +1519,8 @@ You can download this emulator on the [Official Website](https://ares-emu.net/).
 .
 
 **Emulator Name:** Retroarch bluemsx<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\bluemsx_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\bluemsx_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\bluemsx_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -1494,8 +1533,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Retroarch fmsx<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\fmsx_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\fmsx_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\fmsx_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -1528,6 +1567,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** C:\Windows Games<br>
 **Extension to Search in the System Folder:** lnk, bat, url, exe<br>
@@ -1541,7 +1581,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **Emulator Path:** <br>
 **Emulator Parameters:** <br>
 
-LNK files are shortcut files.
+LNK files are shortcut files.<br>
 You can create a shortcut by right-clicking on the Game.exe and selecting 'Create Shortcut'.<br>
 If you prefer to use BAT files, use the tool available in the 'Simple Launcher' menu to generate BAT files for you.<br>
 
@@ -1554,6 +1594,7 @@ If you prefer to use BAT files, use the tool available in the 'Simple Launcher' 
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 .
 
@@ -1607,7 +1648,6 @@ There are multiple ways to launch this emulator.
 **Extension to Launch After Extraction:** <br>
 **Group Files by Folder:** false<br>
 
-**Emulator Name:** Cxbx-Reloaded<br>
 **Emulator Path (Example):** C:\Emulators\Cxbx-Reloaded\cxbx.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
@@ -1624,7 +1664,6 @@ You can download this emulator on the [Official Website](https://cxbx-reloaded.c
 **Extension to Launch After Extraction:** <br>
 **Group Files by Folder:** false<br>
 
-**Emulator Name:** Cxbx-Reloaded<br>
 **Emulator Path (Example):** C:\Emulators\Cxbx-Reloaded\cxbx.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
@@ -1642,6 +1681,7 @@ You can download this emulator on the [Official Website](https://cxbx-reloaded.c
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 .
 
@@ -1689,6 +1729,7 @@ You can download this emulator on the [Official Website](https://github.com/xeni
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 .
 
@@ -1725,7 +1766,7 @@ You can download this emulator on the [Official Website](https://github.com/xeni
 **Emulator Parameters:** <br>
 **Fullscreen Parameter:** <br>
 
-'Simple Launcher' has a tool in the Tools menu that can create [Batch Files For Xbox360 XBLA Games]. Use this tool to automatic create BAT files for you.<br>
+'Simple Launcher' has a tool in the Tools menu that can create [Batch Files For Xbox360 XBLA Games]. Use this tool to automatically create BAT files for you.<br>
 You can download this emulator on the [Official Website](https://github.com/xenia-project/release-builds-windows/releases).<br>
 
 ## NEC PC Engine / TurboGrafx 16
@@ -1737,6 +1778,7 @@ You can download this emulator on the [Official Website](https://github.com/xeni
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\NEC PC Engine<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -1758,7 +1800,7 @@ You can download this emulator on the [Official Website](https://mednafen.github
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "PC Engine"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -1781,8 +1823,8 @@ You can download this emulator on the [Official Website](https://www.ouma.jp/oot
 .
 
 **Emulator Name:** Retroarch mednafen_pce<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\mednafen_pce_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mednafen_pce_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mednafen_pce_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -1796,7 +1838,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\NEC PC Engine" pce<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\NEC PC Engine" pce<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\NEC PC Engine;%SYSTEMFOLDER%" pce<br>
 **Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\NEC PC Engine" tg16<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\NEC PC Engine;%SYSTEMFOLDER%" tg16<br>
@@ -1817,8 +1859,9 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
-**System Folder:** c:\NEC PC Engine CD<br>
+**System Folder (Example):** c:\NEC PC Engine CD<br>
 **Extension to Search in the System Folder:** chd, cue, ccd, iso, img, bin<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
@@ -1834,7 +1877,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 This emulator is available for Windows-x64.<br>
 If you use a CHD file 'Simple Launcher' will automatically mount the CHD file before launching the emulator. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
 Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).<br>
-May require a BIOS files to work.<br>
+May require BIOS files to work.<br>
 You can download this emulator on the [Official Website](https://mednafen.github.io/releases/).<br>
 
 .
@@ -1887,8 +1930,8 @@ You can download this emulator on the [Official Website](https://tasvideos.org/B
 .
 
 **Emulator Name:** Retroarch mednafen_pce<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\mednafen_pce_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mednafen_pce_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mednafen_pce_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -1902,7 +1945,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\NEC PC Engine CD" pcecd<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\NEC PC Engine CD" pcecd<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\NEC PC Engine CD;%SYSTEMFOLDER%" pcecd<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
@@ -1921,6 +1964,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\NEC PC-FX<br>
 **Extension to Search in the System Folder:** chd, cue, ccd, toc<br>
@@ -1956,8 +2000,8 @@ You can download this emulator on the [Official Website](https://tasvideos.org/B
 .
 
 **Emulator Name:** Retroarch mednafen_pcfx<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\mednafen_pcfx_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mednafen_pcfx_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mednafen_pcfx_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -1971,7 +2015,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\NEC PC-FX" pcfx<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\NEC PC-FX" pcfx<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\NEC PC-FX;%SYSTEMFOLDER%" pcfx<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
@@ -1990,6 +2034,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\NEC SuperGrafx<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -2011,7 +2056,7 @@ You can download this emulator on the [Official Website](https://mednafen.github
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "SuperGrafx"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -2023,8 +2068,8 @@ You can download this emulator on the [Official Website](https://ares-emu.net/do
 .
 
 **Emulator Name:** Retroarch mednafen_supergrafx<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\mednafen_supergrafx_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mednafen_supergrafx_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mednafen_supergrafx_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2043,6 +2088,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo 3DS<br>
 **Extension to Search in the System Folder:** 3ds, cci, 3dsx, elf, axf, cxi, app<br>
@@ -2053,7 +2099,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Azahar<br>
-**Emulator Path (Example):** c:\emulators\Azahar\azahar.exe<br>
+**Emulator Path (Example):** C:\Emulators\Azahar\azahar.exe<br>
 **Emulator Parameters (Example):** -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2063,7 +2109,7 @@ You can download this emulator on the [Official Website](https://azahar-emu.org/
 .
 
 **Emulator Name:** Borked3DS<br>
-**Emulator Path (Example):** c:\emulators\Borked3DS\borked3ds.exe<br>
+**Emulator Path (Example):** C:\Emulators\Borked3DS\borked3ds.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -2073,7 +2119,7 @@ You can download this emulator on the [Official Website](https://github.com/Bork
 .
 
 **Emulator Name:** Citra<br>
-**Emulator Path (Example):** c:\emulators\citra\citra-qt.exe<br>
+**Emulator Path (Example):** C:\Emulators\citra\citra-qt.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -2083,7 +2129,7 @@ You can download this emulator on the [Official Website](https://citra-emulator.
 .
 
 **Emulator Name:** Panda3DS<br>
-**Emulator Path (Example):** c:\emulators\panda3ds\Alber.exe<br>
+**Emulator Path (Example):** C:\Emulators\panda3ds\Alber.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -2094,8 +2140,8 @@ You can download this emulator on the [Official Website](https://panda3ds.com/do
 .
 
 **Emulator Name:** Retroarch citra<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\citra_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\citra_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\citra_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2108,8 +2154,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Retroarch panda3ds<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\panda3ds_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\panda3ds_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\panda3ds_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2127,6 +2173,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo 64<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -2137,7 +2184,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Nintendo 64"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -2147,7 +2194,7 @@ You can download this emulator on the [Official Website](https://ares-emu.net/do
 .
 
 **Emulator Name:** Simple64<br>
-**Emulator Path (Example):** c:\emulators\Simple64\simple64-gui.exe<br>
+**Emulator Path (Example):** C:\Emulators\Simple64\simple64-gui.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -2169,7 +2216,7 @@ You can download this emulator on the [Official Website](https://tasvideos.org/B
 .
 
 **Emulator Name:** Rosalie Mupen GUI - RMG<br>
-**Emulator Path (Example):** c:\emulators\Rosalie Mupen GUI\RMG.exe<br>
+**Emulator Path (Example):** C:\Emulators\Rosalie Mupen GUI\RMG.exe<br>
 **Emulator Parameters (Example):** --fullscreen<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -2179,7 +2226,7 @@ You can download this emulator on the [Official Website](https://github.com/rosa
 .
 
 **Emulator Name:** Gopher64<br>
-**Emulator Path (Example):** c:\emulators\Gopher64\gopher64-windows-x86_64.exe<br>
+**Emulator Path (Example):** C:\Emulators\Gopher64\gopher64-windows-x86_64.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -2189,7 +2236,7 @@ You can download this emulator on the [Official Website](https://github.com/goph
 .
 
 **Emulator Name:** Project64<br>
-**Emulator Path (Example):** c:\emulators\project64\Project64.exe<br>
+**Emulator Path (Example):** C:\Emulators\project64\Project64.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -2199,8 +2246,8 @@ You can download this emulator on the [Official Website](https://www.pj64-emu.co
 .
 
 **Emulator Name:** Retroarch mupen64plus_next<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\mupen64plus_next_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mupen64plus_next_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mupen64plus_next_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2212,8 +2259,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Retroarch parallel_n64_libretro<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\parallel_n64_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\parallel_n64_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\parallel_n64_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2244,6 +2291,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo 64DD<br>
 **Extension to Search in the System Folder:** zip, 7z<br>
@@ -2254,7 +2302,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Nintendo 64DD"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -2265,8 +2313,8 @@ You can download this emulator on the [Official Website](https://ares-emu.net/do
 .
 
 **Emulator Name:** Retroarch mupen64plus_next<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\mupen64plus_next_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mupen64plus_next_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mupen64plus_next_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2298,6 +2346,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo DS<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -2308,7 +2357,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** melonDS<br>
-**Emulator Path (Example):** c:\emulators\melonDS\melonDS.exe<br>
+**Emulator Path (Example):** C:\Emulators\melonDS\melonDS.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -2319,7 +2368,7 @@ You can download this emulator on the [Official Website](https://melonds.kuribo6
 .
 
 **Emulator Name:** DeSmuME<br>
-**Emulator Path (Example):** c:\emulators\DeSmuME\DeSmuME.exe<br>
+**Emulator Path (Example):** C:\Emulators\DeSmuME\DeSmuME.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -2341,8 +2390,8 @@ You can download this emulator on the [Official Website](https://github.com/hydr
 .
 
 **Emulator Name:** Retroarch melonds<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\melonds_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\melonds_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\melonds_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2354,8 +2403,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Retroarch desmume<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\desmume_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\desmume_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\desmume_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2373,6 +2422,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo Family Computer Disk System<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -2383,7 +2433,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Famicom Disk System"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -2394,7 +2444,7 @@ You can download this emulator on the [Official Website](https://ares-emu.net/do
 .
 
 **Emulator Name:** Mesen<br>
-**Emulator Path (Example):** c:\emulators\mesen\Mesen.exe<br>
+**Emulator Path (Example):** C:\Emulators\mesen\Mesen.exe<br>
 **Emulator Parameters (Example):** --fullscreen<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -2416,8 +2466,8 @@ You can download this emulator on the [Official Website](https://mednafen.github
 .
 
 **Emulator Name:** Retroarch mesen<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\mesen_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mesen_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mesen_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2430,8 +2480,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Retroarch nestopia<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\nestopia_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\nestopia_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\nestopia_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2444,8 +2494,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Retroarch fceumm<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\fceumm_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\fceumm_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\fceumm_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2464,6 +2514,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo Game Boy<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -2474,7 +2525,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Game Boy"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -2485,7 +2536,7 @@ You can download this emulator on the [Official Website](https://ares-emu.net/do
 .
 
 **Emulator Name:** JGenesis<br>
-**Emulator Path (Example):** c:\emulators\JGenesis\jgenesis-cli.exe<br>
+**Emulator Path (Example):** C:\Emulators\JGenesis\jgenesis-cli.exe<br>
 **Emulator Parameters (Example):** --file-path<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -2495,7 +2546,7 @@ You can download this emulator on the [Official Website](https://github.com/jsgr
 .
 
 **Emulator Name:** Gearboy<br>
-**Emulator Path (Example):** C:\emulators\Gearboy\Gearboy.exe<br>
+**Emulator Path (Example):** C:\Emulators\Gearboy\Gearboy.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2527,8 +2578,8 @@ You can download this emulator on the [Official Website](https://sameboy.github.
 .
 
 **Emulator Name:** Retroarch sameboy<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\sameboy_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\sameboy_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\sameboy_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2541,8 +2592,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Retroarch gambatte<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\gambatte_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\gambatte_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\gambatte_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2555,8 +2606,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Retroarch tgbdual<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\tgbdual_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\tgbdual_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\tgbdual_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2569,8 +2620,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Retroarch gearboy<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\gearboy_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\gearboy_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\gearboy_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2603,6 +2654,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo Game Boy Advance<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -2613,7 +2665,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Game Boy Advance"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -2635,7 +2687,7 @@ You can download this emulator on the [Official Website](https://mednafen.github
 .
 
 **Emulator Name:** Hades<br>
-**Emulator Path (Example):** c:\emulators\Hades\Hades.exe<br>
+**Emulator Path (Example):** C:\Emulators\Hades\Hades.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -2647,18 +2699,18 @@ You can download this emulator on the [Official Website](https://github.com/hade
 .
 
 **Emulator Name:** VisualBoy Advance M<br>
-**Emulator Path (Example):** c:\emulators\VisualBoy Advance M\visualboyadvance-m.exe<br>
+**Emulator Path (Example):** C:\Emulators\VisualBoy Advance M\visualboyadvance-m.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64 and Windows-arm64.
+This emulator is available for Windows-x64 and Windows-arm64.<br>
 You can download this emulator on the [Official Website](https://github.com/visualboyadvance-m/visualboyadvance-m).<br>
 
 .
 
 **Emulator Name:** Retroarch mgba<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\mgba_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mgba_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mgba_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2672,7 +2724,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\Nintendo Game Boy Advance" gba<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Nintendo Game Boy Advance" gba<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Nintendo Game Boy Advance;%SYSTEMFOLDER%" gba<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
@@ -2691,6 +2743,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo Game Boy Color<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -2701,7 +2754,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Game Boy Color"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -2723,7 +2776,7 @@ You can download this emulator on the [Official Website](https://mednafen.github
 .
 
 **Emulator Name:** JGenesis<br>
-**Emulator Path (Example):** c:\emulators\JGenesis\jgenesis-cli.exe<br>
+**Emulator Path (Example):** C:\Emulators\JGenesis\jgenesis-cli.exe<br>
 **Emulator Parameters (Example):** --file-path<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -2733,7 +2786,7 @@ You can download this emulator on the [Official Website](https://github.com/jsgr
 .
 
 **Emulator Name:** Gearboy<br>
-**Emulator Path (Example):** C:\emulators\Gearboy\Gearboy.exe<br>
+**Emulator Path (Example):** C:\Emulators\Gearboy\Gearboy.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2755,8 +2808,8 @@ You can download this emulator on the [Official Website](https://github.com/LIJI
 .
 
 **Emulator Name:** Retroarch sameboy<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\sameboy_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\sameboy_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\sameboy_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2769,8 +2822,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Retroarch gambatte<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\gambatte_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\gambatte_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\gambatte_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2783,8 +2836,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Retroarch tgbdual<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\tgbdual_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\tgbdual_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\tgbdual_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2797,8 +2850,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Retroarch gearboy<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\gearboy_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\gearboy_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\gearboy_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2831,6 +2884,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo GameCube<br>
 **Extension to Search in the System Folder:** rvz<br>
@@ -2841,7 +2895,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** Dolphin<br>
-**Emulator Path (Example):** c:\emulators\dolphin\Dolphin.exe<br>
+**Emulator Path (Example):** C:\Emulators\dolphin\Dolphin.exe<br>
 **Emulator Parameters:** <br>
 **Fullscreen Parameter:** <br>
 
@@ -2852,8 +2906,8 @@ You can download this emulator on the [Official Website](https://dolphin-emu.org
 .
 
 **Emulator Name:** Retroarch dolphin<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\dolphin_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\dolphin_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\dolphin_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2872,6 +2926,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo NES<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -2882,7 +2937,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Famicom"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -2914,7 +2969,7 @@ You can download this emulator on the [Official Website](https://mednafen.github
 .
 
 **Emulator Name:** JGenesis<br>
-**Emulator Path (Example):** c:\emulators\JGenesis\jgenesis-cli.exe<br>
+**Emulator Path (Example):** C:\Emulators\JGenesis\jgenesis-cli.exe<br>
 **Emulator Parameters (Example):** --file-path<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -2924,7 +2979,7 @@ You can download this emulator on the [Official Website](https://github.com/jsgr
 .
 
 **Emulator Name:** Mesen<br>
-**Emulator Path (Example):** c:\emulators\mesen\Mesen.exe<br>
+**Emulator Path (Example):** C:\Emulators\mesen\Mesen.exe<br>
 **Emulator Parameters (Example):** --fullscreen<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -2934,8 +2989,8 @@ You can download this emulator on the [Official Website](https://github.com/Sour
 .
 
 **Emulator Name:** Retroarch mesen<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\mesen_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mesen_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mesen_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2947,8 +3002,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Retroarch nestopia<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\nestopia_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\nestopia_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\nestopia_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2960,8 +3015,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Retroarch fceumm<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\fceumm_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\fceumm_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\fceumm_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -2975,7 +3030,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\Nintendo NES" nes<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Nintendo NES" nes<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Nintendo NES;%SYSTEMFOLDER%" nes<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
@@ -2994,6 +3049,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo Satellaview<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -3004,7 +3060,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Super Famicom"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -3021,6 +3077,7 @@ You can download this emulator on the [Official Website](https://ares-emu.net/do
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo SNES<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -3041,7 +3098,7 @@ You can download this emulator on the [Official Website](https://github.com/bsne
 .
 
 **Emulator Name:** Snes9x<br>
-**Emulator Path (Example):** c:\emulators\snes9x\snes9x-x64.exe<br>
+**Emulator Path (Example):** C:\Emulators\snes9x\snes9x-x64.exe<br>
 **Emulator Parameters (Example):** -fullscreen<br>
 **Fullscreen Parameter:** -fullscreen<br>
 
@@ -3051,7 +3108,7 @@ You can download this emulator on the [Official Website](https://github.com/snes
 .
 
 **Emulator Name:** JGenesis<br>
-**Emulator Path (Example):** c:\emulators\JGenesis\jgenesis-cli.exe<br>
+**Emulator Path (Example):** C:\Emulators\JGenesis\jgenesis-cli.exe<br>
 **Emulator Parameters (Example):** --file-path<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -3061,7 +3118,7 @@ You can download this emulator on the [Official Website](https://github.com/jsgr
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Super Famicom"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -3083,8 +3140,8 @@ You can download this emulator on the [Official Website](https://mednafen.github
 .
 
 **Emulator Name:** Retroarch snes9x<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\snes9x_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\snes9x_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\snes9x_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -3097,8 +3154,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Retroarch bsnes<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\bsnes_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\bsnes_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\bsnes_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -3112,7 +3169,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\Nintendo SNES" snes<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Nintendo SNES" snes<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Nintendo SNES;%SYSTEMFOLDER%" snes<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
@@ -3131,6 +3188,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder:** c:\Nintendo SNES MSU1<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -3141,7 +3199,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 .
 
 **Emulator Name:** Snes9x<br>
-**Emulator Path (Example):** c:\emulators\snes9x\snes9x-x64.exe<br>
+**Emulator Path (Example):** C:\Emulators\snes9x\snes9x-x64.exe<br>
 **Emulator Parameters (Example):** -fullscreen<br>
 **Fullscreen Parameter:** -fullscreen<br>
 
@@ -3151,7 +3209,7 @@ You can download this emulator on the [Official Website](https://github.com/snes
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Super Famicom"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -3162,8 +3220,8 @@ You can download this emulator on the [Official Website](https://ares-emu.net/do
 .
 
 **Emulator Name:** Retroarch snes9x<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\snes9x_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\snes9x_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\snes9x_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
@@ -3182,6 +3240,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo Switch<br>
 **Extension to Search in the System Folder:** nsp, xci, nca, nro, nso<br>
@@ -3192,7 +3251,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 .
 
 **Emulator Name:** Eden<br>
-**Emulator Path (Example):** c:\emulators\Eden\eden.exe<br>
+**Emulator Path (Example):** C:\Emulators\Eden\eden.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -3202,7 +3261,7 @@ You can download this emulator on the [Official Website](https://eden-emu.dev/do
 .
 
 **Emulator Name:** Citron<br>
-**Emulator Path (Example):** c:\emulators\Citron\citron.exe<br>
+**Emulator Path (Example):** C:\Emulators\Citron\citron.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -3211,7 +3270,7 @@ This emulator is available for Windows-x64.<br>
 .
 
 **Emulator Name:** Sudachi<br>
-**Emulator Path (Example):** c:\emulators\Sudachi\sudachi.exe<br>
+**Emulator Path (Example):** C:\Emulators\Sudachi\sudachi.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -3229,7 +3288,7 @@ This emulator is available for Windows-x64.<br>
 .
 
 **Emulator Name:** Ryubing<br>
-**Emulator Path (Example):** c:\emulators\Ryubing\Ryujinx.exe<br>
+**Emulator Path (Example):** C:\Emulators\Ryubing\Ryujinx.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -3238,16 +3297,16 @@ This emulator is available for Windows-x64.<br>
 .
 
 **Emulator Name:** Kenji-NX<br>
-**Emulator Path (Example):** c:\emulators\Kenji-Nx\Ryujinx.exe<br>
+**Emulator Path (Example):** C:\Emulators\Kenji-Nx\Ryujinx.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
 
 .
 
 **Emulator Name:** Ryujinx<br>
-**Emulator Path (Example):** c:\emulators\Ryujinx\Ryujinx.exe<br>
+**Emulator Path (Example):** C:\Emulators\Ryujinx\Ryujinx.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -3262,6 +3321,7 @@ This emulator is available for Windows-x64.<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo Virtual Boy<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -3277,20 +3337,20 @@ This emulator is available for Windows-x64.<br>
 **Fullscreen Parameter:** -video.fs 1<br>
 
 This emulator is available for Windows-x64.<br>
-Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
+Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).<br>
 
 .
 
 **Emulator Name:** Retroarch mednafen_vb_libretro<br>
 **Emulator Path (Example):** C:\Emulators\Retroarch\Retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\mednafen_vb_libretro.dll" -f<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mednafen_vb_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mednafen_vb_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_vb/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
 
 .
 
@@ -3314,6 +3374,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo Wii<br>
 **Extension to Search in the System Folder:** rvz, elf, iso, gcm, dol, tgc, wbfs, ciso, gcz, wad<br>
@@ -3324,7 +3385,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 .
 
 **Emulator Name:** Dolphin<br>
-**Emulator Path (Example):** c:\emulators\dolphin\Dolphin.exe<br>
+**Emulator Path (Example):** C:\Emulators\dolphin\Dolphin.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -3334,15 +3395,15 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 .
 
 **Emulator Name:** Retroarch dolphin<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\dolphin_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\dolphin_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\dolphin_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/dolphin/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
 
 ## Nintendo WiiU
 
@@ -3353,9 +3414,10 @@ Core may require BIOS files or system files to work.
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo WiiU<br>
-**Extension to Search in the System Folder:** wua<br>
+**Extension to Search in the System Folder:** wua, wux<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
 **Group Files by Folder:** false<br>
@@ -3363,11 +3425,11 @@ Core may require BIOS files or system files to work.
 .
 
 **Emulator Name:** Cemu<br>
-**Emulator Path (Example):** c:\emulators\cemu\cemu.exe<br>
+**Emulator Path (Example):** C:\Emulators\cemu\cemu.exe<br>
 **Emulator Parameters (Example):** -f -g<br>
 **Fullscreen Parameter:** -f<br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
 
 ## Nintendo WiiWare
 
@@ -3378,6 +3440,7 @@ This emulator is available for Windows-x64.
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo WiiWare<br>
 **Extension to Search in the System Folder:** wad<br>
@@ -3388,7 +3451,7 @@ This emulator is available for Windows-x64.
 .
 
 **Emulator Name:** Dolphin<br>
-**Emulator Path (Example):** c:\emulators\dolphin\Dolphin.exe<br>
+**Emulator Path (Example):** C:\Emulators\dolphin\Dolphin.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -3398,15 +3461,15 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 .
 
 **Emulator Name:** Retroarch dolphin<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\dolphin_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\dolphin_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\dolphin_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/dolphin/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
 
 ## Panasonic 3DO
 
@@ -3417,6 +3480,7 @@ Core may require BIOS files or system files to work.
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Panasonic 3DO<br>
 **Extension to Search in the System Folder:** chd, cue, iso, bin<br>
@@ -3449,15 +3513,15 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 .
 
 **Emulator Name:** Retroarch opera<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\opera_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\opera_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\opera_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/opera/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
 
 ## Philips CD-i
 
@@ -3468,6 +3532,7 @@ Core may require BIOS files or system files to work.
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Philips CD-i<br>
 **Extension to Search in the System Folder:** chd, iso, cue, bin<br>
@@ -3489,17 +3554,17 @@ Emulator may require BIOS or system files to work.
 .
 
 **Emulator Name:** Retroarch same_cdi<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\same_cdi_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\same_cdi_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\same_cdi_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/same_cdi/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
 
-## ScummVM / Scumm-VM /
+## ScummVM / Scumm-VM
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
@@ -3508,6 +3573,7 @@ Core may require BIOS files or system files to work.
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 .
 
@@ -3556,6 +3622,7 @@ Command line parameters can be found on [ScummVM Website](https://scumm-thedocs.
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega Dreamcast<br>
 **Extension to Search in the System Folder:** chd, gdi, cdi, cue, bin<br>
@@ -3566,17 +3633,17 @@ Command line parameters can be found on [ScummVM Website](https://scumm-thedocs.
 .
 
 **Emulator Name:** Flycast<br>
-**Emulator Path (Example):** c:\emulators\Flycast\flycast.exe<br>
+**Emulator Path (Example):** C:\Emulators\Flycast\flycast.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 
 .
 
 **Emulator Name:** Redream<br>
-**Emulator Path (Example):** c:\emulators\redream\redream.exe<br>
+**Emulator Path (Example):** C:\Emulators\redream\redream.exe<br>
 **Emulator Parameters:** <br>
 **Fullscreen Parameter:** <br>
 
@@ -3594,21 +3661,21 @@ This emulator is available for Windows-x64.<br>
 .
 
 **Emulator Name:** Retroarch flycast<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\flycast_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\flycast_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\flycast_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/flycast/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
 
 .
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\Sega Dreamcast" dc<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Sega Dreamcast" dc<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Sega Dreamcast;%SYSTEMFOLDER%" dc<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
@@ -3626,6 +3693,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega Game Gear<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -3636,30 +3704,33 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 .
 
 **Emulator Name:** MasterGear<br>
-**Emulator Path (Example):** c:\emulators\mastergear\MG.exe<br>
+**Emulator Path (Example):** C:\Emulators\mastergear\MG.exe<br>
 **Emulator Parameters:** <br>
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
-The list of commands available for this emulator can be found on [MasterGear Website](https://fms.komkon.org/MG/MG.html).
+The list of commands available for this emulator can be found on [MasterGear Website](https://fms.komkon.org/MG/MG.html).<br>
+You can download this emulator on the [Official Website](https://fms.komkon.org/MG/).<br>
 
 .
 
 **Emulator Name:** Kega Fusion<br>
-**Emulator Path (Example):** c:\emulators\Kega Fusion\Fusion.exe<br>
+**Emulator Path (Example):** C:\Emulators\Kega Fusion\Fusion.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://www.carpeludum.com/kega-fusion/).<br>
 
 .
 
 **Emulator Name:** JGenesis<br>
-**Emulator Path (Example):** c:\emulators\JGenesis\jgenesis-cli.exe<br>
+**Emulator Path (Example):** C:\Emulators\JGenesis\jgenesis-cli.exe<br>
 **Emulator Parameters (Example):** --file-path<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://github.com/jsgroth/jgenesis/releases).<br>
 
 .
 
@@ -3669,21 +3740,23 @@ This emulator is available for Windows-x64.<br>
 **Fullscreen Parameter:** -video.fs 1<br>
 
 This emulator is available for Windows-x64.<br>
-Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
+Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).<br>
+You can download this emulator on the [Official Website](https://mednafen.github.io/releases/).<br>
 
 .
 
 **Emulator Name:** Emulicious<br>
-**Emulator Path (Example):** c:\emulators\Emulicious\Emulicious.exe<br>
+**Emulator Path (Example):** C:\Emulators\Emulicious\Emulicious.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://emulicious.net/downloads/).<br>
 
 .
 
 **Emulator Name:** GearSystem<br>
-**Emulator Path (Example):** c:\emulators\GearSystem\Gearsystem.exe<br>
+**Emulator Path (Example):** C:\Emulators\GearSystem\Gearsystem.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -3692,12 +3765,13 @@ This emulator is available for Windows-x64 and Windows-arm64.<br>
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Game Gear"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
+The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/download).<br>
 
 .
 
@@ -3709,32 +3783,35 @@ The list of command-line arguments available for this emulator can be found on [
 This emulator is available for Windows-x64.<br>
 You may need a BIOS file to run this system on this emulator. Please check on the [BizHawk Website](https://tasvideos.org/Bizhawk).<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
+You can download this emulator on the [Official Website](https://tasvideos.org/Bizhawk).<br>
 
 .
 
 **Emulator Name:** Retroarch genesis_plus_gx<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\genesis_plus_gx_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\genesis_plus_gx_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\genesis_plus_gx_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/genesis_plus_gx/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\Sega Game Gear" gamegear<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Sega Game Gear" gamegear<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Sega Game Gear;%SYSTEMFOLDER%" gamegear<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
-You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.
+You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
 ## Sega Genesis / Mega Drive
 
@@ -3745,6 +3822,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega Genesis<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -3755,30 +3833,32 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 .
 
 **Emulator Name:** Kega Fusion<br>
-**Emulator Path (Example):** c:\emulators\Kega Fusion\Fusion.exe<br>
+**Emulator Path (Example):** C:\Emulators\Kega Fusion\Fusion.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://www.carpeludum.com/kega-fusion/).<br>
+
+.
+
+**Emulator Name:** JGenesis<br>
+**Emulator Path (Example):** C:\Emulators\JGenesis\jgenesis-cli.exe<br>
+**Emulator Parameters (Example):** --file-path<br>
+**Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64.<br>
 
 .
 
-**Emulator Name:** JGenesis<br>
-**Emulator Path (Example):** c:\emulators\JGenesis\jgenesis-cli.exe<br>
-**Emulator Parameters (Example):** --file-path<br>
-**Fullscreen Parameter:** --fullscreen<br>
-
-This emulator is available for Windows-x64.
-
-.
-
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Mega Drive"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
+The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/download).<br>
 
 .
 
@@ -3787,7 +3867,7 @@ The list of command-line arguments available for this emulator can be found on [
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
 
 .
 
@@ -3797,59 +3877,64 @@ This emulator is available for Windows-x64.
 **Fullscreen Parameter:** -video.fs 1<br>
 
 This emulator is available for Windows-x64.<br>
-Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
+Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).<br>
+You can download this emulator on the [Official Website](https://mednafen.github.io/releases/).<br>
 
 .
 
 **Emulator Name:** Retroarch picodrive<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\picodrive_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\picodrive_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\picodrive_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/picodrive/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
 **Emulator Name:** Retroarch genesis_plus_gx<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\genesis_plus_gx_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\genesis_plus_gx_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\genesis_plus_gx_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/genesis_plus_gx/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
 **Emulator Name:** Retroarch blastem<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\blastem_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\blastem_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\blastem_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/blastem/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\Sega Genesis" megadriv<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Sega Genesis" megadriv<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Sega Genesis;%SYSTEMFOLDER%" megadriv<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
-You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.
+You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
 ## Sega Genesis 32X / Mega Drive 32X
 
@@ -3860,6 +3945,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega Genesis 32X<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -3870,7 +3956,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 .
 
 **Emulator Name:** Kega Fusion<br>
-**Emulator Path (Example):** c:\emulators\Kega Fusion\Fusion.exe<br>
+**Emulator Path (Example):** C:\Emulators\Kega Fusion\Fusion.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -3879,47 +3965,49 @@ This emulator is available for Windows-x64.<br>
 .
 
 **Emulator Name:** JGenesis<br>
-**Emulator Path (Example):** c:\emulators\JGenesis\jgenesis-cli.exe<br>
+**Emulator Path (Example):** C:\Emulators\JGenesis\jgenesis-cli.exe<br>
 **Emulator Parameters (Example):** --file-path<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
 
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Mega 32X"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
+The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/download).<br>
 
 .
 
 **Emulator Name:** Retroarch picodrive<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\picodrive_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\picodrive_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\picodrive_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/picodrive/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
 
 .
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\Sega Genesis 32x" 32x<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Sega Genesis 32x" 32x<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Sega Genesis 32x;%SYSTEMFOLDER%" 32x<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
-You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.
+You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
 ## Sega Genesis CD / Mega Drive CD / Sega CD / Mega CD
 
@@ -3930,6 +4018,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega Genesis CD<br>
 **Extension to Search in the System Folder:** chd, cue, iso, bin<br>
@@ -3940,7 +4029,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 .
  
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Mega CD"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -3951,11 +4040,11 @@ It requires a BIOS file to work.
 .
 
 **Emulator Name:** JGenesis<br>
-**Emulator Path (Example):** c:\emulators\JGenesis\jgenesis-cli.exe<br>
+**Emulator Path (Example):** C:\Emulators\JGenesis\jgenesis-cli.exe<br>
 **Emulator Parameters (Example):** --file-path<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
 
 .
 
@@ -3966,7 +4055,7 @@ This emulator is available for Windows-x64.
 
 This emulator is available for Windows-x64.<br>
 If you use a CHD file 'Simple Launcher' will automatically mount the CHD file before launching the emulator. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
-It requires a BIOS file to work.
+It requires a BIOS file to work.<br>
 
 .
 
@@ -3977,46 +4066,50 @@ It requires a BIOS file to work.
 
 This emulator is available for Windows-x64.<br>
 If you use a CHD file 'Simple Launcher' will automatically mount the CHD file before launching the emulator. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
-It requires a BIOS file to work.
+It requires a BIOS file to work.<br>
+You can download this emulator on the [Official Website](https://www.retrodev.com/blastem/).<br>
 
 .
 
 **Emulator Name:** Retroarch picodrive<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\picodrive_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\picodrive_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\picodrive_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/picodrive/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
 **Emulator Name:** Retroarch genesis_plus_gx<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\genesis_plus_gx_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\genesis_plus_gx_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\genesis_plus_gx_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/genesis_plus_gx/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\Sega Genesis CD" megacd<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Sega Genesis CD" megacd<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Sega Genesis CD;%SYSTEMFOLDER%" megacd<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
-You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List CHDs. I am not affiliated with PleasureDome in any way.
+You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List CHDs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
 ## Sega Master System / Mark3
 
@@ -4027,6 +4120,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega Master System<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -4037,49 +4131,53 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 .
 
 **Emulator Name:** MasterGear<br>
-**Emulator Path (Example):** c:\emulators\mastergear\MG.exe<br>
+**Emulator Path (Example):** C:\Emulators\mastergear\MG.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
-The list of command-line arguments available for this emulator can be found on [MasterGear Website](https://fms.komkon.org/MG/MG.html).
+The list of command-line arguments available for this emulator can be found on [MasterGear Website](https://fms.komkon.org/MG/MG.html).<br>
+You can download this emulator on the [Official Website](https://fms.komkon.org/MG/).<br>
 
 .
 
 **Emulator Name:** Kega Fusion<br>
-**Emulator Path (Example):** c:\emulators\Kega Fusion\Fusion.exe<br>
+**Emulator Path (Example):** C:\Emulators\Kega Fusion\Fusion.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://www.carpeludum.com/kega-fusion/).<br>
 
 .
 
 **Emulator Name:** JGenesis<br>
-**Emulator Path (Example):** c:\emulators\JGenesis\jgenesis-cli.exe<br>
+**Emulator Path (Example):** C:\Emulators\JGenesis\jgenesis-cli.exe<br>
 **Emulator Parameters (Example):** --file-path<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://github.com/jsgroth/jgenesis/releases).<br>
 
 .
 
 **Emulator Name:** GearSystem<br>
-**Emulator Path (Example):** c:\emulators\GearSystem\Gearsystem.exe<br>
+**Emulator Path (Example):** C:\Emulators\GearSystem\Gearsystem.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64 and Windows-arm64.
+This emulator is available for Windows-x64 and Windows-arm64.<br>
 
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Master System"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).
+The list of command-line arguments available for this emulator can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/download).<br>
 
 .
 
@@ -4091,6 +4189,7 @@ The list of command-line arguments available for this emulator can be found on [
 This emulator is available for Windows-x64.<br>
 You may need a BIOS file to run this system on this emulator. Please check on the [BizHawk Website](https://tasvideos.org/Bizhawk).<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
+You can download this emulator on the [Official Website](https://tasvideos.org/Bizhawk).<br>
 
 .
 
@@ -4100,33 +4199,36 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 **Fullscreen Parameter:** -video.fs 1<br>
 
 This emulator is available for Windows-x64.<br>
-Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
+Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).<br>
+You can download this emulator on the [Official Website](https://mednafen.github.io/releases/).<br>
 
 .
 
 **Emulator Name:** Retroarch genesis_plus_gx<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\genesis_plus_gx_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\genesis_plus_gx_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\genesis_plus_gx_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/genesis_plus_gx/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\Sega Master System" sms<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Sega Master System" sms<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Sega Master System;%SYSTEMFOLDER%" sms<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
-You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.
+You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
 ## Sega Naomi
 
@@ -4137,6 +4239,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** C:\Sega Naomi<br>
 **Extension to Search in the System Folder:** chd, iso, zip<br>
@@ -4151,7 +4254,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://github.com/flyinghead/flycast).<br>
 
 ## Sega Naomi 2
 
@@ -4162,6 +4266,7 @@ This emulator is available for Windows-x64.
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** C:\Sega Naomi2<br>
 **Extension to Search in the System Folder:** chd, iso, zip<br>
@@ -4176,7 +4281,8 @@ This emulator is available for Windows-x64.
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://github.com/flyinghead/flycast).<br>
 
 ## Sega Model 3
 
@@ -4187,9 +4293,10 @@ This emulator is available for Windows-x64.
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega Model 3<br>
-**Extension to Search in the System Folder:** bat<br>
+**Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
 **Group Files by Folder:** false<br>
@@ -4197,12 +4304,11 @@ This emulator is available for Windows-x64.
 .
 
 **Emulator Name:** Supermodel<br>
-**Emulator Path (Example):** <br>
-**Emulator Parameters (Example):** <br>
-**Fullscreen Parameter:** <br>
+**Emulator Path (Example):** C:\Emulators\Supermodel\Supermodel.exe<br>
+**Emulator Parameters (Example):** -fullscreen -show-fps<br>
+**Fullscreen Parameter:** -fullscreen<br>
 
 This emulator is available for Windows-x64.<br>
-You can find a tool in the 'Simple Launcher' tools menu that can generate BAT files for you.
 
 ## Sega Saturn
 
@@ -4213,6 +4319,7 @@ You can find a tool in the 'Simple Launcher' tools menu that can generate BAT fi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega Saturn<br>
 **Extension to Search in the System Folder:** chd, cue, iso, ccd, mds, bin<br>
@@ -4235,12 +4342,12 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 .
 
 **Emulator Name:** Ymir<br>
-**Emulator Path (Example):** c:\emulators\Ymir\ymir-sdl3.exe<br>
+**Emulator Path (Example):** C:\Emulators\Ymir\ymir-sdl3.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-This program requires a BIOS file to work.
+This program requires a BIOS file to work.<br>
 
 .
 
@@ -4251,7 +4358,8 @@ This program requires a BIOS file to work.
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
-Emulator documentation can be found on [Emulation General Wiki](https://emulation.gametechwiki.com/index.php/SSF).
+Emulator documentation can be found on [Emulation General Wiki](https://emulation.gametechwiki.com/index.php/SSF).<br>
+You can download this emulator on the [Official Website](https://segaretro.org/SSF).<br>
 
 .
 
@@ -4260,7 +4368,7 @@ Emulator documentation can be found on [Emulation General Wiki](https://emulatio
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
 
 .
 
@@ -4269,7 +4377,7 @@ This emulator is available for Windows-x64.
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
 
 .
 
@@ -4278,7 +4386,7 @@ This emulator is available for Windows-x64.
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
 
 .
 
@@ -4287,66 +4395,70 @@ This emulator is available for Windows-x64.
 **Emulator Parameters (Example):** -f -a -i<br>
 **Fullscreen Parameter:** -f<br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
 If you use a CHD file 'Simple Launcher' will automatically mount the CHD file before launching the emulator. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
 
 .
 
 **Emulator Name:** Retroarch mednafen_saturn<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\mednafen_saturn_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mednafen_saturn_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mednafen_saturn_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_saturn/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
 **Emulator Name:** Retroarch kronos<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\kronos_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\kronos_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\kronos_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/kronos/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
 **Emulator Name:** Retroarch yabasanshiro<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\yabasanshiro_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\yabasanshiro_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\yabasanshiro_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/yabasanshiro/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
 **Emulator Name:** Retroarch yabause<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\yabause_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\yabause_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\yabause_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/yabause/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
 .
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\Sega Saturn" saturn -cdrom<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Sega Saturn" saturn -cdrom<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Sega Saturn;%SYSTEMFOLDER%" saturn -cdrom<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Sega Saturn;%SYSTEMFOLDER%" saturnjp -cdrom<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Sega Saturn;%SYSTEMFOLDER%" saturnus -cdrom<br>
@@ -4361,7 +4473,8 @@ saturneu: Sega Saturn (Europe, BIOS 2.xx)<br>
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
-You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List CHDs. I am not affiliated with PleasureDome in any way.
+You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List CHDs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
 ## Sega SC-3000
 
@@ -4372,6 +4485,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega SC-3000<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -4393,7 +4507,7 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 .
 
 **Emulator Name:** MasterGear<br>
-**Emulator Path (Example):** c:\emulators\MasterGear\MG.exe<br>
+**Emulator Path (Example):** C:\Emulators\MasterGear\MG.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -4403,16 +4517,16 @@ The list of command-line arguments available for this emulator can be found on [
 .
 
 **Emulator Name:** Kega Fusion<br>
-**Emulator Path (Example):** c:\emulators\Kega Fusion\Fusion.exe<br>
+**Emulator Path (Example):** C:\Emulators\Kega Fusion\Fusion.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
 
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "SC-3000"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -4423,7 +4537,7 @@ The list of command-line arguments available for this emulator can be found on [
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\Sega SC-3000" sc3000<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Sega SC-3000" sc3000<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Sega SC-3000;%SYSTEMFOLDER%" sc3000<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
@@ -4441,6 +4555,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega SG-1000<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -4462,7 +4577,7 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 .
 
 **Emulator Name:** MasterGear<br>
-**Emulator Path (Example):** c:\emulators\MasterGear\MG.exe<br>
+**Emulator Path (Example):** C:\Emulators\MasterGear\MG.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -4472,7 +4587,7 @@ The list of command-line arguments available for this emulator can be found on [
 .
 
 **Emulator Name:** Kega Fusion<br>
-**Emulator Path (Example):** c:\emulators\Kega Fusion\Fusion.exe<br>
+**Emulator Path (Example):** C:\Emulators\Kega Fusion\Fusion.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -4481,16 +4596,16 @@ This emulator is available for Windows-x64.<br>
 .
 
 **Emulator Name:** GearSystem<br>
-**Emulator Path (Example):** c:\emulators\GearSystem\Gearsystem.exe<br>
+**Emulator Path (Example):** C:\Emulators\GearSystem\Gearsystem.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64 and Windows-arm64.
+This emulator is available for Windows-x64 and Windows-arm64.<br>
 
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "SG-1000"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -4501,7 +4616,7 @@ The list of command-line arguments available for this emulator can be found on [
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\Sega SG-1000" sg1000<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Sega SG-1000" sg1000<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Sega SG-1000;%SYSTEMFOLDER%" sg1000<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
@@ -4519,6 +4634,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sharp x68000<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -4529,15 +4645,15 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 .
 
 **Emulator Name:** Retroarch px68k<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\px68k_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\px68k_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\px68k_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [libretro Website](https://docs.libretro.com/library/px68k/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
 
 .
 
@@ -4561,6 +4677,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sinclair ZX Spectrum<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -4571,16 +4688,16 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 .
 
 **Emulator Name:** Speccy<br>
-**Emulator Path (Example):** c:\emulators\Speccy\Speccy.exe<br>
+**Emulator Path (Example):** C:\Emulators\Speccy\Speccy.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:**
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
 
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "ZX Spectrum"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -4590,15 +4707,15 @@ The list of command-line arguments available for this emulator can be found on [
 .
 
 **Emulator Name:** Retroarch fuse<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\fuse_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\fuse_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\fuse_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/fuse/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
 
 .
 
@@ -4622,6 +4739,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\SNK Neo Geo<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -4638,14 +4756,14 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
-**Attention**
-To use this emulator you need the use a MAME compatible set of ROMs, with the right filenames.<br>
+**Attention**<br>
+To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
 You can find an updated set of MAME ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. I am not affiliated with PleasureDome in any way.
 
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** c:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Neo Geo AES"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -4672,8 +4790,8 @@ You need to use a ROM set compatible with Raine. You can find an updated set of 
 
 This emulator is available for Windows-x64.<br>
 Core documentation can be found on [docs.libretro.com](https://docs.libretro.com/library/geolith/).<br>
-Core require BIOS files (aes.zip and neogeo.zip) to work.<br>
-This core can not run MAME ROM sets. It uses ROM files with the extension .NEO. You can find more info about that on the [wiki.terraonion.com](https://wiki.terraonion.com/index.php/Neobuilder_Guide).
+Core requires BIOS files (aes.zip and neogeo.zip) to work.<br>
+This core cannot run MAME ROM sets. It uses ROM files with the extension .NEO.<br>
 
 ## SNK Neo Geo CD / NeoGeo CD
 
@@ -4684,6 +4802,7 @@ This core can not run MAME ROM sets. It uses ROM files with the extension .NEO. 
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\SNK Neo Geo CD<br>
 **Extension to Search in the System Folder:** chd, cue<br>
@@ -4733,21 +4852,21 @@ If you use a CHD file 'Simple Launcher' will automatically mount the CHD file be
 .
 
 **Emulator Name:** Retroarch neocd<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\neocd_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\neocd_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\neocd_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [NeoCD Repository](https://github.com/libretro/neocd_libretro).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
 
 .
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\SNK Neo Geo CD" neocd<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\SNK Neo Geo CD" neocd<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\SNK Neo Geo CD;%SYSTEMFOLDER%" neocd<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
@@ -4765,6 +4884,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\SNK Neo Geo Pocket<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -4785,7 +4905,7 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Neo Geo Pocket"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -4796,34 +4916,34 @@ This emulator requires a BIOS file to work.
 .
 
 **Emulator Name:** Retroarch mednafen_ngp<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\mednafen_ngp_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mednafen_ngp_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mednafen_ngp_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_neopop/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
 
 .
 
 **Emulator Name:** Retroarch race<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\race_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\race_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\race_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/race/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
 
 .
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\SNK Neo Geo Pocket" ngp<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\SNK Neo Geo Pocket" ngp<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\SNK Neo Geo Pocket;%SYSTEMFOLDER%" ngp<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
@@ -4841,6 +4961,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\SNK Neo Geo Pocket Color<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -4851,7 +4972,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 .
 
 **Emulator Name:** Mednafen<br>
-**Emulator Path (Example):** c:\emulators\mednafen\mednafen.exe<br>
+**Emulator Path (Example):** C:\Emulators\mednafen\mednafen.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
@@ -4861,7 +4982,7 @@ Emulator documentation can be found on [Mednafen Website](https://mednafen.githu
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Neo Geo Pocket Color"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -4872,34 +4993,34 @@ This emulator requires a BIOS file to work.
 .
 
 **Emulator Name:** Retroarch mednafen_ngp<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\mednafen_ngp_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mednafen_ngp_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mednafen_ngp_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_neopop/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
 
 .
 
 **Emulator Name:** Retroarch race<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\race_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\race_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\race_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/race/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
 
 .
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\SNK Neo Geo Pocket Color" ngpc<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\SNK Neo Geo Pocket Color" ngpc<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\SNK Neo Geo Pocket Color;%SYSTEMFOLDER%" ngpc<br>
 **Fullscreen Parameter:** -window (will load in windowed mode)<br>
 
@@ -4917,6 +5038,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sony PlayStation 1<br>
 **Extension to Search in the System Folder:** chd, cue, bin, img, mds, mdf, pbp<br>
@@ -4927,14 +5049,16 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 .
 
 **Emulator Name:** DuckStation<br>
-**Emulator Path (Example):** C:\emulators\duckstation\duckstation-qt-x64-ReleaseLTCG.exe<br>
+**Emulator Path (Example):** C:\Emulators\duckstation\duckstation-qt-x64-ReleaseLTCG.exe<br>
+**Emulator Path (Example):** C:\Emulators\duckstation\duckstation-nogui-x64-ReleaseLTCG.exe<br>
 **Emulator Parameters (Example):** -fullscreen<br>
 **Fullscreen Parameter:** -fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Emulator documentation can be found on [DuckStation Repository](https://github.com/stenzek/duckstation).<br>
-Emulator may need BIOS or system files to work.
+Emulator may need BIOS or system files to work.<br>
+You can download this emulator on the [Official Website](https://github.com/stenzek/duckstation).
 
 .
 
@@ -4945,8 +5069,9 @@ Emulator may need BIOS or system files to work.
 
 This emulator is available for Windows-x64.<br>
 If you use a CHD file 'Simple Launcher' will automatically mount the CHD file before launching the emulator. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
-May require a BIOS files to work.<br>
-Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).
+May require BIOS files to work.<br>
+Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).<br>
+You can download this emulator on the [Official Website](https://mednafen.github.io/releases/).
 
 .
 
@@ -4962,13 +5087,14 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 .
 
 **Emulator Name:** Ares<br>
-**Emulator Path (Example):** C:\emulators\ares\ares-v146\ares.exe<br>
+**Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "PlayStation"<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
-This emulator requires a BIOS file to work.
+This emulator requires a BIOS file to work.<br>
+You can download this emulator on the [Official Website](https://ares-emu.net/download).
 
 .
 
@@ -4979,7 +5105,8 @@ This emulator requires a BIOS file to work.
 
 This emulator is available for Windows-x64.<br>
 If you use a CHD file 'Simple Launcher' will automatically mount the CHD file before launching the emulator. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
-This emulator may requires a BIOS file to work.
+This emulator may require a BIOS file to work.<br>
+You can download this emulator on the [GitHub Repository](https://github.com/grumpycoders/pcsx-redux).
 
 .
 
@@ -4989,39 +5116,56 @@ This emulator may requires a BIOS file to work.
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
-This emulator may requires a BIOS file to work.
+This emulator may require a BIOS file to work.<br>
+You can download this emulator on the [Official Website](https://www.epsxe.com/download.php).
 
 .
 
 **Emulator Name:** Retroarch mednafen_psx<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\mednafen_psx_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mednafen_psx_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mednafen_psx_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/beetle_psx/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).
 
 .
 
 **Emulator Name:** Retroarch swanstation<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\swanstation_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\swanstation_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\swanstation_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [GitHub](https://github.com/libretro/swanstation).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).
+
+.
+
+**Emulator Name:** Retroarch pcsx_rearmed<br>
+**Emulator Path (Example):** C:\Emulators\Retroarch\Retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\Retroarch\cores\pcsx_rearmed_libretro.dll" -f<br>
+**Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\pcsx_rearmed_libretro.dll" -f<br>
+**Fullscreen Parameter:** -f<br>
+
+This emulator is available for Windows-x64.<br>
+It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
+Core documentation can be found on [libretro.com](https://docs.libretro.com/library/pcsx_rearmed/).<br>
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).
 
 .
 
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
-**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;c:\ROMs\Sony PlayStation 1" psu -cdrom<br>
+**Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Sony PlayStation 1" psu -cdrom<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Sony PlayStation 1;%SYSTEMFOLDER%" psu -cdrom<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Sony PlayStation 1;%SYSTEMFOLDER%" psj -cdrom<br>
 **Emulator Parameters (Example using relative paths):** -rompath "%EMULATORFOLDER%\roms;%EMULATORFOLDER%\bios;%BASEFOLDER%\roms\Sony PlayStation 1;%SYSTEMFOLDER%" pse -cdrom<br>
@@ -5036,7 +5180,8 @@ psa – Sony PlayStation (Asia-Pacific)<br>
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
-You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List CHDs. I am not affiliated with PleasureDome in any way.
+You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List CHDs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).
 
 ## Sony PlayStation 2 / PSX2 / PSX 2
 
@@ -5047,6 +5192,7 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sony PlayStation 2<br>
 **Extension to Search in the System Folder:** chd, bin, iso, mdf, cso, zso, gz<br>
@@ -5057,14 +5203,15 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 .
 
 **Emulator Name:** PCSX2<br>
-**Emulator Path (Example):** c:\emulators\pcsx2\pcsx2-qt.exe<br>
+**Emulator Path (Example):** C:\Emulators\pcsx2\pcsx2-qt.exe<br>
 **Emulator Parameters (Example):** -fullscreen<br>
 **Fullscreen Parameter:** -fullscreen<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Documentation can be found on [PCSX2 Website](https://pcsx2.net/docs/).<br>
-This emulator may require BIOS or system files to work.
+This emulator may require BIOS or system files to work.<br>
+You can download this emulator on the [Official Website](https://pcsx2.net/downloads).
 
 .
 
@@ -5074,20 +5221,22 @@ This emulator may require BIOS or system files to work.
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
-This emulator may require a BIOS file to work.
+This emulator may require a BIOS file to work.<br>
+You can download this emulator on the [Official Website](https://purei.org/downloads.php).
 
 .
 
 **Emulator Name:** Retroarch pcsx2<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example using absolute paths):** -L "c:\emulators\retroarch\cores\pcsx2_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\pcsx2_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\pcsx2_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/pcsx2/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).
 
 ## Sony PlayStation 3 / PSX 3 / PSX3
 
@@ -5097,7 +5246,8 @@ Core may require BIOS files or system files to work.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br><br>
+**%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 .
 
@@ -5162,7 +5312,8 @@ Use the tool available in the 'Simple Launcher' Tools menu to generate BAT files
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-'Simple Launcher' will mount the ZIP file into a virtual drive, then load the game using a custom logic. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br><br>
+'Simple Launcher' will mount the ZIP file into a virtual drive, then load the game using a custom logic. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
+You can download this emulator on the [Official Website](https://rpcs3.net/download).
 
 ## Sony PlayStation 4 / PSX4 / PSX 4
 
@@ -5173,6 +5324,7 @@ Use the tool available in the 'Simple Launcher' Tools menu to generate BAT files
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sony PlayStation 4<br>
 **Extension to Search in the System Folder:** bin, elf, oelf<br>
@@ -5183,11 +5335,12 @@ Use the tool available in the 'Simple Launcher' Tools menu to generate BAT files
 .
 
 **Emulator Name:** shadPS4<br>
-**Emulator Path (Example):** c:\emulators\shadPS4\shadPS4.exe<br>
+**Emulator Path (Example):** C:\Emulators\shadPS4\shadPS4.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [GitHub Repository](https://github.com/shadps4-emu/shadPS4).
 
 ## Sony PlayStation Vita
 
@@ -5198,6 +5351,7 @@ This emulator is available for Windows-x64.
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sony PlayStation Vita<br>
 **Extension to Search in the System Folder:** iso<br>
@@ -5208,11 +5362,12 @@ This emulator is available for Windows-x64.
 .
 
 **Emulator Name:** Vita3K<br>
-**Emulator Path (Example):** c:\emulators\Vita3K\Vita3K.exe<br>
+**Emulator Path (Example):** C:\Emulators\Vita3K\Vita3K.exe<br>
 **Emulator Parameters (Example):** <br>
 **Fullscreen Parameter:** <br>
 
-This emulator is available for Windows-x64.
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://github.com/Vita3K/Vita3K).
 
 ## Sony PSP / PlayStation Portable
 
@@ -5223,6 +5378,7 @@ This emulator is available for Windows-x64.
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sony PSP<br>
 **Extension to Search in the System Folder:** cso, chd, iso, pbp, elf, prx<br>
@@ -5233,7 +5389,7 @@ This emulator is available for Windows-x64.
 .
 
 **Emulator Name:** PPSSPP<br>
-**Emulator Path (Example):** c:\emulators\ppsspp\PPSSPPWindows64.exe<br>
+**Emulator Path (Example):** C:\Emulators\ppsspp\PPSSPPWindows64.exe<br>
 **Emulator Parameters (Example):** --fullscreen<br>
 **Fullscreen Parameter:** --fullscreen<br>
 
@@ -5243,14 +5399,15 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 .
 
 **Emulator Name:** Retroarch ppsspp<br>
-**Emulator Path (Example):** c:\emulators\retroarch\retroarch.exe<br>
-**Emulator Parameters (Example):** -L "c:\emulators\retroarch\cores\ppsspp_libretro.dll" -f<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example):** -L "C:\Emulators\retroarch\cores\ppsspp_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/ppsspp/).<br>
-Core may require BIOS files or system files to work.
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).
 
 ## Super ACan / Super-ACan / Super A'Can / Super-A'Can
 
@@ -5261,6 +5418,7 @@ Core may require BIOS files or system files to work.
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Super ACan<br>
 **Extension to Search in the System Folder:** zip<br>
@@ -5278,7 +5436,8 @@ Core may require BIOS files or system files to work.
 This emulator is available for Windows-x64 and Windows-arm64.<br>
 **Attention**<br>
 To use this emulator you need to use a MAME compatible set of ROMs, with the right filenames.<br>
-You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.
+You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.<br>
+You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).
 
 ## Zeebo
 
@@ -5289,12 +5448,13 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
 **%ROM%** - Represents the ROM path<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** C:\Zeebo<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
-**Group Files by Folder:** false
+**Group Files by Folder:** false<br>
 
 .
 
@@ -5304,3 +5464,4 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://tuxality.net/projects/infuse_zeebo_emulator).<br>
