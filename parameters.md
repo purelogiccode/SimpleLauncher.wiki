@@ -8,7 +8,8 @@
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Amstrad CPC<br>
@@ -65,7 +66,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Amstrad CPC GX4000<br>
@@ -96,7 +98,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** C:\Emulators\mame\roms<br>
@@ -152,7 +155,8 @@ You can download this emulator on the [Official Website](https://raine.1emulatio
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Atari 2600<br>
@@ -220,7 +224,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Atari 5200<br>
@@ -275,7 +280,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Atari 7800<br>
@@ -300,6 +306,17 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 
 .
 
+**Emulator Name:** ProSystem<br>
+**Emulator Path (Example):** C:\Emulators\ProSystem\ProSystem.exe<br>
+**Emulator Parameters (Example using absolute paths):** <br>
+**Emulator Parameters (Example using relative paths):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [GitHub Repository](https://github.com/gstanton/ProSystem1_3).<br>
+
+.
+
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
 **Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Atari 7800" a7800<br>
@@ -320,7 +337,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Atari 8-Bits<br>
@@ -375,7 +393,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Atari Jaguar<br>
@@ -416,7 +435,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Atari Jaguar CD<br>
@@ -443,7 +463,8 @@ You can download this emulator on the [Official Website](https://richwhitehouse.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Atari Lynx<br>
@@ -512,13 +533,14 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Atari ST<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** true or false (depending on the emulator you are using)<br>
-**Extension to Launch After Extraction:** msa, st, stx, dim, ipf<br>
+**Extension to Launch After Extraction:** msa, st, stx, dim, ipf, IMG, RAW, VHD, HDV, PRG, TOS, TTP, APP, ROM<br>
 **Group Files by Folder:** false<br>
 
 .
@@ -533,6 +555,17 @@ This emulator is available for Windows-x64.<br>
 You can find a list of command-line args on the [Hatari Website](https://www.hatari-emu.org/doc/manual.html#Command_line_options_and_arguments).<br>
 Emulator may require BIOS or system files to work.<br>
 You can download this emulator on the [Official Website](https://www.hatari-emu.org/download.html).<br>
+
+.
+
+**Emulator Name:** Steem SSE<br>
+**Emulator Path (Example):** C:\Emulators\Steem SSE\Steem64D3D.exe<br>
+**Emulator Parameters:** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+Emulator require BIOS to work.<br>
+You can download this emulator on the [SourceForge Repository](https://sourceforge.net/projects/steemsse/).<br>
 
 .
 
@@ -570,7 +603,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** C:\Atomiswave<br>
@@ -597,7 +631,8 @@ You can download this emulator on the [Official Website](https://github.com/flyi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Bandai WonderSwan<br>
@@ -677,7 +712,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Bandai WonderSwan Color<br>
@@ -757,7 +793,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Casio PV-1000<br>
@@ -788,7 +825,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Colecovision<br>
@@ -848,6 +886,51 @@ To use this emulator you need to use a MAME compatible set of ROMs, with the rig
 You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.github.io/pleasuredome/index.html) website. Look for MAME Software List ROMs. I am not affiliated with PleasureDome in any way.<br>
 You can download this emulator on the [Official Website](https://www.mamedev.org/release.html).<br>
 
+## Commander Genius
+
+**Double-check file and folder paths when entering them in Simple Launcher.**<br>
+
+**If you want to use relative paths, use the following placeholders:**<br>
+**%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
+**%SYSTEMFOLDER%** - Represents the System path<br>
+**%EMULATORFOLDER%** - Represents the Emulator path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
+**%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
+
+**System Folder (Example):** C:\Commander Genius<br>
+**Extension to Search in the System Folder:** zip<br>
+**Extract File Before Launch?** false<br>
+**Extension to Launch After Extraction:** <br>
+**Group Files by Folder:** false<br>
+
+.
+
+**Emulator Name:** Commander Genius<br>
+**Emulator Path (Example):** C:\Commander Genius\CGenius.exe<br>
+**Emulator Parameters (Example):** dir="games/%NAME%"<br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+Emulator documentation can be found on [GitLab Repository](https://gitlab.com/Dringgstein/Commander-Genius).<br>
+You can download this emulator on the [Official Website](https://clonekeenplus.sourceforge.io/download.php).<br>
+
+.
+
+How to Set up Commander Genius<br>
+
+Commander Genius stores its data (config, saves, game files) in `Documents\Commander Genius\`. Games belong in the `games\` subfolder. Simple Launcher will automatically extract compressed game archives to this official location and launch them.<br>
+
+1. Install Commander Genius and extract it to a folder like `C:\Commander Genius`.<br>
+2. Compress each game folder (e.g., `keen4\`, `keen5\`) into a `.zip` file. The game folder must contain the original Commander Keen data files (`.CK1` to `.CK6` extensions).<br>
+3. Place the `.zip` files in your System Folder. The filename (without `.zip`) becomes the game folder name.<br>
+4. Use the settings above in Simple Launcher. When you select a game, Simple Launcher will automatically:
+   - Extract the `.zip` to `Documents\Commander Genius\games\<zipfilename>\`<br>
+   - Detect the game data folder inside the archive (even if nested)<br>
+   - Launch CGenius with the correct `dir=` parameter and the official CG data path as working directory<br>
+   - Clean up the extracted files after the game exits<br>
+If you have issues, ensure the game data files inside the `.zip` use `.CK1`-`.CK6` extensions, and the archive contains a valid Commander Keen game folder.<br>
+
 ## Commodore 64
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
@@ -856,7 +939,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Commodore 64<br>
@@ -926,7 +1010,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Commodore 128<br>
@@ -985,7 +1070,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Commodore Amiga<br>
@@ -1034,6 +1120,20 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 
 .
 
+**Emulator Name:** Retroarch puae2021<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\puae2021_libretro.dll" -f<br>
+**Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\puae2021_libretro.dll" -f<br>
+**Fullscreen Parameter:** -f<br>
+
+This emulator is available for Windows-x64.<br>
+It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
+Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/puae/) or [GitHub Repository](https://github.com/libretro/libretro-uae).<br>
+Core requires BIOS files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
+
+.
+
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
 **Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Commodore Amiga" a1200n<br>
@@ -1072,7 +1172,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Commodore Amiga CD32<br>
@@ -1097,6 +1198,20 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 
 .
 
+**Emulator Name:** Retroarch puae2021<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\puae2021_libretro.dll" -f<br>
+**Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\puae2021_libretro.dll" -f<br>
+**Fullscreen Parameter:** -f<br>
+
+This emulator is available for Windows-x64.<br>
+It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
+Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/puae/) or [GitHub Repository](https://github.com/libretro/libretro-uae).<br>
+Core requires BIOS files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
+
+.
+
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
 **Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Commodore Amiga CD32" cd32<br>
@@ -1117,7 +1232,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** C:\FM Towns<br>
@@ -1146,7 +1262,8 @@ You can download this emulator on the [Official Website](https://github.com/capt
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\LaserDisk<br>
@@ -1185,7 +1302,8 @@ You can download this emulator on the [Official Website](https://github.com/Dirt
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Magnavox Odyssey 2<br>
@@ -1226,7 +1344,8 @@ You can download this emulator on the [Official Website](https://o2em.sourceforg
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Mattel Aquarius<br>
@@ -1257,7 +1376,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Mattel Intellivision<br>
@@ -1302,14 +1422,27 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Microsoft DOS<br>
 **Extension to Search in the System Folder:** zip, 7z, rar<br>
 **Extract File Before Launch?** true<br>
-**Extension to Launch After Extraction:** bat<br>
+**Extension to Launch After Extraction:** bat, conf, exe, com<br>
 **Group Files by Folder:** false<br>
+
+.
+
+**When launching a compressed DOS game, Simple Launcher searches the extracted folder for game files in priority order:**<br>
+
+**1.** `.conf` - A DOSBox configuration file. If found, it is used directly (launched with `-conf`).<br>
+**2.** `.bat` - A batch file.<br>
+**3.** `.exe` - An executable.<br>
+**4.** `.com` - A command file.<br>
+
+**If no `.conf` file is found, a temporary `.conf` is automatically generated that mounts the extracted folder as a virtual C: drive and runs the detected game file.**<br>
+**You can also place uncompressed DOS game folders directly in the system folder (e.g., `C:\Microsoft DOS\Doom\`).** Include DOS executable extensions (e.g., `conf, bat, exe, com`) in `Extension to Search`, and set `Group Files by Folder` to `true`.<br>
 
 .
 
@@ -1333,6 +1466,16 @@ You can download this emulator on the [Official Website](https://www.dosbox-stag
 
 .
 
+**Emulator Name:** DOSBox-X<br>
+**Emulator Path (Example):** C:\Emulators\DOSBox-X\dosbox-x.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64 and Windows-arm64.<br>
+You can download this emulator on the [Official Website](https://dosbox-x.com/).<br>
+
+.
+
 **Emulator Name:** Retroarch dosbox_pure<br>
 **Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\dosbox_pure_libretro.dll" -f<br>
@@ -1343,16 +1486,6 @@ This emulator is available for Windows-x64.<br>
 It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/dosbox_pure/).<br>
 You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
-
-.
-
-**Emulator Name:** DOSBox-X<br>
-**Emulator Path (Example):** C:\Emulators\DOSBox-X\dosbox-x.exe<br>
-**Emulator Parameters (Example):** <br>
-**Fullscreen Parameter:** <br>
-
-This emulator is available for Windows-x64 and Windows-arm64.<br>
-You can download this emulator on the [Official Website](https://dosbox-x.com/).<br>
 
 .
 
@@ -1375,7 +1508,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Microsoft MSX<br>
@@ -1471,7 +1605,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** C:\Microsoft MSX2<br>
@@ -1566,7 +1701,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** C:\Windows Games<br>
@@ -1593,7 +1729,8 @@ If you prefer to use BAT files, use the tool available in the 'Simple Launcher' 
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 .
@@ -1680,7 +1817,8 @@ You can download this emulator on the [Official Website](https://cxbx-reloaded.c
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 .
@@ -1728,7 +1866,8 @@ You can download this emulator on the [Official Website](https://github.com/xeni
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 .
@@ -1777,7 +1916,8 @@ You can download this emulator on the [Official Website](https://github.com/xeni
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\NEC PC Engine<br>
@@ -1858,7 +1998,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\NEC PC Engine CD<br>
@@ -1963,7 +2104,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\NEC PC-FX<br>
@@ -2033,7 +2175,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\NEC SuperGrafx<br>
@@ -2087,7 +2230,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo 3DS<br>
@@ -2172,7 +2316,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo 64<br>
@@ -2290,7 +2435,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo 64DD<br>
@@ -2345,7 +2491,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo DS<br>
@@ -2421,7 +2568,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo Family Computer Disk System<br>
@@ -2513,13 +2661,14 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo Game Boy<br>
 **Extension to Search in the System Folder:** zip<br>
-**Extract File Before Launch?** false<br>
-**Extension to Launch After Extraction:** <br>
+**Extract File Before Launch?** false or true (depends on the emulator you are using)<br>
+**Extension to Launch After Extraction:** gb, sgb, gbc, gba<br>
 **Group Files by Folder:** false<br>
 
 .
@@ -2633,6 +2782,17 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 
 .
 
+**Emulator Name:** TGB-Dual-L<br>
+**Emulator Path (Example):** C:\Emulators\TGB-Dual-L\TGB_Dual_L (en).exe<br>
+**Emulator Parameters (Example using absolute paths):** <br>
+**Emulator Parameters (Example using relative paths):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [GitHub Repository](https://github.com/libertyernie/tgbdual_L).<br>
+
+.
+
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
 **Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\Game Boy" gameboy<br>
@@ -2653,7 +2813,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo Game Boy Advance<br>
@@ -2742,13 +2903,14 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo Game Boy Color<br>
 **Extension to Search in the System Folder:** zip<br>
-**Extract File Before Launch?** false<br>
-**Extension to Launch After Extraction:** <br>
+**Extract File Before Launch?** false or true (depends on the emulator you are using)<br>
+**Extension to Launch After Extraction:** gb, sgb, gbc, gba<br>
 **Group Files by Folder:** false<br>
 
 .
@@ -2863,6 +3025,17 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 
 .
 
+**Emulator Name:** TGB-Dual-L<br>
+**Emulator Path (Example):** C:\Emulators\TGB-Dual-L\TGB_Dual_L (en).exe<br>
+**Emulator Parameters (Example using absolute paths):** <br>
+**Emulator Parameters (Example using relative paths):** <br>
+**Fullscreen Parameter:** -f<br>
+
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [GitHub Repository](https://github.com/libertyernie/tgbdual_L).<br>
+
+.
+
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
 **Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\Nintendo Game Boy Color" gbcolor<br>
@@ -2883,7 +3056,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo GameCube<br>
@@ -2925,7 +3099,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo NES<br>
@@ -3048,7 +3223,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo Satellaview<br>
@@ -3076,7 +3252,8 @@ You can download this emulator on the [Official Website](https://ares-emu.net/do
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo SNES<br>
@@ -3167,6 +3344,19 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 
 .
 
+**Emulator Name:** Retroarch bsnes-jg<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\bsnes-jg_libretro.dll" -f<br>
+**Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\bsnes-jg_libretro.dll" -f<br>
+**Fullscreen Parameter:** -f<br>
+
+This emulator is available for Windows-x64.<br>
+It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
+Core documentation can be found on [GitHub Repository](https://github.com/libretro/bsnes-jg).<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
+
+.
+
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
 **Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Nintendo SNES" snes<br>
@@ -3187,7 +3377,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder:** c:\Nintendo SNES MSU1<br>
@@ -3239,7 +3430,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo Switch<br>
@@ -3320,7 +3512,8 @@ This emulator is available for Windows-x64.<br>
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo Virtual Boy<br>
@@ -3373,7 +3566,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo Wii<br>
@@ -3413,7 +3607,8 @@ Core may require BIOS files or system files to work.<br>
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo WiiU<br>
@@ -3439,7 +3634,8 @@ This emulator is available for Windows-x64.<br>
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Nintendo WiiWare<br>
@@ -3479,7 +3675,8 @@ Core may require BIOS files or system files to work.<br>
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Panasonic 3DO<br>
@@ -3531,7 +3728,8 @@ Core may require BIOS files or system files to work.<br>
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Philips CD-i<br>
@@ -3572,7 +3770,8 @@ Core may require BIOS files or system files to work.<br>
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 .
@@ -3621,7 +3820,8 @@ Command line parameters can be found on [ScummVM Website](https://scumm-thedocs.
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega Dreamcast<br>
@@ -3660,6 +3860,16 @@ This emulator is available for Windows-x64.<br>
 
 .
 
+**Emulator Name:** Deecy<br>
+**Emulator Path (Example):** C:\Emulators\Deecy\Deecy.exe<br>
+**Emulator Parameters:** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [GitHub Repository](https://github.com/Senryoku/Deecy).<br>
+
+.
+
 **Emulator Name:** Retroarch flycast<br>
 **Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\flycast_libretro.dll" -f<br>
@@ -3692,7 +3902,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega Game Gear<br>
@@ -3821,7 +4032,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega Genesis<br>
@@ -3879,6 +4091,16 @@ This emulator is available for Windows-x64.<br>
 This emulator is available for Windows-x64.<br>
 Emulator documentation can be found on [Mednafen Website](https://mednafen.github.io/documentation/).<br>
 You can download this emulator on the [Official Website](https://mednafen.github.io/releases/).<br>
+
+.
+
+**Emulator Name:** ClownMDEmu<br>
+**Emulator Path (Example):** C:\Emulators\ClownMDEmu\clownmdemu-v1.6.11-i686.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [GitHub Repository](https://github.com/Clownacy/clownmdemu-frontend).<br>
 
 .
 
@@ -3944,7 +4166,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega Genesis 32X<br>
@@ -4017,7 +4240,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega Genesis CD<br>
@@ -4119,7 +4343,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega Master System<br>
@@ -4238,7 +4463,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** C:\Sega Naomi<br>
@@ -4265,7 +4491,8 @@ You can download this emulator on the [Official Website](https://github.com/flyi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** C:\Sega Naomi2<br>
@@ -4292,7 +4519,8 @@ You can download this emulator on the [Official Website](https://github.com/flyi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega Model 3<br>
@@ -4318,7 +4546,8 @@ This emulator is available for Windows-x64.<br>
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega Saturn<br>
@@ -4484,7 +4713,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega SC-3000<br>
@@ -4554,7 +4784,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sega SG-1000<br>
@@ -4633,7 +4864,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sharp x68000<br>
@@ -4641,6 +4873,17 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Extract File Before Launch?** false<br>
 **Extension to Launch After Extraction:** <br>
 **Group Files by Folder:** false<br>
+
+.
+
+**Emulator Name:** XM6 Pro-68k<br>
+**Emulator Path (Example):** C:\Emulators\XM6 Pro-68k\XM6.exe<br>
+**Emulator Parameters (Example using absolute paths):** <br>
+**Emulator Parameters (Example using relative paths):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Oficial Website](https://mijet.eludevisibility.org/XM6%20Pro-68k/XM6%20Pro-68k.html).<br>
 
 .
 
@@ -4676,7 +4919,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sinclair ZX Spectrum<br>
@@ -4684,6 +4928,15 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **Extract File Before Launch?** true<br>
 **Extension to Launch After Extraction:** tzx, tap, z80, rzx, scl, trd, ipf<br>
 **Group Files by Folder:** false<br>
+
+.
+
+**Emulator Name:** Spectral<br>
+**Emulator Path (Example):** C:\Emulators\Spectral\Spectral-116.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:**
+
+This emulator is available for Windows-x64.<br>
 
 .
 
@@ -4738,7 +4991,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\SNK Neo Geo<br>
@@ -4801,7 +5055,8 @@ This core cannot run MAME ROM sets. It uses ROM files with the extension .NEO.<b
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\SNK Neo Geo CD<br>
@@ -4883,7 +5138,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\SNK Neo Geo Pocket<br>
@@ -4960,7 +5216,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\SNK Neo Geo Pocket Color<br>
@@ -5037,7 +5294,8 @@ You can find the right set of ROMs on the [PleasureDome](https://pleasuredome.gi
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sony PlayStation 1<br>
@@ -5191,7 +5449,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sony PlayStation 2<br>
@@ -5246,7 +5505,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 .
@@ -5323,7 +5583,8 @@ You can download this emulator on the [Official Website](https://rpcs3.net/downl
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sony PlayStation 4<br>
@@ -5350,7 +5611,8 @@ You can download this emulator on the [GitHub Repository](https://github.com/sha
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sony PlayStation Vita<br>
@@ -5377,7 +5639,8 @@ You can download this emulator on the [Official Website](https://github.com/Vita
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Sony PSP<br>
@@ -5417,7 +5680,8 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** c:\Super ACan<br>
@@ -5447,7 +5711,8 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **%BASEFOLDER%** - Represents the 'Simple Launcher' path<br>
 **%SYSTEMFOLDER%** - Represents the System path<br>
 **%EMULATORFOLDER%** - Represents the Emulator path<br>
-**%ROM%** - Represents the ROM path<br>
+**%ROM%** - Represents the full ROM path, with path and extension<br>
+**%NAME%** - Represents the ROM name, without path or extension<br>
 **%ROMSYSTEMFOLDER%** - Represents the System Folder that contains the selected ROM<br>
 
 **System Folder (Example):** C:\Zeebo<br>
