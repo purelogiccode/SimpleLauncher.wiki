@@ -14,8 +14,8 @@
 
 **System Folder (Example):** c:\Amstrad CPC<br>
 **Extension to Search in the System Folder:** zip<br>
-**Extract File Before Launch?** false<br>
-**Extension to Launch After Extraction:** <br>
+**Extract File Before Launch?** true<br>
+**Extension to Launch After Extraction:** dsk, ipf, voc, cdt, cpr, sna<br>
 **Group Files by Folder:** false<br>
 
 .
@@ -41,7 +41,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
-You can download this emulator on the [Official Website](http://cngsoft.no-ip.org/cpcec.htm).<br>
+You can download this emulator on the [Official Website](https://github.com/cpcitor/cpcec).<br>
 
 .
 
@@ -238,7 +238,7 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 
 **Emulator Name:** Altirra<br>
 **Emulator Path (Example):** C:\Emulators\altirra\Altirra64.exe<br>
-**Emulator Parameters (Example):** /f<br>
+**Emulator Parameters (Example):** /f /cart<br>
 **Fullscreen Parameter:** /f<br>
 
 This emulator is available for Windows-x64 and Windows-arm64.<br>
@@ -974,10 +974,24 @@ You can download this emulator on the [Official Website](https://vice-emu.source
 
 .
 
-**Emulator Name:** Retroarch vice_x64<br>
+**Emulator Name:** Retroarch vice_x64_libretro<br>
 **Emulator Path (Example):** C:\Emulators\Retroarch\retroarch.exe<br>
 **Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\vice_x64_libretro.dll" -f<br>
 **Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\vice_x64_libretro.dll" -f<br>
+**Fullscreen Parameter:** -f<br>
+
+This emulator is available for Windows-x64.<br>
+It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
+Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/vice/).<br>
+Core may require BIOS files or system files to work.<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
+
+.
+
+**Emulator Name:** Retroarch vice_x64sc_libretro<br>
+**Emulator Path (Example):** C:\Emulators\Retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\vice_x64sc_libretro.dll" -f<br>
+**Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\vice_x64sc_libretro.dll" -f<br>
 **Fullscreen Parameter:** -f<br>
 
 This emulator is available for Windows-x64.<br>
@@ -1515,7 +1529,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **System Folder (Example):** c:\Microsoft MSX<br>
 **Extension to Search in the System Folder:** zip<br>
 **Extract File Before Launch?** true<br>
-**Extension to Launch After Extraction:** rom, ri, mx1, mx2, col, dsk, cas, sg, sc, m3u<br>
+**Extension to Launch After Extraction:** rom, ri, mx1, mx2, col, dsk, cas, sg, sc, m3u, fdi<br>
 **Group Files by Folder:** false<br>
 
 .
@@ -1540,7 +1554,7 @@ You can download this emulator on the [Official Website](https://openmsx.org/).<
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
-You can download this emulator on the [Official Website](http://cngsoft.no-ip.org/cpcec.htm).<br>
+You can download this emulator on the [Official Website](https://github.com/cpcitor/cpcec).<br>
 
 .
 
@@ -1582,6 +1596,15 @@ Core documentation can be found on [Libretro Website](https://docs.libretro.com/
 Core may require BIOS files or system files to work.<br>
 You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
 
+.
+
+**Emulator Name:** fMSX<br>
+**Emulator Path (Example):** C:\Emulators\fMSX\fMSX.exe<br>
+**Emulator Parameters:** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://fms.komkon.org/fMSX/).<br>
 
 .
 
@@ -1637,7 +1660,7 @@ You can download this emulator on the [Official Website](https://openmsx.org/).<
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
-You can download this emulator on the [Official Website](http://cngsoft.no-ip.org/cpcec.htm).<br>
+You can download this emulator on the [Official Website](https://github.com/cpcitor/cpcec).<br>
 
 .
 
@@ -1678,6 +1701,16 @@ It may support RetroAchievements. Please check on the [RetroAchievements Website
 Core documentation can be found on [Libretro Website](https://docs.libretro.com/library/fmsx/).<br>
 Core may require BIOS files or system files to work.<br>
 You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
+
+.
+
+**Emulator Name:** fMSX<br>
+**Emulator Path (Example):** C:\Emulators\fMSX\fMSX.exe<br>
+**Emulator Parameters:** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://fms.komkon.org/fMSX/).<br>
 
 .
 
@@ -2673,6 +2706,16 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 
 .
 
+**Emulator Name:** mGBA<br>
+**Emulator Path (Example):** C:\Emulators\mBGA\mGBA.exe<br>
+**Emulator Parameters (Example):** -f<br>
+**Fullscreen Parameter:** -f<br>
+
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://mgba.io/).<br>
+
+.
+
 **Emulator Name:** Ares<br>
 **Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Game Boy"<br>
@@ -2825,6 +2868,16 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 
 .
 
+**Emulator Name:** mGBA<br>
+**Emulator Path (Example):** C:\Emulators\mBGA\mGBA.exe<br>
+**Emulator Parameters (Example):** -f<br>
+**Fullscreen Parameter:** -f<br>
+
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://mgba.io/).<br>
+
+.
+
 **Emulator Name:** Ares<br>
 **Emulator Path (Example):** C:\Emulators\ares\ares-v146\ares.exe<br>
 **Emulator Parameters (Example):** --fullscreen --system "Game Boy Advance"<br>
@@ -2912,6 +2965,16 @@ You can download this emulator on the [Official Website](https://www.mamedev.org
 **Extract File Before Launch?** false or true (depends on the emulator you are using)<br>
 **Extension to Launch After Extraction:** gb, sgb, gbc, gba<br>
 **Group Files by Folder:** false<br>
+
+.
+
+**Emulator Name:** mGBA<br>
+**Emulator Path (Example):** C:\Emulators\mBGA\mGBA.exe<br>
+**Emulator Parameters (Example):** -f<br>
+**Fullscreen Parameter:** -f<br>
+
+This emulator is available for Windows-x64.<br>
+You can download this emulator on the [Official Website](https://mgba.io/).<br>
 
 .
 
@@ -3163,6 +3226,15 @@ You can download this emulator on the [Official Website](https://github.com/Sour
 
 .
 
+**Emulator Name:** MyNes<br>
+**Emulator Path (Example):** C:\Emulators\MyNes\MyNes.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+
+.
+
 **Emulator Name:** Retroarch mesen<br>
 **Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
 **Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mesen_libretro.dll" -f<br>
@@ -3244,7 +3316,7 @@ This emulator is available for Windows-x64 and Windows-arm64.<br>
 Command-line options can be found on [ares Repository](https://github.com/ares-emulator/ares/blob/master/README.md#command-line-options).<br>
 You can download this emulator on the [Official Website](https://ares-emu.net/download).<br>
 
-## Nintendo SNES / Super Nintendo / Super Famicom
+## Nintendo SNES / Super Nintendo / Super Famicom / Super Nes
 
 **Double-check file and folder paths when entering them in Simple Launcher.**<br>
 
@@ -3357,6 +3429,18 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 
 .
 
+**Emulator Name:** Retroarch mednafen_snes_libretro<br>
+**Emulator Path (Example):** C:\Emulators\retroarch\retroarch.exe<br>
+**Emulator Parameters (Example using absolute paths):** -L "C:\Emulators\retroarch\cores\mednafen_snes_libretro.dll" -f<br>
+**Emulator Parameters (Example using relative paths):** -L "%EMULATORFOLDER%\cores\mednafen_snes_libretro.dll" -f<br>
+**Fullscreen Parameter:** -f<br>
+
+This emulator is available for Windows-x64.<br>
+It may support RetroAchievements. Please check on the [RetroAchievements Website](https://retroachievements.org/downloads).<br>
+You can download this emulator on the [Official Website](https://www.retroarch.com/?page=platforms).<br>
+
+.
+
 **Emulator Name:** MAME<br>
 **Emulator Path (Example):** C:\Emulators\MAME\mame.exe<br>
 **Emulator Parameters (Example using absolute paths):** -rompath "C:\Emulators\MAME\roms;C:\Emulators\MAME\bios;C:\ROMs\Nintendo SNES" snes<br>
@@ -3448,7 +3532,7 @@ You can download this emulator on the [Official Website](https://www.retroarch.c
 **Fullscreen Parameter:** <br>
 
 This emulator is available for Windows-x64.<br>
-You can download this emulator on the [Official Website](https://eden-emu.dev/download).<br>
+You can download this emulator on the [Official Website](https://eden-emu.dev).<br>
 
 .
 
@@ -4292,6 +4376,17 @@ This emulator is available for Windows-x64.<br>
 If you use a CHD file 'Simple Launcher' will automatically mount the CHD file before launching the emulator. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
 It requires a BIOS file to work.<br>
 You can download this emulator on the [Official Website](https://www.retrodev.com/blastem/).<br>
+
+.
+
+**Emulator Name:** Kega Fusion<br>
+**Emulator Path (Example):** C:\Emulators\Kega Fusion\Fusion.exe<br>
+**Emulator Parameters (Example):** <br>
+**Fullscreen Parameter:** <br>
+
+This emulator is available for Windows-x64.<br>
+This emulator requires BIOS files to run Sega CD.<br>
+You can download this emulator on the [Official Website](https://www.carpeludum.com/kega-fusion/).<br>
 
 .
 
@@ -5526,8 +5621,9 @@ There are multiple ways to use this emulator.<br>
 **Emulator Name:** RPCS3<br>
 **Emulator Path (Example):** C:\Emulators\RPCS3\rpcs3.exe<br>
 **Emulator Parameters (Example):** <br>
-**Fullscreen Parameter:** <br>
+**Fullscreen Parameter:** --fullscreen --no-gui<br>
 
+If you want to use the '--fullscreen' parameter you also need to use the '--no-gui' parameter. This is a requirement imposed by this emulator.<br>
 If you use a CHD file 'Simple Launcher' will automatically mount the CHD file before launching the emulator. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
 Before converting your games from ISO to CHD ensure the ISO is decrypted.<br>
 
@@ -5542,7 +5638,9 @@ Before converting your games from ISO to CHD ensure the ISO is decrypted.<br>
 **Emulator Name:** RPCS3<br>
 **Emulator Path (Example):** C:\Emulators\RPCS3\rpcs3.exe<br>
 **Emulator Parameters (Example):** <br>
-**Fullscreen Parameter:** <br>
+**Fullscreen Parameter:** --fullscreen --no-gui<br>
+
+If you want to use the '--fullscreen' parameter you also need to use the '--no-gui' parameter. This is a requirement imposed by this emulator.<br>
 
 **Option 3 - Use [Game Folders]**
 
@@ -5555,8 +5653,9 @@ Before converting your games from ISO to CHD ensure the ISO is decrypted.<br>
 **Emulator Name:** RPCS3<br>
 **Emulator Path (Example):** <br>
 **Emulator Parameters (Example):** <br>
-**Fullscreen Parameter:** <br>
+**Fullscreen Parameter:** --fullscreen --no-gui<br>
 
+If you want to use the '--fullscreen' parameter you also need to use the '--no-gui' parameter. This is a requirement imposed by this emulator.<br>
 Use the tool available in the 'Simple Launcher' Tools menu to generate BAT files for you.<br>
 
 **Option 4 - Use ZIP files**
@@ -5570,8 +5669,9 @@ Use the tool available in the 'Simple Launcher' Tools menu to generate BAT files
 **Emulator Name:** RPCS3<br>
 **Emulator Path (Example):** C:\Emulators\RPCS3\rpcs3.exe<br>
 **Emulator Parameters (Example):** <br>
-**Fullscreen Parameter:** <br>
+**Fullscreen Parameter:** --fullscreen --no-gui<br>
 
+If you want to use the '--fullscreen' parameter you also need to use the '--no-gui' parameter. This is a requirement imposed by this emulator.<br>
 'Simple Launcher' will mount the ZIP file into a virtual drive, then load the game using a custom logic. You need to install Dokan from [GitHub](https://github.com/dokan-dev/dokany) for the logic to work.<br>
 You can download this emulator on the [Official Website](https://rpcs3.net/download).
 
