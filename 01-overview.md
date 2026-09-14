@@ -7,12 +7,13 @@
 
 **Simple Launcher** is a WPF desktop application that organizes, browses, and launches a retro (and modern PC) game collection through emulators. It is a *frontend*: it does not ship ROMs, ISOs, or BIOS files, and you must provide your own emulators.
 
-Two code projects implement it:
+Three code projects implement it:
 
 | Project | Role |
 |---|---|
 | `SimpleLauncher` (WPF app) | The launcher itself: windows, pages, ViewModels, UI services, launch handlers, game scanners, DI composition root |
 | `SimpleLauncher.Core` (class library) | Platform-independent services, models, interfaces, data persistence, emulator config injection |
+| `SimpleLauncher.Avalonia` (Avalonia UI app) | Cross-platform port (Windows + Linux) reusing all of Core; port status tracked in `AvaloniaPlan.md` |
 
 ## Key differentiators
 
@@ -42,12 +43,15 @@ Two code projects implement it:
 
 18 languages are shipped as WPF resource dictionaries: `SimpleLauncher\resources\strings.{code}.xaml`. Switching language restarts the app (`App.ChangeLanguage`). See [08 — UI Layer](08-ui-layer#themes--language).
 
+The Avalonia port ships the same 18 languages as JSON resources: `SimpleLauncher.Avalonia\Resources\strings.{code}.json` (2661 keys per file, UTF-8 with BOM, key-sorted). `SimpleLauncher.ResourceTranslator` (OpenRouter API, default `z-ai/glm-5.3-flash`) propagates missing keys from `strings.en.{xaml,json}` to all other languages; see its README.
+
 ## Version & license
 
-- Current version: **5.6.0** (all three projects + `app.manifest` + `SimpleLauncher.Updater\version.txt` are kept in sync and covered by `VersionConsistencyTests`).
+- Current version: **5.6.1** (`SimpleLauncher.csproj` is canonical; `SimpleLauncher.Core.csproj`, `app.manifest` and `SimpleLauncher.Updater\version.txt` are kept in sync and covered by `VersionConsistencyTests`). The Avalonia app (`SimpleLauncher.Avalonia`) is synced to the same version (5.6.1) while still in development.
+- The `SimpleLauncher.Updater\version.txt` file mirrors the current release (e.g. `release5.6.1`) and is what the secondary server publishes.
 - Framework: **.NET 10** (`net10.0-windows`), **C# 14**, nullable reference types enabled.
 - License: **GPLv3** (`LICENSE.txt`).
-- Repository: https://github.com/drpetersonfernandes/SimpleLauncher
+- Repository: https://github.com/purelogiccode/SimpleLauncher
 
 ## Release history
 

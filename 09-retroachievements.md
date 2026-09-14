@@ -9,11 +9,15 @@
 flowchart LR
     U[RA Windows] --> S[RetroAchievementsService<br/>REST client]
     S --> RA[(retroachievements.org API)]
-    H[HasherTool] --> F[RetroAchievementsFileHasher<br/>+ RAHasher.exe + DiscConverter]
+    H[HasherTool] --> F[RetroAchievementsFileHasher<br/>RetroAchievementsSharp CLI tool]
     H --> M[SystemMatcher]
     M --> S
     C[EmulatorConfigurator] --> E[RetroArch / PCSX2 / DuckStation /<br/>PPSSPP / Dolphin / Flycast / BizHawk configs]
     Mgr[RetroAchievementsManager<br/>local .dat store] --> S
+    Scn[RetroAchievementsHashScanner<br/>Core] --> F
+    Scn --> Str[RetroAchievementsHashStore<br/>JSON per system]
+    Btn[RA filter button] --> Scn
+    Btn --> Mgr
 ```
 
 HTTP client: named `"RetroAchievementsClient"` via `IHttpClientFactory` (`RetroAchievementsService.cs:37`; registered `App.xaml.cs:145-149` — 30 s timeout, `User-Agent: SimpleLauncher/1.0`). Base URLs from config `Urls:RetroAchievementsApi/Request/Site` (defaults `https://retroachievements.org/API/…`). Auth: API key as `y=`, username as `u=` query params; every call throws `RaUnauthorizedException` on HTTP 401.
@@ -38,22 +42,95 @@ HTTP client: named `"RetroAchievementsClient"` via `IHttpClientFactory` (`RetroA
 - `GetBestMatchSystemName` (`:193-217`): lowercase/trim, exact scan over all aliases; unmatched logged once per name.
 - `GetExactAliasMatch` (`:256-271`), `IsSystemInMappings` (`:279-305`, contains/substring), `GetSupportedSystemNames` (`:233-236`), `GetSystemId` (`:243-249`, −1 if unknown).
 
-## Hashing (`RetroAchievementsHasherTool` app + `RetroAchievementsFileHasher` Core)
+## Hashing (`RetroAchievementsHasherTool` + `RetroAchievementsFileHasher`, Core)
 
-Strategy groups (by system):
+All hash computation is delegated to the **bundled RetroAchievementsSharp CLI tool**
+(`tools\RetroAchievementsSharp\RetroAchievementsSharp.exe`, `_arm64.exe` for arm64 — a
+1:1 C# port of the rcheevos hashing engine that produces the exact same hashes as RAHasher).
+The in-process NuGet library, the old custom MD5 logic, and the previous RAHasher binary are
+all gone: the file hasher spawns the CLI (single-file mode for one game, `scan --console <id>
+--format json` batch mode for whole systems) and reads the hash/manifest back. The system
+matcher resolves the system name to its official RA console ID (passed **numerically** —
+NULL-group consoles like 3DS can only be addressed by numeric id), and the tool handles every
+console's algorithm internally (whole-file MD5, header stripping, N64 byte-swapping, arcade
+filename hashing, Arduboy line-ending normalization, disc hashing, RVZ/WIA via RVZSharp, …).
 
-| Strategy | Systems | Implementation |
-|---|---|---|
-| Simple MD5 | GB/GBA/GBC, Genesis, Game Gear, Master System, 32X, Jaguar, WonderSwan, ColecoVision, Vectrex, Odyssey 2, Intellivision, Virtual Boy, Neo Geo Pocket, Pokemon Mini, wasm-4… | `CalculateStandardMd5Async` |
-| Complex (RAHasher.exe) | PS1/PS2/PSP, Saturn, Dreamcast, Sega CD, 3DO, Jag CD, PCE-CD, DS/DSi, 3DS, Neo Geo CD, DOS, PC-9800… | `GetHashAsync` — `tools\RAHasher\RAHasher.exe {systemId} "{file}"`, 60 s timeout+kill, parses 32-hex hash from stdout even on non-zero exit |
-| Dolphin | GameCube, Wii | convert `.rvz/.wbfs/.gcz/.ciso/.wia` → ISO via `IDiscConverter.ConvertToIsoAsync`, then RAHasher; temp ISO deleted |
-| Header check | NES, SNES, Atari 7800/Lynx, FDS, PCE/TG16, SuperGrafx | `CalculateHeaderBasedMd5Async` (per-system magic/offset) |
-| Byte-swap | N64 | `CalculateN64HashAsync` — `.v64/.n64` → big-endian `.z64` |
-| Filename | arcade | `CalculateFilenameHash` |
-| Line-ending normalization | Arduboy | `CalculateArduboyHashAsync` |
-| Unsupported | others | no RA icon; skipped |
+| Concern | Implementation |
+|---|---|
+| Console dispatch | `RetroAchievementsSystemMatcher.GetSystemId` → CLI positional mode `RetroAchievementsSharp <consoleId> <file>` |
+| Complex discs (PS1/Saturn/Dreamcast/…) | hashed directly by the CLI — no `DiscConverter` conversion, no 60 s process timeout |
+| GameCube/Wii `.rvz`/`.wia` | hashed **live** by the CLI via RVZSharp (decode-on-read, no temp ISO) |
+| `.zip`/`.7z`/`.rar` | `.zip` handled by the CLI itself (first entry pre-load); `.7z`/`.rar` extracted to temp first (except arcade, which hashes the file name) |
+| 3DS | requires decryption keys (`-s`/`Hash3Ds`); without them the CLI produces no hash → hash null |
+| Unsupported input | the CLI prints no hash and exits non-zero → hash null, logged at Information |
 
-Flow (`GetGameHashForRetroAchievementsAsync`, `:372-627`): exact alias match or **system-picker prompt** (`SystemSelectionWindow` with fuzzy pre-selected guess; cancel → `RaHashResult(null,null,false,…)`); `.zip/.7z/.rar` extracted to temp (except filename-hash); hash dispatch; temp cleaned.
+Flow (`GetGameHashForRetroAchievementsAsync`): exact alias match or **system-picker prompt**
+(`SystemSelectionWindow` with fuzzy pre-selected guess; cancel → `RaHashResult(null,null,false,…)`);
+systems without a usable console ID (e.g. the `unsupported` pseudo-system, ID > 90) are rejected
+up front; **`.zip` archives are passed to the CLI directly** (it pre-loads the first entry —
+single entry from memory, multi-entry hashes the whole archive, oversized entries fall back to
+a temp file) — no extraction unless really needed; only `.7z/.rar` archives are extracted to
+temp (except arcade); single hash call; temp cleaned.
+
+## Hash-based game filter (`RetroAchievementsHashScanner` + `RetroAchievementsHashStore`, Core)
+
+The **RetroAchievements filter button** (trophy icon on the main window) no longer matches
+games by filename. It matches by **hash**:
+
+1. On click, the filter checks whether a hash scan result exists for the selected system.
+2. If none exists, the user is prompted: *"We need to scan your game path to see what game is
+   compatible with RetroAchievements."*
+   - **Cancel** → nothing happens (filter stays disabled).
+   - **OK** → the entire game path is scanned **in the background**; the user is told they can
+     click the button again later to see if the hashing is complete. A **notification toast** is
+     shown when the calculation finishes.
+3. Once a scan result exists, the filter keeps only game files whose hash resolves to a known
+   game in `RetroAchievementsManager.GetGameInfoByHash` — i.e. the hash is compared against the
+   compatible-hash set loaded from `RetroAchievements.dat` (see [Local data store](#local-data-store)),
+   and only the matched games are displayed.
+
+Parallel hash calculations are **prevented** (single global scan flag) — clicking the button or
+running the menu command while a scan is running shows an in-progress toast instead of starting
+a second scan.
+
+### Re-scan optimization
+
+Before hashing a system, the scanner enumerates the ROM path and compares the **number of game
+files** against the `FileCount` stored in the system's JSON file. If the count is unchanged, the
+scan is skipped entirely — hashes are only recalculated when a game was added to or removed from
+the path, since there is no need to hash again when nothing changed.
+
+### Persistence
+
+Each scanned system produces a JSON file in `%LocalAppData%\SimpleLauncher\RetroAchievementsHashes\`:
+
+| File | Content |
+|---|---|
+| `{SystemName}.json` | `RaSystemHashes` — `SystemName`, `ScannedAtUtc`, `FileCount` (number of games at scan time), `Hashes` (dictionary of full file path → hash) |
+
+Files are written via `RetroAchievementsHashStore` (System.Text.Json, indented) and read back
+for filtering. The scan enumerates the exact same file set as the game-list cache
+(`IGetListOfFilesService.GetFilesAsync`), hashes the directly-supported files (including
+`.zip`) in **one batch CLI invocation per system** (`scan --console <id> --format json`),
+hashes `.7z`/`.rar` individually after extraction, and persists one result file per system.
+Only one scan runs at a time (avoids spawning many CLI processes at once).
+
+**Zips are handled by the CLI tool itself** — its `scan`/positional zip pre-load mirrors the
+old library behavior (`FileUtil.LoadZippedFile` + `GenerateFromBuffer`): single-entry `.zip`
+files are loaded into memory and hashed from a buffer (no disk extraction); multi-entry zips
+hash the whole archive; entries too large for a `byte[]` fall back to a temporary file that
+is deleted afterwards. Only `.7z`/`.rar` archives are extracted to a temporary folder before
+hashing (unless the system is arcade, which hashes by file name). The hash is always
+persisted under the **original archive path** so the game list can match it.
+`RaSystemHashes.HashVersion` records the hash-logic version: when it changes (e.g. extraction
+rules), previously scanned systems are re-hashed automatically even if the game count is
+unchanged.
+
+### Menu command
+
+**Options → RetroAchievements → Calculate hash for all Game Paths** runs the same background
+scan for every configured system (systems without a usable RA console ID are skipped), with a
+completion toast per system and a single in-progress toast on repeat clicks.
 
 ## Credential injection (`RetroAchievementsEmulatorConfiguratorService`, Core)
 

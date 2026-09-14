@@ -9,15 +9,16 @@
 |---|---|---|
 | `SimpleLauncher` | WPF app (WinExe) | **The launcher** — UI, ViewModels, services, launch handlers, scanners, DI composition root |
 | `SimpleLauncher.Core` | Class library | **Shared logic** — services, models, interfaces, persistence, emulator config injection |
-| `SimpleLauncher.Tests` | xUnit test project | 150 test files; references `SimpleLauncher` (and transitively Core) |
+| `SimpleLauncher.Tests` | xUnit test project | ~152 test files; references `SimpleLauncher` (and transitively Core) |
+| `SimpleLauncher.Avalonia.Tests` | xUnit test project | ~48 test files (489 tests, `net10.0`, runs on Windows + Linux/WSL2 via `Avalonia.Headless`) |
 | `SimpleLauncher.Updater` | Console app | Self-update helper (`Updater.exe`) — downloads release zip, swaps files, relaunches app |
-| `SimpleLauncher.Avalonia` | Avalonia UI app | In-progress cross-platform port (secondary/experimental) |
-| `SimpleLauncher.ResourceTranslator` | Tool | Assists translating `resources\strings.*.xaml` files |
+| `SimpleLauncher.Avalonia` | Avalonia UI app | Cross-platform port (Windows + Linux); phases 1–11 of `References/AvaloniaPlan.md` done |
+| `SimpleLauncher.ResourceTranslator` | Tool | Translates missing keys in `resources\strings.*.xaml` (WPF) and `SimpleLauncher.Avalonia\Resources\strings.*.json` via the OpenRouter API (default `z-ai/glm-5.3-flash`); see its README |
 | `Tools\Mame.DatCreator` | WPF tool | Builds `mame.dat` (MessagePack) from MAME `-listxml` + software lists |
 | `Tools\RetroAchievements.DataFetcher` | CLI tool | Fetches the RA game database into `RetroAchievements.dat` |
 | `Tools\XmlToBinaryConverter` | WPF tool | Converts `history.xml` ↔ `history.dat` (MessagePack) |
 
-Dependency edges: `SimpleLauncher → SimpleLauncher.Core`; `SimpleLauncher.Tests → SimpleLauncher`; `SimpleLauncher.Updater` standalone; `SimpleLauncher.Avalonia` references Core (via `InternalsVisibleTo`).
+Dependency edges: `SimpleLauncher → SimpleLauncher.Core`; `SimpleLauncher.Tests → SimpleLauncher`; `SimpleLauncher.Avalonia.Tests → SimpleLauncher.Avalonia`; `SimpleLauncher.Updater` standalone; `SimpleLauncher.Avalonia` references Core (via `InternalsVisibleTo`). `SimpleLauncher.Avalonia.Tests` targets `net10.0` (not `-windows`) so it runs on Linux CI/WSL2 without the Windows desktop pack.
 
 ## `SimpleLauncher\SimpleLauncher.csproj` (the app)
 
@@ -58,13 +59,13 @@ Key properties:
 | Microsoft.Extensions.Http.Resilience | 10.8.0 | Polly retry policy on downloads |
 | Microsoft.Data.Sqlite / SourceGear.sqlite3 | 10.0.10 / 3.53.4 | SQLite (Amazon scan, Stella settings) |
 | SharpCompress | 0.50.4 | Archive extraction |
-| NAudio | 2.3.0 | UI sound effects |
+| NAudio (Core / Wasapi / WinMM / SoundFile / Alsa) | 3.0.0 | UI sound effects (Windows + Linux) |
 | SharpDX + XInput + DirectInput | 4.2.0 | Gamepad input |
 | InputSimulatorCore | 1.0.5 | Mouse simulation from gamepad |
 | Serilog (+ Sinks.Async/Debug/File) | 4.4.0 | Logging |
 | Tomlyn | 2.10.1 | TOML parsing (Xenia, Yumir configs) |
 | YamlDotNet | 18.1.0 | YAML parsing (RPCS3 config) |
-| Meziantou.Analyzer | 3.0.139 | Static analysis (PrivateAssets) |
+| Meziantou.Analyzer | 3.0.157 | Static analysis (PrivateAssets) |
 | Microsoft.CodeAnalysis.NetAnalyzers | 10.0.302 | Static analysis |
 
 ## `SimpleLauncher.Core\SimpleLauncher.Core.csproj` (the library)
@@ -73,7 +74,16 @@ Key properties: `net10.0-windows`, `IsPackable=true`, `Nullable` enabled, `LangV
 
 - **`InternalsVisibleTo`:** `SimpleLauncher.Tests`, `SimpleLauncher`, `SimpleLauncher.New`, `SimpleLauncher.Avalonia`, `SimpleLauncher.New.Tests`.
 - **Global usings:** `System.IO`, `System.Net.Http`, `Serilog` — so every Core service takes a Serilog `ILogger` by convention.
-- Packages: the same core set as the app (CommunityToolkit.Mvvm, MessagePack, Microsoft.Extensions.*, SharpCompress, NAudio, SharpDX*, Serilog, Tomlyn, YamlDotNet, SourceGear.sqlite3, Meziantou.Analyzer) — no WPF/MahApps (it targets `net10.0-windows` because of DPAPI `ProtectedData`, `System.Drawing`-adjacent helpers, and Windows-specific services, but stays UI-agnostic).
+- Packages: the same core set as the app (CommunityToolkit.Mvvm, MessagePack, Microsoft.Extensions.*, SharpCompress, NAudio, SharpDX*, Serilog, Tomlyn, YamlDotNet, SourceGear.sqlite3, Meziantou.Analyzer) — no WPF/MahApps (it targets `net10.0-windows` because of DPAPI `ProtectedData`, `System.Drawing`-adjacent helpers, and Windows-specific services, but stays UI-agnostic). RetroAchievements hashing is **not** a package: all hash computation is delegated to the bundled `tools\RetroAchievementsSharp\` CLI binaries (see [09 — RetroAchievements](09-retroachievements#hashing)).
+
+## `SimpleLauncher.Avalonia\SimpleLauncher.Avalonia.csproj` (the cross-platform port)
+
+Key properties: `net10.0` + `net10.0-windows` (dual target — the `net10.0` TFM is Linux-only and rejects Windows RIDs via a build guard), `Avalonia 12.1.1`, `UseWindowsForms=False`, version synced to the WPF app (5.6.1), `StartupObject = SimpleLauncher.Avalonia.Program`.
+
+- **Reuses `SimpleLauncher.Core`** for all business logic (launch, scanning, persistence, emulator config injection, RA).
+- **Windows-only services** (`#if WINDOWS`, `net10.0-windows`): F8 global hotkey (`AvaloniaGlobalHotkeyService`), active-window screenshot (`AvaloniaActiveWindowScreenshotService` + `WindowScreenshot` Win32 helpers, `System.Drawing.Common` package conditional on the windows TFM).
+- **Cross-platform services**: `AvaloniaTrayIconManager` (Avalonia `TrayIcon` + `NativeMenu`; `icon\icon.ico` copied to output), `AvaloniaFilePickerService`, `AvaloniaDispatcherService`, JSON localization (`Resources\strings.*.json`, 18 languages, 2661 keys each, all files in full key parity with `strings.en.json`; WPF remains the canonical English pack).
+- Port status and remaining work: `References/AvaloniaPlan.md` and `References/TODO.md`. All 44 windows and 21 `Inject*` dialogs are headless-smoke-tested via `AvaloniaViewSmokeTests` (45 window + 21 inject tests); `RetroAchievementsViewModel` and `RetroAchievementsSettingsViewModel` have full unit coverage in both WPF and Avalonia (30 + 19 tests).
 
 ## Folder structure of the app project
 
