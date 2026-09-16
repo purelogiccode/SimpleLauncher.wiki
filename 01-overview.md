@@ -1,7 +1,7 @@
 # 01 — Overview
 
 > Simple Launcher — an open-source emulator frontend for Windows (x64 & ARM64).
-> Related: [02 — Projects & Solution](02-projects-and-solution) · [03 — Quickstart](03-quickstart) · README (docs index)
+> Related: [02 — Projects & Solution](02-projects-and-solution) · [03 — Quickstart](03-quickstart) · [README](Home) (docs index)
 
 ## What it is
 
@@ -59,6 +59,6 @@ See [17 — Release Notes](17-release-notes) for a condensed changelog (5.6.0 �
 
 ## Related docs
 
-- Docs index
+- [Docs index](Home)
 - [02 — Projects & Solution](02-projects-and-solution)
 - [04 — Architecture](04-architecture)
