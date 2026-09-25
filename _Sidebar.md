@@ -17,5 +17,6 @@
 - [16 Updater](16-updater)
 - [17 Release Notes](17-release-notes)
 - [18 Emulator Parameters](18-emulator-parameters)
+- [Gui Test Harness](gui-test-harness)
 - [Manual Tests](manual-tests)
 - [Parameters](parameters)
