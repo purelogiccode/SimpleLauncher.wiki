@@ -5,6 +5,7 @@
 - [03 — Quickstart](03-quickstart)
 - [05 — Configuration](05-configuration)
 - [18 — Emulator Parameters](18-emulator-parameters)
+- [19 — Linux Packages](19-linux-packages)
 
 - **Architecture & internals**
 - [02 — Projects & Solution](02-projects-and-solution)
