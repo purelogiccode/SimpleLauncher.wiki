@@ -1,4 +1,5 @@
-- [Home](Home)
+- [Project home](https://purelogiccode.github.io/SimpleLauncher/)
+- [Docs home](Home)
 
 - **Getting started**
 - [01 — Overview](01-overview)
@@ -21,6 +22,11 @@
 - [09 — RetroAchievements](09-retroachievements)
 - [10 — Game Scanning](10-game-scanning)
 - [11 — Bundled Tools](11-bundled-tools)
+
+- **Help & trust**
+- [FAQ](faq)
+- [Comparison](comparison)
+- [Privacy](privacy)
 
 - **Maintenance**
 - [14 — Testing](14-testing)
