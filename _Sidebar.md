@@ -33,6 +33,7 @@
 - [15 — Development](15-development)
 - [16 — Updater](16-updater)
 - [17 — Release Notes](17-release-notes)
+- [21 — Release Artifacts (planned)](21-release-artifacts)
 
 - **Appendices**
 - [GUI Test Harness](gui-test-harness)
