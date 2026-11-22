@@ -19,9 +19,10 @@
 - [13 — Logging & Debug](13-logging-and-debug)
 
 - **Features**
-- [09 — RetroAchievements](09-retroachievements)
-- [10 — Game Scanning](10-game-scanning)
-- [11 — Bundled Tools](11-bundled-tools)
+- [09 - RetroAchievements](09-retroachievements)
+- [10 - Game Scanning](10-game-scanning)
+- [11 - Bundled Tools](11-bundled-tools)
+- [22 - Cover Catalog (R2)](22-cover-catalog)
 
 - **Help & trust**
 - [FAQ](faq)
