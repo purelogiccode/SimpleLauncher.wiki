@@ -128,4 +128,4 @@ All use **CommunityToolkit.Mvvm** (`ObservableObject` + `[RelayCommand]`). Group
 - [04 — Architecture](04-architecture)
 - [05 — Configuration](05-configuration)
 - [13 — Logging & Debug](13-logging-and-debug)
-- [ManualTests.md](manual-tests) — the UI items that still need manual testing
+- [manual-tests.md](manual-tests) - the UI items that still need manual testing

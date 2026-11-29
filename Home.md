@@ -21,7 +21,7 @@ Developer and user documentation for the main projects:
 - [`SimpleLauncher.Core`](https://github.com/purelogiccode/SimpleLauncher/blob/master/SimpleLauncher.Core/SimpleLauncher.Core.csproj) - class library (services, models, persistence)
 - [`SimpleLauncher`](https://github.com/purelogiccode/SimpleLauncher/blob/master/SimpleLauncher/SimpleLauncher.csproj) - frozen WPF reference implementation, kept in the separate `SimpleLauncher.Wpf.Reference.sln` and reference tests but not shipped, not built by CI and not updated to mirror Avalonia/Core changes
 
-Companion files: [`ManualTests.md`](manual-tests) (manual test checklist for areas without unit tests) · [`WhatsNew.md`](https://github.com/purelogiccode/SimpleLauncher/blob/master/SimpleLauncher/WhatsNew.md) (changelog) · [`parameters.md`](parameters) (emulator parameter reference).
+Companion files: [`manual-tests.md`](manual-tests) (manual test checklist for areas without unit tests) · [`WhatsNew.md`](https://github.com/purelogiccode/SimpleLauncher/blob/master/SimpleLauncher/WhatsNew.md) (changelog) · [`parameters.md`](parameters) (emulator parameter reference).
 
 ## One source, two publications
 
@@ -52,7 +52,7 @@ Both publications use a **side menu**: `docs/_sidebar.md` is the docsify navigat
 | [07 — Core Services](07-core-services) | Complete catalog of `SimpleLauncher.Core\Services\` (grouped) + interfaces + models |
 | [08 — UI Layer](08-ui-layer) | Windows, pages, ViewModels, UI services, menus, themes, languages |
 | [09 — RetroAchievements](09-retroachievements) | RA API client, system matcher, hashing, credential injection, RA windows |
-| [10 — Game Scanning](10-game-scanning) | GameScannerService + the 11 storefront scanners |
+| [10 - Game Scanning](10-game-scanning) | GameScannerService + the per-platform storefront scanners |
 | [11 - Bundled Tools](11-bundled-tools) | Shipped `tools\` helper payloads, BundledToolPathResolver, Tools\ source projects |
 | [12 — Data Formats](12-data-formats) | XML / MessagePack / SQLite / JSON / YAML / TOML usage across the app |
 | [13 — Logging & Debug](13-logging-and-debug) | Serilog setup, sinks, Debug Window, bug-report pipeline |
