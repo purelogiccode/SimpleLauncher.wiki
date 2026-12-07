@@ -65,6 +65,7 @@ Both publications use a **side menu**: `docs/_sidebar.md` is the docsify navigat
 | [20 - macOS Package](20-macos-packages) | Unsigned Apple Silicon DMG, Gatekeeper, Easy Mode catalog, build and NoMac validation |
 | [21 - Release Artifacts (planned)](21-release-artifacts) | Next-cycle download matrix: Windows ZIP/setup, macOS DMG, DEB/RPM, AppImage, Flatpak, tar.gz |
 | [22 - Cover Catalog (R2)](22-cover-catalog) | Per-game cover catalog on R2: layout, annotation/alias filtering, 800px derivatives, build and upload scripts |
+| [23 - Frontend Import](23-frontend-import) | Import systems, ROM folders, box art, favorites and play history from LaunchBox, ES-DE and Playnite |
 | [FAQ](faq) | Runtime, Dokan/FUSE, first system, data locations, updates, SmartScreen, Steam Deck |
 | [Comparison](comparison) | Honest table vs LaunchBox, ES-DE, RetroBat and Playnite, with a last-verified date |
 | [Privacy](privacy) | What the app stores locally, what it sends, and how to disable automatic reports |
