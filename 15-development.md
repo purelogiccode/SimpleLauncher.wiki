@@ -284,7 +284,9 @@ script renames it to `SimpleLauncher.exe`.
   Fire-and-forget startup work is tracked by Core's `BackgroundTaskTracker` and cancelled/drained
   during shutdown; `LaunchSession` owns launch timing (`TimeProvider`) and cleanup resources via
   `AsyncResourceScope` (conversion strategies, DOSBox/ISO flows, and CHD/ZIP mount processes
-  register cleanup there instead of duplicating `try/finally` release blocks).
+  register cleanup there instead of duplicating `try/finally` release blocks). Main-window
+  bounds persistence lives in `WindowBoundsStore` and is written atomically through Core's
+  `AtomicFileWriter`; Theme menu population/application lives in `ThemeMenuCoordinator`.
   Bounded waits use Core's cancellable `PollingHelper` (`PollResult` with timeout/abort outcomes)
   instead of hand-rolled delay loops in the mount services. Remote-service credentials come from
   the immutable `IApiKeyProvider` (`ApiKeyProvider`, registered in DI) decoded from configuration;
@@ -292,8 +294,10 @@ script renames it to `SimpleLauncher.exe`.
   injected `IServiceProvider` where child dialogs are created) through constructors; the only
   remaining `App.ServiceProvider` fallbacks are XAML converter/markup-extension lookups.
   Application services and view models (including `LauncherService` and `MainViewModel`) receive
-  `ILogger` through DI; static `Log.Logger` remains confined to low-level static utility helpers
-  and the Serilog bootstrap itself.
+  `ILogger` through DI; Core static helpers accept optional `ILogger` seams and
+  `ArchitectureGuardTests.CoreSourcesDoNotUseStaticSerilogLogger` forbids direct `Log.*` calls in
+  `SimpleLauncher.Core`. Static `Log.Logger` remains only in some Avalonia UI/bootstrap code and
+  the Serilog bootstrap itself.
 - `ArchitectureGuardTests` protects key boundaries: `SimpleLauncher.Core` cannot reference or
   import UI frameworks, `SimpleLauncher.Diagnostics` has no project references, and `#if WINDOWS`
   in Core is restricted to approved platform-adapter files.
