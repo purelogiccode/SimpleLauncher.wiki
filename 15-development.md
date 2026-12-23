@@ -292,7 +292,11 @@ script renames it to `SimpleLauncher.exe`.
   `ZipArchiveInspector` (separate from `MountZipFiles` process orchestration).
   `SettingsManagerService` is partial: core settings/XML persistence stay in the main file while
   unified-database exchange and per-system play-time persistence live in
-  `SettingsManagerService.Persistence.cs`.
+  `SettingsManagerService.Persistence.cs`. `AvaloniaCheckForUpdatesService` is likewise split into
+  core, version/asset resolution, updater launch, and AppImage replacement partial files.
+  Application windows, view models, and services receive an injected `ILogger`; static Serilog
+  `Log.*` usage is restricted by architecture tests to the composition/bootstrap root and a small
+  allowlist of static XAML-boundary bitmap/theme helpers.
   Bounded waits use Core's cancellable `PollingHelper` (`PollResult` with timeout/abort outcomes)
   instead of hand-rolled delay loops in the mount services. Remote-service credentials come from
   the immutable `IApiKeyProvider` (`ApiKeyProvider`, registered in DI) decoded from configuration;
