@@ -281,6 +281,19 @@ script renames it to `SimpleLauncher.exe`.
   registrations; `AppLogging` configures Serilog, `StartupOrchestrator` runs post-DI startup,
   `StartupArguments` parses language arguments, and `ShutdownCoordinator` runs ordered cleanup.
   `App.axaml.cs` keeps single-instance handling, lifetime wiring, and global exception handlers.
+  Fire-and-forget startup work is tracked by Core's `BackgroundTaskTracker` and cancelled/drained
+  during shutdown; `LaunchSession` owns launch timing (`TimeProvider`) and cleanup resources via
+  `AsyncResourceScope` (conversion strategies, DOSBox/ISO flows, and CHD/ZIP mount processes
+  register cleanup there instead of duplicating `try/finally` release blocks).
+  Bounded waits use Core's cancellable `PollingHelper` (`PollResult` with timeout/abort outcomes)
+  instead of hand-rolled delay loops in the mount services. Remote-service credentials come from
+  the immutable `IApiKeyProvider` (`ApiKeyProvider`, registered in DI) decoded from configuration;
+  there is no process-wide mutable API-key state. Windows receive their dependencies (including an
+  injected `IServiceProvider` where child dialogs are created) through constructors; the only
+  remaining `App.ServiceProvider` fallbacks are XAML converter/markup-extension lookups.
+  Application services and view models (including `LauncherService` and `MainViewModel`) receive
+  `ILogger` through DI; static `Log.Logger` remains confined to low-level static utility helpers
+  and the Serilog bootstrap itself.
 - `ArchitectureGuardTests` protects key boundaries: `SimpleLauncher.Core` cannot reference or
   import UI frameworks, `SimpleLauncher.Diagnostics` has no project references, and `#if WINDOWS`
   in Core is restricted to approved platform-adapter files.
